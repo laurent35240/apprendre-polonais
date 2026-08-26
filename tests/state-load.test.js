@@ -130,8 +130,10 @@ describe("chargement de la fixture réaliste", () => {
     // `completed`), d'où +1 `locked` par rapport à avant son insertion.
     // lesson-62..65 (géographie/histoire/politique/religion, orders 61-64)
     // suivent lesson-59 (order 60), `locked` dans cette fixture → elles aussi
-    // `locked`, d'où +4 par rapport à avant leur insertion.
-    expect(parStatut).toEqual({ completed: 29, available: 8, locked: 33 });
+    // `locked`, d'où +4 par rapport à avant leur insertion. Enfin lesson-71..75
+    // (sentier 15, orders 71-75) sont appendues APRÈS lesson-70 (order 70),
+    // `locked` dans cette fixture → elles aussi `locked`, d'où +5.
+    expect(parStatut).toEqual({ completed: 29, available: 8, locked: 38 });
   });
 
   it("rolloverDay est un no-op : todayDate vaut déjà l'ancre", () => {

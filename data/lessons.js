@@ -4634,5 +4634,675 @@ export const POLISH_LESSONS = [
         answers: ["Spoko, ogarnę to.", "Spoko, jakoś to ogarnę."],
         grammarFocus: "g-70-2", hint: "spoko + ogarnąć au futur perfectif" }
     ]
+  },
+  /* Sentier 15 « Le sentier des voix ». Même standard que le sentier 14 :
+     `example` sur chaque entrée de vocabulaire, un dialogue, une lecture longue
+     à questions polonaises, trois productions, et 3 à 4 distracteurs
+     grammaticaux par `wordBank`. Les cinq leçons comblent les derniers trous
+     B2 du parcours : voix impersonnelle en -no/-to, participe actif en -ący,
+     `się` impersonnel, passif imperfectif, irréel du passé, modalisation,
+     numéraux aux cas obliques, régimes prépositionnels fixes, concession fine
+     et opposition déterminé / indéterminé. Aucun chiffre dans les `pl` des
+     phrases et des répliques : `Speech.normalize` convertit les nombres en
+     mots, ce qui décalerait le compte de jetons de la banque. */
+  /* =============================== 71 ================================ */
+  {
+    id: "lesson-71",
+    order: 71,
+    title: "Kino polskie — le cinéma polonais",
+    theme: "cinéma",
+    mascotIntro:
+      "Żubr éteint la lumière et lance le projecteur : aujourd'hui le polonais raconte sans jamais dire qui a fait quoi. 🎬",
+    grammarNotes: [
+      {
+        id: "g-71-1",
+        title: "La voix impersonnelle en -no / -to",
+        explanationFr:
+          "C'est le passé sans sujet, et c'est la forme normale du récit historique et de la presse. On le forme sur le participe passif, en remplaçant sa terminaison par -o : napisany → napisano, nakręcony → nakręcono, przyjęty → przyjęto, pokazany → pokazano. La forme est INVARIABLE : aucun accord de genre ni de nombre, et le complément reste à l'accusatif (nakręcono film). Trois tournures à ne pas confondre : « nakręcili film » suppose un sujet déjà connu, « film został nakręcony przez Wajdę » nomme l'agent (cf. g-67-1), « film nakręcono w Łodzi » dit seulement que ça a été fait.",
+        examples: [
+          {
+            pl: "Ten film nakręcono w Łodzi w latach siedemdziesiątych.",
+            fr: "Ce film a été tourné à Łódź dans les années soixante-dix.",
+            note: "nakręcony → nakręcono ; « film » reste à l'accusatif"
+          },
+          {
+            pl: "Scenariusz napisano szybko, ale aktorów szukano długo.",
+            fr: "Le scénario a été écrit vite, mais on a longtemps cherché des acteurs.",
+            note: "deux impersonnels ; szukać → szukano + génitif"
+          }
+        ]
+      },
+      {
+        id: "g-71-2",
+        title: "Le participe adjectival actif en -ący",
+        explanationFr:
+          "Il traduit « qui fait » sans passer par une relative en « który ». On le forme sur la 3e personne du PLURIEL du présent, en remplaçant -ą par -ący : grają → grający, rosną → rosnący, oglądają → oglądający, mówią → mówiący. Ensuite il se décline et s'accorde comme un adjectif ordinaire : rosnąca popularność, widzowie oglądający film, o rosnącej liczbie widzów. Deux limites : il n'existe QUE pour les verbes imperfectifs (pas de « zrobiący »), et il ne se confond pas avec le participe adverbial en -ąc de g-68-2, qui est invariable et décrit une action simultanée.",
+        examples: [
+          {
+            pl: "Widzowie oglądający ten film długo o nim rozmawiają.",
+            fr: "Les spectateurs qui regardent ce film en parlent longuement.",
+            note: "oglądają → oglądający, accordé au masculin personnel pluriel"
+          },
+          {
+            pl: "Rosnąca popularność polskiego kina cieszy młodych reżyserów.",
+            fr: "La popularité croissante du cinéma polonais réjouit les jeunes réalisateurs.",
+            note: "rosną → rosnący, ici au féminin singulier : rosnąca"
+          }
+        ]
+      }
+    ],
+    vocabulary: [
+      { id: "v-71-rezyser", pl: "reżyser", fr: "le réalisateur / le metteur en scène", category: "métier",
+        example: { pl: "Reżyser tego filmu zdobył wiele nagród.", fr: "Le réalisateur de ce film a remporté de nombreux prix." } },
+      { id: "v-71-scenariusz", pl: "scenariusz", fr: "le scénario", category: "objet",
+        example: { pl: "Scenariusz napisano w ciągu jednego miesiąca.", fr: "Le scénario a été écrit en un mois." } },
+      { id: "v-71-zdjecia", pl: "zdjęcia", fr: "la photographie / le tournage (d'un film)", category: "objet",
+        example: { pl: "Zdjęcia do tego filmu robiono przez dwa lata.", fr: "Le tournage de ce film a duré deux ans." } },
+      { id: "v-71-widz", pl: "widz", fr: "le spectateur", category: "personne",
+        example: { pl: "Widzowie oglądający ten film często płaczą.", fr: "Les spectateurs qui regardent ce film pleurent souvent." } },
+      { id: "v-71-nagroda", pl: "nagroda", fr: "le prix / la récompense", category: "objet",
+        example: { pl: "Ten film dostał nagrodę na festiwalu w Gdyni.", fr: "Ce film a reçu un prix au festival de Gdynia." } },
+      { id: "v-71-ekranizacja", pl: "ekranizacja", fr: "l'adaptation au cinéma", category: "objet",
+        example: { pl: "Ekranizacja tej powieści była lepsza niż książka.", fr: "L'adaptation de ce roman était meilleure que le livre." } },
+      { id: "v-71-arcydzielo", pl: "arcydzieło", fr: "le chef-d'œuvre", category: "objet",
+        example: { pl: "Dekalog uważa się dziś za arcydzieło.", fr: "On considère aujourd'hui le Décalogue comme un chef-d'œuvre." } },
+      { id: "v-71-nakrecic", pl: "nakręcić", fr: "tourner (un film)", category: "verbe",
+        example: { pl: "Ten film nakręcono w prawdziwym mieszkaniu.", fr: "Ce film a été tourné dans un vrai appartement." } },
+      { id: "v-71-wyrezyserowac", pl: "wyreżyserować", fr: "réaliser / mettre en scène", category: "verbe",
+        example: { pl: "Wajda wyreżyserował ponad czterdzieści filmów.", fr: "Wajda a réalisé plus de quarante films." } },
+      { id: "v-71-wzruszajacy", pl: "wzruszający", fr: "émouvant", category: "adjectif",
+        example: { pl: "To najbardziej wzruszający film, jaki widziałem.", fr: "C'est le film le plus émouvant que j'aie vu." } }
+    ],
+    sentences: [
+      { id: "s-71-1", pl: "W Łodzi nakręcono wiele najważniejszych polskich filmów.", fr: "C'est à Łódź qu'ont été tournés beaucoup des plus importants films polonais.", grammarFocus: "g-71-1",
+        wordBank: ["W", "Łodzi", "nakręcono", "wiele", "najważniejszych", "polskich", "filmów", "nakręcili", "najważniejsze", "polskie", "filmy"] },
+      { id: "s-71-2", pl: "Scenariusz napisano szybko, ale zdjęcia robiono przez dwa lata.", fr: "Le scénario a été écrit vite, mais le tournage a duré deux ans.", grammarFocus: "g-71-1",
+        wordBank: ["Scenariusz", "napisano", "szybko", "ale", "zdjęcia", "robiono", "przez", "dwa", "lata", "napisali", "robili", "napisane", "zdjęć"] },
+      { id: "s-71-3", pl: "Widzowie oglądający ten film długo o nim rozmawiają.", fr: "Les spectateurs qui regardent ce film en parlent longuement.", grammarFocus: "g-71-2",
+        wordBank: ["Widzowie", "oglądający", "ten", "film", "długo", "o", "nim", "rozmawiają", "oglądając", "oglądani", "oglądające", "widzowi"] },
+      { id: "s-71-4", pl: "Rosnąca popularność polskiego kina cieszy młodych reżyserów.", fr: "La popularité croissante du cinéma polonais réjouit les jeunes réalisateurs.", grammarFocus: "g-71-2",
+        wordBank: ["Rosnąca", "popularność", "polskiego", "kina", "cieszy", "młodych", "reżyserów", "rosnący", "rosnąc", "polska", "reżyserzy"] }
+    ],
+    dialogues: [
+      {
+        id: "d-71-1",
+        title: "À la sortie de la séance",
+        lines: [
+          { who: "A", pl: "Jak ci się podobał ten film?", fr: "Comment as-tu trouvé ce film ?" },
+          { who: "B", pl: "Bardzo, chociaż początek był trochę wolny.", fr: "Beaucoup, même si le début était un peu lent." },
+          { who: "A", pl: "Wiesz, że nakręcono go w Łodzi?", fr: "Tu sais qu'il a été tourné à Łódź ?" },
+          { who: "B", pl: "Nie wiedziałem. Podobno uczył się tam Kieślowski.", fr: "Je ne savais pas. Il paraît que Kieślowski y a fait ses études." },
+          { who: "A", pl: "Właśnie. A co sądzisz o aktorach?", fr: "Exactement. Et que penses-tu des acteurs ?" },
+          { who: "B", pl: "Aktorzy grający główne role byli naprawdę wzruszający.", fr: "Les acteurs qui jouaient les rôles principaux étaient vraiment émouvants.",
+            target: true, wordBank: ["Aktorzy", "grający", "główne", "role", "byli", "naprawdę", "wzruszający", "grając", "grani", "wzruszające", "główna"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-71-1",
+        title: "Łódź, miasto filmu",
+        questionLang: "pl",
+        paragraphs: [
+          "Kiedy w 1948 roku otwierano w Łodzi szkołę filmową, nikt nie przypuszczał, że stanie się ona jedną z najważniejszych uczelni artystycznych w Europie. Warszawa leżała wtedy w ruinach, dlatego nową instytucję umieszczono w mieście, które wojna zniszczyła znacznie mniej.",
+          "W łódzkich pracowniach uczyli się reżyserzy, których nazwiska zna dziś cały świat: Andrzej Wajda, Roman Polański, Krzysztof Kieślowski i Jerzy Skolimowski. Mówi się, że studenci spędzali więcej czasu na słynnych schodach szkoły niż na wykładach.",
+          "Filmy Wajdy opowiadały przede wszystkim o polskiej historii. Kiedy w 1981 roku pokazano Człowieka z żelaza, widzowie oglądający go w kinach mieli poczucie, że patrzą na własne życie. Rok później wprowadzono stan wojenny i wiele filmów po prostu zatrzymano.",
+          "Kieślowski wybrał inną drogę. Jego Dekalog nakręcono dla telewizji, ale szybko uznano go za arcydzieło. Potem powstały Trzy kolory, które nagrodzono w Wenecji, Berlinie i Cannes. Reżyser zmarł w 1996 roku, zostawiając widzom filmy, o których wciąż się dyskutuje.",
+          "Współczesne polskie kino nie żyje jednak tylko przeszłością. Rosnąca liczba młodych twórców opowiada o dzisiejszej Polsce, a filmy takie jak Ida Pawła Pawlikowskiego pokazały, że polska historia nadal interesuje zagraniczną publiczność. Ten film nagrodzono Oscarem w 2015 roku.",
+          "Co roku we wrześniu organizuje się w Gdyni festiwal polskich filmów fabularnych. Przyjeżdżają na niego nie tylko krytycy, lecz także zwykli widzowie, którzy chcą zobaczyć nowe tytuły przed premierą. Kto raz tam był, wraca zwykle następnego roku."
+        ],
+        questions: [
+          { id: "rq-71-1", question: "Dlaczego szkołę filmową otwarto w Łodzi, a nie w Warszawie?",
+            options: ["Bo Warszawa leżała wtedy w ruinach", "Bo w Łodzi mieszkało więcej reżyserów", "Bo Łódź była wtedy stolicą Polski"], answer: "Bo Warszawa leżała wtedy w ruinach" },
+          { id: "rq-71-2", question: "Gdzie według tekstu studenci spędzali najwięcej czasu?",
+            options: ["Na słynnych schodach szkoły", "W kinach w centrum miasta", "Na wykładach z historii filmu"], answer: "Na słynnych schodach szkoły" },
+          { id: "rq-71-3", question: "Co stało się rok po pokazaniu Człowieka z żelaza?",
+            options: ["Wprowadzono stan wojenny", "Zamknięto szkołę filmową w Łodzi", "Wajda wyjechał z Polski"], answer: "Wprowadzono stan wojenny" },
+          { id: "rq-71-4", question: "Dla kogo pierwotnie nakręcono Dekalog?",
+            options: ["Dla telewizji", "Dla festiwalu w Cannes", "Dla szkoły filmowej w Łodzi"], answer: "Dla telewizji" },
+          { id: "rq-71-5", question: "Kto przyjeżdża na festiwal w Gdyni?",
+            options: ["Krytycy i zwykli widzowie", "Tylko zagraniczni dziennikarze", "Wyłącznie studenci szkół filmowych"], answer: "Krytycy i zwykli widzowie" }
+        ]
+      }
+    ],
+    productions: [
+      { id: "p-71-1", prompt: "Traduis avec la forme impersonnelle en -no : « Ce film a été tourné à Cracovie. »",
+        answers: ["Ten film nakręcono w Krakowie.", "Nakręcono ten film w Krakowie."],
+        grammarFocus: "g-71-1", hint: "nakręcony → nakręcono, invariable et sans sujet" },
+      { id: "p-71-2", prompt: "Traduis avec deux formes impersonnelles : « Le scénario a été écrit vite, mais on a longtemps cherché des acteurs. »",
+        answers: ["Scenariusz napisano szybko, ale aktorów szukano długo.", "Scenariusz napisano szybko, ale długo szukano aktorów."],
+        grammarFocus: "g-71-1", hint: "napisano ; szukać → szukano + génitif (aktorów)" },
+      { id: "p-71-3", prompt: "Traduis avec un participe actif, sans « który » : « Les spectateurs qui regardent ce film pleurent souvent. »",
+        answers: ["Widzowie oglądający ten film często płaczą.", "Widzowie oglądający ten film płaczą często."],
+        grammarFocus: "g-71-2", hint: "oglądają → oglądający, au masculin personnel pluriel" }
+    ]
+  },
+  /* =============================== 72 ================================ */
+  {
+    id: "lesson-72",
+    order: 72,
+    title: "Teatr i sztuka — théâtre et arts",
+    theme: "théâtre et arts",
+    mascotIntro:
+      "Trois coups, le rideau se lève. Żubr te montre comment le polonais parle quand personne n'est le sujet. 🎭",
+    grammarNotes: [
+      {
+        id: "g-72-1",
+        title: "Le « się » impersonnel : mówi się, chodzi się",
+        explanationFr:
+          "C'est le « on » français, et c'est la tournure la plus courante pour énoncer un usage, une règle ou une rumeur. La recette est simple : verbe à la 3e personne du SINGULIER + się, sans aucun sujet — mówi się, że… (on dit que…), do teatru chodzi się wieczorem (on va au théâtre le soir), jak się to robi? (comment fait-on ça ?), nie wchodzi się po trzecim dzwonku (on n'entre pas après la troisième sonnerie). Ne pas le confondre avec le się réfléchi de g-14-1 : là, się renvoyait au sujet (myję się) ; ici il n'y a personne à qui renvoyer. Au passé, le verbe se met au NEUTRE : mówiło się, chodziło się.",
+        examples: [
+          {
+            pl: "W tym teatrze wystawia się głównie polskich autorów.",
+            fr: "Dans ce théâtre, on met en scène surtout des auteurs polonais.",
+            note: "wystawia (3e sing.) + się, aucun sujet exprimé"
+          },
+          {
+            pl: "Mówi się, że na tę premierę nie ma już biletów.",
+            fr: "On dit qu'il n'y a plus de billets pour cette première.",
+            note: "mówi się, że + subordonnée : le ouï-dire sans source"
+          }
+        ]
+      },
+      {
+        id: "g-72-2",
+        title: "Le passif imperfectif : jest wystawiany",
+        explanationFr:
+          "Le passif de g-67-1 (został wystawiony) énonce un ÉVÉNEMENT achevé : la pièce a été montée, une fois, et c'est fini. Pour un processus, une habitude ou un état qui dure, on emploie być + participe passif IMPERFECTIF : ta sztuka jest wystawiana od dziesięciu lat (elle est jouée depuis dix ans), obraz był pokazywany w całej Europie (le tableau était exposé partout en Europe). Le choix ne dépend donc pas du temps mais de l'aspect : został pokazany (une fois) contre jest pokazywany (régulièrement). Il existe aussi bywa pokazywany, pour « il est parfois exposé ».",
+        examples: [
+          {
+            pl: "To przedstawienie jest wystawiane w Krakowie od wielu lat.",
+            fr: "Ce spectacle est joué à Cracovie depuis de nombreuses années.",
+            note: "wystawiany (imperfectif) : la pièce est encore à l'affiche"
+          },
+          {
+            pl: "Obraz został skradziony w czasie wojny i wciąż jest szukany.",
+            fr: "Le tableau a été volé pendant la guerre et il est toujours recherché.",
+            note: "les deux dans une phrase : został (l'événement) puis jest szukany (l'état)"
+          }
+        ]
+      }
+    ],
+    vocabulary: [
+      { id: "v-72-przedstawienie", pl: "przedstawienie", fr: "le spectacle / la représentation", category: "objet",
+        example: { pl: "Przedstawienie jest wystawiane od dziesięciu lat.", fr: "Le spectacle est joué depuis dix ans." } },
+      { id: "v-72-widownia", pl: "widownia", fr: "la salle / le public", category: "lieu",
+        example: { pl: "Widownia była pełna do ostatniego miejsca.", fr: "La salle était pleine jusqu'à la dernière place." } },
+      { id: "v-72-scena", pl: "scena", fr: "la scène", category: "lieu",
+        example: { pl: "Na scenie stało tylko jedno krzesło.", fr: "Sur la scène, il n'y avait qu'une seule chaise." } },
+      { id: "v-72-premiera", pl: "premiera", fr: "la première", category: "objet",
+        example: { pl: "Przed premierą trudno kupić bilety.", fr: "Avant la première, il est difficile d'acheter des billets." } },
+      { id: "v-72-wystawa", pl: "wystawa", fr: "l'exposition", category: "objet",
+        example: { pl: "Ta wystawa jest pokazywana w całej Europie.", fr: "Cette exposition est présentée dans toute l'Europe." } },
+      { id: "v-72-obraz", pl: "obraz", fr: "le tableau", category: "objet",
+        example: { pl: "Ten obraz malowano przez trzy lata.", fr: "Ce tableau a été peint pendant trois ans." } },
+      { id: "v-72-rzezba", pl: "rzeźba", fr: "la sculpture", category: "objet",
+        example: { pl: "Rzeźba stoi przed muzeum od wojny.", fr: "La sculpture est devant le musée depuis la guerre." } },
+      { id: "v-72-wystawiac", pl: "wystawiać", fr: "mettre en scène / exposer", category: "verbe",
+        example: { pl: "Ten teatr wystawia Szekspira co sezon.", fr: "Ce théâtre met en scène Shakespeare chaque saison." } },
+      { id: "v-72-oklaski", pl: "oklaski", fr: "les applaudissements", category: "objet",
+        example: { pl: "Oklaski trwały ponad dziesięć minut.", fr: "Les applaudissements ont duré plus de dix minutes." } },
+      { id: "v-72-aktorstwo", pl: "aktorstwo", fr: "le jeu d'acteur", category: "concept",
+        example: { pl: "Aktorstwo w tym przedstawieniu było wybitne.", fr: "Le jeu d'acteur dans ce spectacle était remarquable." } }
+    ],
+    sentences: [
+      { id: "s-72-1", pl: "Do teatru chodzi się wieczorem, a do muzeum w dzień.", fr: "On va au théâtre le soir, et au musée dans la journée.", grammarFocus: "g-72-1",
+        wordBank: ["Do", "teatru", "chodzi", "się", "wieczorem", "a", "do", "muzeum", "w", "dzień", "chodzimy", "chodzą", "wieczorami", "teatrze"] },
+      { id: "s-72-2", pl: "Mówi się, że Grotowski zmienił europejski teatr na zawsze.", fr: "On dit que Grotowski a changé le théâtre européen pour toujours.", grammarFocus: "g-72-1",
+        wordBank: ["Mówi", "się", "że", "Grotowski", "zmienił", "europejski", "teatr", "na", "zawsze", "mówią", "zmieniał", "europejskiego", "teatru"] },
+      { id: "s-72-3", pl: "To przedstawienie jest wystawiane w Krakowie od wielu lat.", fr: "Ce spectacle est joué à Cracovie depuis de nombreuses années.", grammarFocus: "g-72-2",
+        wordBank: ["To", "przedstawienie", "jest", "wystawiane", "w", "Krakowie", "od", "wielu", "lat", "zostało", "wystawione", "wystawiany", "wiele"] },
+      { id: "s-72-4", pl: "Obraz został skradziony w czasie wojny, ale wciąż jest szukany.", fr: "Le tableau a été volé pendant la guerre, mais il est toujours recherché.", grammarFocus: "g-72-2",
+        wordBank: ["Obraz", "został", "skradziony", "w", "czasie", "wojny", "ale", "wciąż", "jest", "szukany", "kradziony", "szukano", "wojnie", "zostaje"] }
+    ],
+    dialogues: [
+      {
+        id: "d-72-1",
+        title: "Avant le lever de rideau",
+        lines: [
+          { who: "A", pl: "Kiedy się wchodzi na widownię?", fr: "À quel moment est-ce qu'on entre dans la salle ?" },
+          { who: "B", pl: "Zwykle dziesięć minut przed początkiem.", fr: "En général dix minutes avant le début." },
+          { who: "A", pl: "A czy w Polsce klaszcze się po każdej scenie?", fr: "Et en Pologne, est-ce qu'on applaudit après chaque scène ?" },
+          { who: "B", pl: "Raczej nie, oklaski są zwykle na końcu.", fr: "Plutôt non, les applaudissements viennent d'habitude à la fin." },
+          { who: "A", pl: "Dobrze wiedzieć. To przedstawienie jest chyba bardzo znane?", fr: "Bon à savoir. Ce spectacle est très connu, je crois ?" },
+          { who: "B", pl: "Jest wystawiane w tym teatrze od ponad dwudziestu lat.", fr: "Il est joué dans ce théâtre depuis plus de vingt ans.",
+            target: true, wordBank: ["Jest", "wystawiane", "w", "tym", "teatrze", "od", "ponad", "dwudziestu", "lat", "zostało", "wystawione", "dwadzieścia", "teatru"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-72-1",
+        title: "Teatr, którego nie da się powtórzyć",
+        questionLang: "pl",
+        paragraphs: [
+          "W polskim teatrze dwudziestego wieku najczęściej powtarza się dwa nazwiska: Jerzy Grotowski i Tadeusz Kantor. Obaj pracowali daleko od Warszawy, obaj mieli niewielkie zespoły, a mimo to o ich metodach dyskutuje się dziś na uczelniach od Nowego Jorku do Tokio.",
+          "Grotowski założył swój Teatr Laboratorium we Wrocławiu. Uważał, że teatr nie potrzebuje kostiumów, muzyki ani dekoracji, lecz wyłącznie aktora i widza. Dlatego mówi się o teatrze ubogim. Widownia liczyła czasem czterdzieści osób, a na przedstawienie czekano miesiącami.",
+          "Kantor prowadził w Krakowie teatr Cricot 2 i sam stawał na scenie obok aktorów. Jego Umarła klasa była pokazywana na całym świecie przez wiele lat i wciąż uważa się ją za jedno z najważniejszych przedstawień stulecia. Dziś jego prace przechowuje się w krakowskiej Cricotece.",
+          "Malarstwo polskie zna podobne napięcie między historią i wyobraźnią. Jan Matejko malował wielkie płótna o przeszłości narodu, a Stanisław Wyspiański pisał dramaty, projektował witraże i rysował portrety dzieci. Obaj są dziś pokazywani w Muzeum Narodowym w Krakowie.",
+          "Najbardziej znany obraz w Polsce nie został jednak namalowany przez Polaka. Dama z gronostajem Leonarda da Vinci od końca osiemnastego wieku należy do zbiorów Czartoryskich. W czasie drugiej wojny światowej wywieziono ją do Niemiec, a po wojnie odnaleziono i przywieziono do Krakowa.",
+          "Do teatru i do muzeum chodzi się w Polsce chętnie, także w małych miastach. Bilety są zwykle tańsze niż w Europie Zachodniej, a przed premierą trudno je kupić w ostatniej chwili. Kto planuje wieczór w teatrze, rezerwuje miejsce znacznie wcześniej."
+        ],
+        questions: [
+          { id: "rq-72-1", question: "Czego według Grotowskiego teatr nie potrzebuje?",
+            options: ["Kostiumów, muzyki i dekoracji", "Aktora i widza", "Dużej widowni i biletów"], answer: "Kostiumów, muzyki i dekoracji" },
+          { id: "rq-72-2", question: "Gdzie Kantor prowadził swój teatr?",
+            options: ["W Krakowie", "We Wrocławiu", "W Warszawie"], answer: "W Krakowie" },
+          { id: "rq-72-3", question: "Co stało się z Damą z gronostajem w czasie drugiej wojny światowej?",
+            options: ["Wywieziono ją do Niemiec", "Sprzedano ją we Włoszech", "Ukryto ją w Cricotece"], answer: "Wywieziono ją do Niemiec" },
+          { id: "rq-72-4", question: "Kto malował wielkie płótna o przeszłości narodu?",
+            options: ["Jan Matejko", "Stanisław Wyspiański", "Tadeusz Kantor"], answer: "Jan Matejko" },
+          { id: "rq-72-5", question: "Co tekst mówi o biletach do teatru w Polsce?",
+            options: ["Są tańsze niż w Europie Zachodniej", "Można je kupić tylko w dniu premiery", "Są droższe w małych miastach"], answer: "Są tańsze niż w Europie Zachodniej" }
+        ]
+      }
+    ],
+    productions: [
+      { id: "p-72-1", prompt: "Traduis avec le « się » impersonnel : « En Pologne, on va au théâtre le soir. »",
+        answers: ["W Polsce do teatru chodzi się wieczorem.", "W Polsce chodzi się do teatru wieczorem."],
+        grammarFocus: "g-72-1", hint: "3e personne du singulier + się, aucun sujet" },
+      { id: "p-72-2", prompt: "Traduis avec le « się » impersonnel : « On dit que cette exposition est magnifique. »",
+        answers: ["Mówi się, że ta wystawa jest wspaniała.", "Mówi się, że ta wystawa jest znakomita."],
+        grammarFocus: "g-72-1", hint: "mówi się, że + subordonnée" },
+      { id: "p-72-3", prompt: "Traduis avec un passif imperfectif : « Cette pièce est jouée à Varsovie depuis dix ans. »",
+        answers: ["To przedstawienie jest wystawiane w Warszawie od dziesięciu lat.", "Ta sztuka jest wystawiana w Warszawie od dziesięciu lat."],
+        grammarFocus: "g-72-2", hint: "być + participe imperfectif (wystawiany), surtout pas został" }
+    ]
+  },
+  /* =============================== 73 ================================ */
+  {
+    id: "lesson-73",
+    order: 73,
+    title: "Solidarność i rok 1989 — la Pologne récente",
+    theme: "histoire récente",
+    mascotIntro:
+      "Żubr pose sa patte sur une grille du chantier naval de Gdańsk. Ici, le polonais parle de ce qui aurait pu ne pas arriver. ⚓",
+    grammarNotes: [
+      {
+        id: "g-73-1",
+        title: "L'irréel du passé et le reproche : gdyby nie…, powinien był",
+        explanationFr:
+          "Le gdyby de g-57-1 posait une hypothèse encore ouverte. Ici on parle de ce qui est RÉVOLU, et qui aurait pu tourner autrement. Deux tournures à retenir. D'abord gdyby nie + nominatif : gdyby nie Solidarność, Polska nie byłaby wolna (sans Solidarność, la Pologne ne serait pas libre) — la principale reste au conditionnel, la subordonnée n'a pas de verbe. Ensuite le reproche, avec powinien / mógł / musiał suivis de był, accordé au sujet : powinniśmy byli słuchać (nous aurions dû écouter), mógł był powiedzieć (il aurait pu le dire), nie musiał był tego robić. La forme littéraire byłbym poszedł existe encore mais s'entend rarement.",
+        examples: [
+          {
+            pl: "Gdyby nie sierpniowe strajki, ustroju nie zmieniono by tak szybko.",
+            fr: "Sans les grèves d'août, le régime n'aurait pas été changé si vite.",
+            note: "gdyby nie + nominatif, et un impersonnel au conditionnel : zmieniono by"
+          },
+          {
+            pl: "Powinniśmy byli słuchać wtedy uważniej tych rozmów.",
+            fr: "Nous aurions dû écouter ces discussions plus attentivement à l'époque.",
+            note: "powinniśmy + byli : le reproche porte sur un fait passé"
+          }
+        ]
+      },
+      {
+        id: "g-73-2",
+        title: "Modaliser une information : podobno, rzekomo, ma być",
+        explanationFr:
+          "Un historien ou un journaliste ne dit presque jamais une chose sans marquer d'où il la tient. Le polonais dispose d'une échelle complète, du ouï-dire à la quasi-certitude : podobno (il paraît que, neutre), mówi się, że (on dit que), rzekomo et jakoby (prétendument, avec une nette réserve du locuteur), według + génitif (selon), prawdopodobnie (probablement), zapewne (sans doute, très probable), chyba (je crois). Il y a enfin mieć + infinitif au sens de « il serait, on annonce que » : cenzura miała być wtedy ostrzejsza (la censure aurait été plus dure alors). Attention : podobno se place devant le verbe et n'est jamais suivi de que.",
+        examples: [
+          {
+            pl: "Podobno rozmowy przy Okrągłym Stole trwały dłużej, niż zapowiadano.",
+            fr: "Il paraît que les discussions de la Table ronde ont duré plus longtemps qu'annoncé.",
+            note: "podobno, sans « że » ; zapowiadać → zapowiadano (cf. g-71-1)"
+          },
+          {
+            pl: "Według historyków cenzura miała być wtedy znacznie ostrzejsza.",
+            fr: "Selon les historiens, la censure aurait été alors bien plus dure.",
+            note: "według + génitif ; miała być = « aurait été », l'information est rapportée"
+          }
+        ]
+      }
+    ],
+    vocabulary: [
+      { id: "v-73-strajk", pl: "strajk", fr: "la grève", category: "concept",
+        example: { pl: "Strajk w stoczni zaczął się w sierpniu.", fr: "La grève au chantier naval a commencé en août." } },
+      { id: "v-73-stoczniowiec", pl: "stoczniowiec", fr: "l'ouvrier des chantiers navals", category: "métier",
+        example: { pl: "Stoczniowcy podpisali porozumienie z władzą.", fr: "Les ouvriers des chantiers ont signé un accord avec le pouvoir." } },
+      { id: "v-73-wolnosc", pl: "wolność", fr: "la liberté", category: "concept",
+        example: { pl: "Podobno nikt nie wierzył wtedy w szybką wolność.", fr: "Il paraît que personne ne croyait alors à une liberté rapide." } },
+      { id: "v-73-cenzura", pl: "cenzura", fr: "la censure", category: "concept",
+        example: { pl: "Cenzura wycinała całe strony z gazet.", fr: "La censure coupait des pages entières dans les journaux." } },
+      { id: "v-73-wybory", pl: "wybory", fr: "les élections", category: "concept",
+        example: { pl: "Wybory w czerwcu zmieniły całą Europę.", fr: "Les élections de juin ont changé toute l'Europe." } },
+      { id: "v-73-przemiany", pl: "przemiany", fr: "les transformations", category: "concept",
+        example: { pl: "Przemiany gospodarcze okazały się trudniejsze, niż zapowiadano.", fr: "Les transformations économiques se sont révélées plus dures qu'annoncé." } },
+      { id: "v-73-obalic", pl: "obalić", fr: "renverser (un régime)", category: "verbe",
+        example: { pl: "Nikt nie wierzył, że strajk może obalić ustrój.", fr: "Personne ne croyait qu'une grève pouvait renverser un régime." } },
+      { id: "v-73-negocjacje", pl: "negocjacje", fr: "les négociations", category: "concept",
+        example: { pl: "Negocjacje przy Okrągłym Stole trwały dwa miesiące.", fr: "Les négociations de la Table ronde ont duré deux mois." } },
+      { id: "v-73-podziemie", pl: "podziemie", fr: "la clandestinité", category: "concept",
+        example: { pl: "W podziemiu wydawano tysiące gazet.", fr: "Des milliers de journaux étaient publiés dans la clandestinité." } },
+      { id: "v-73-ustroj", pl: "ustrój", fr: "le régime / le système politique", category: "concept",
+        example: { pl: "Ustrój zmieniono bez jednego wystrzału.", fr: "Le régime a été changé sans un seul coup de feu." } }
+    ],
+    sentences: [
+      { id: "s-73-1", pl: "Gdyby nie sierpniowe strajki, ustroju nie zmieniono by tak szybko.", fr: "Sans les grèves d'août, le régime n'aurait pas été changé si vite.", grammarFocus: "g-73-1",
+        wordBank: ["Gdyby", "nie", "sierpniowe", "strajki", "ustroju", "nie", "zmieniono", "by", "tak", "szybko", "zmieniliby", "ustrój", "sierpniowych", "zmieniano"] },
+      { id: "s-73-2", pl: "Powinniśmy byli słuchać wtedy uważniej tych rozmów.", fr: "Nous aurions dû écouter ces discussions plus attentivement à l'époque.", grammarFocus: "g-73-1",
+        wordBank: ["Powinniśmy", "byli", "słuchać", "wtedy", "uważniej", "tych", "rozmów", "być", "uważnie", "te", "rozmowy"] },
+      { id: "s-73-3", pl: "Podobno rozmowy przy Okrągłym Stole trwały dłużej, niż zapowiadano.", fr: "Il paraît que les discussions de la Table ronde ont duré plus longtemps qu'annoncé.", grammarFocus: "g-73-2",
+        wordBank: ["Podobno", "rozmowy", "przy", "Okrągłym", "Stole", "trwały", "dłużej", "niż", "zapowiadano", "rzekomo", "Okrągły", "dłuższe", "zapowiadali"] },
+      { id: "s-73-4", pl: "Według historyków cenzura miała być wtedy znacznie ostrzejsza.", fr: "Selon les historiens, la censure aurait été alors bien plus dure.", grammarFocus: "g-73-2",
+        wordBank: ["Według", "historyków", "cenzura", "miała", "być", "wtedy", "znacznie", "ostrzejsza", "historycy", "ostrzejszy", "zapewne", "mieli"] }
+    ],
+    dialogues: [
+      {
+        id: "d-73-1",
+        title: "Devant la porte numéro deux",
+        lines: [
+          { who: "A", pl: "Byłeś kiedyś w Europejskim Centrum Solidarności?", fr: "Tu es déjà allé au Centre européen de Solidarité ?" },
+          { who: "B", pl: "Tak, w zeszłym roku. To ogromne muzeum przy stoczni.", fr: "Oui, l'année dernière. C'est un immense musée à côté du chantier naval." },
+          { who: "A", pl: "Podobno pokazują tam oryginalne tablice z postulatami.", fr: "Il paraît qu'on y montre les planches originales avec les revendications." },
+          { who: "B", pl: "Właśnie, wiszą przy wejściu i robią duże wrażenie.", fr: "Exactement, elles sont accrochées à l'entrée et font grande impression." },
+          { who: "A", pl: "Myślisz, że bez tych strajków byłoby inaczej?", fr: "Tu penses que sans ces grèves, ça se serait passé autrement ?" },
+          { who: "B", pl: "Gdyby nie stoczniowcy, wolności nie odzyskano by tak szybko.", fr: "Sans les ouvriers des chantiers, la liberté n'aurait pas été retrouvée si vite.",
+            target: true, wordBank: ["Gdyby", "nie", "stoczniowcy", "wolności", "nie", "odzyskano", "by", "tak", "szybko", "odzyskali", "wolność", "stoczniowców", "odzyskiwano"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-73-1",
+        title: "Sierpień, który zmienił Europę",
+        questionLang: "pl",
+        paragraphs: [
+          "Kiedy w sierpniu 1980 roku stanęła Stocznia Gdańska, mało kto w Europie sądził, że robotniczy strajk może obalić komunistyczny ustrój. Robotnicy nie żądali zresztą wolnych wyborów, lecz przede wszystkim prawa do własnego związku zawodowego.",
+          "Podpisano dwadzieścia jeden postulatów, a wśród nich zniesienie cenzury i wolne soboty. Powstała Solidarność, do której w ciągu kilku miesięcy zapisało się prawie dziesięć milionów ludzi. Nigdy wcześniej ani nigdy później żaden związek w Europie nie był tak duży.",
+          "Trzynastego grudnia 1981 roku wprowadzono stan wojenny. Telefony wyłączono, gazety zamknięto, tysiące działaczy internowano. Podobno decyzję przygotowywano od wielu miesięcy, choć władza do samego końca zapewniała, że nic takiego się nie stanie.",
+          "Solidarność zeszła do podziemia. W piwnicach i w prywatnych mieszkaniach wydawano gazety, których nikt oficjalnie nie mógł czytać. Gdyby nie ta cierpliwa praca, pamięć o sierpniu prawdopodobnie zniknęłaby w ciągu kilku lat.",
+          "W 1989 roku sytuacja gospodarcza była już tak zła, że władza sama zaproponowała rozmowy. Przy Okrągłym Stole negocjowano ponad dwa miesiące. Czwartego czerwca odbyły się częściowo wolne wybory, które Solidarność wygrała w sposób, jakiego nikt nie przewidywał.",
+          "Latem tego samego roku Tadeusz Mazowiecki został pierwszym niekomunistycznym premierem w tej części Europy. Kilka miesięcy później upadł mur berliński. Historycy do dziś dyskutują, co było przyczyną, a co skutkiem, ale zgadzają się w jednym: zaczęło się w Gdańsku."
+        ],
+        questions: [
+          { id: "rq-73-1", question: "Czego przede wszystkim żądali robotnicy w sierpniu 1980 roku?",
+            options: ["Prawa do własnego związku zawodowego", "Wolnych wyborów parlamentarnych", "Zmiany premiera i rządu"], answer: "Prawa do własnego związku zawodowego" },
+          { id: "rq-73-2", question: "Ilu ludzi zapisało się do Solidarności w ciągu kilku miesięcy?",
+            options: ["Prawie dziesięć milionów", "Dwadzieścia jeden tysięcy", "Około miliona"], answer: "Prawie dziesięć milionów" },
+          { id: "rq-73-3", question: "Co stało się trzynastego grudnia 1981 roku?",
+            options: ["Wprowadzono stan wojenny", "Podpisano dwadzieścia jeden postulatów", "Rozpoczęto obrady Okrągłego Stołu"], answer: "Wprowadzono stan wojenny" },
+          { id: "rq-73-4", question: "Dlaczego władza sama zaproponowała rozmowy w 1989 roku?",
+            options: ["Bo sytuacja gospodarcza była bardzo zła", "Bo przegrała wcześniejsze wybory", "Bo upadł mur berliński"], answer: "Bo sytuacja gospodarcza była bardzo zła" },
+          { id: "rq-73-5", question: "W czym historycy się zgadzają?",
+            options: ["Że wszystko zaczęło się w Gdańsku", "Że mur berliński upadł najpierw", "Że stan wojenny był konieczny"], answer: "Że wszystko zaczęło się w Gdańsku" }
+        ]
+      }
+    ],
+    productions: [
+      { id: "p-73-1", prompt: "Traduis à l'irréel du passé : « Sans Solidarność, la Pologne ne serait pas libre. »",
+        answers: ["Gdyby nie Solidarność, Polska nie byłaby wolna.", "Bez Solidarności Polska nie byłaby wolna."],
+        grammarFocus: "g-73-1", hint: "gdyby nie + nominatif, puis conditionnel dans la principale" },
+      { id: "p-73-2", prompt: "Traduis en formulant un reproche au passé : « Nous aurions dû écouter plus attentivement. »",
+        answers: ["Powinniśmy byli słuchać uważniej.", "Powinnyśmy były słuchać uważniej."],
+        grammarFocus: "g-73-1", hint: "powinien + był, accordé au sujet (masculin ou féminin)" },
+      { id: "p-73-3", prompt: "Traduis en marquant le ouï-dire : « Il paraît que les négociations ont duré plus longtemps qu'annoncé. »",
+        answers: ["Podobno negocjacje trwały dłużej, niż zapowiadano.", "Podobno rozmowy trwały dłużej, niż zapowiadano."],
+        grammarFocus: "g-73-2", hint: "podobno sans « że », et zapowiadać → zapowiadano" }
+    ]
+  },
+  /* =============================== 74 ================================ */
+  {
+    id: "lesson-74",
+    order: 74,
+    title: "Regiony i mniejszości — régions et minorités",
+    theme: "régions",
+    mascotIntro:
+      "Żubr déplie la carte : seize voïvodies, plusieurs langues, et des numéraux qui se déclinent enfin. 🗺️",
+    grammarNotes: [
+      {
+        id: "g-74-1",
+        title: "Numéraux aux cas obliques et numéraux collectifs",
+        explanationFr:
+          "g-69-1 traitait le numéral SUJET (dwóch chłopców przyszło). Restent deux choses. D'abord la déclinaison : le numéral suit le cas de sa fonction — w trzech województwach (locatif), o pięciu językach (locatif), z dwoma braćmi (instrumental, masculin), z dwiema siostrami (instrumental, féminin), bez czterech dni (génitif). Ensuite les numéraux COLLECTIFS dwoje, troje, czworo, pięcioro : ils sont obligatoires pour compter des enfants, des petits d'animaux, des noms qui n'existent qu'au pluriel (drzwi) et des groupes mixtes hommes-femmes. Ils gouvernent le GÉNITIF pluriel : troje dzieci, dwoje drzwi, czworo studentów (des garçons et des filles). Aux cas obliques on dit dwojga, trojga : opieka nad trojgiem dzieci.",
+        examples: [
+          {
+            pl: "W tych dwóch województwach mieszka troje moich kuzynów.",
+            fr: "Dans ces deux voïvodies vivent trois de mes cousins.",
+            note: "dwóch au locatif après « w » ; troje + génitif pluriel (groupe mixte)"
+          },
+          {
+            pl: "Rozmawiałem o pięciu językach z dwoma nauczycielami z Podlasia.",
+            fr: "J'ai parlé de cinq langues avec deux enseignants de Podlachie.",
+            note: "pięciu (locatif après o), dwoma (instrumental après z)"
+          }
+        ]
+      },
+      {
+        id: "g-74-2",
+        title: "Les verbes à régime prépositionnel fixe",
+        explanationFr:
+          "Beaucoup de verbes polonais exigent une préposition précise, qui ne se devine pas depuis le français et qu'il faut apprendre AVEC le verbe. Les dix plus utiles : zależeć od + génitif (dépendre de), składać się z + génitif (être composé de), należeć do + génitif (appartenir à), pochodzić z + génitif (venir de), różnić się od + génitif (être différent de), interesować się + instrumental (s'intéresser à), martwić się o + accusatif (s'inquiéter pour), walczyć o + accusatif (se battre pour), dbać o + accusatif (prendre soin de), starać się o + accusatif (chercher à obtenir). Noter le contraste : martwić się O KOGOŚ mais interesować się KIMŚ, sans préposition.",
+        examples: [
+          {
+            pl: "Tożsamość Kaszubów nie zależy tylko od języka, ale też od morza.",
+            fr: "L'identité des Cachoubes ne dépend pas seulement de la langue, mais aussi de la mer.",
+            note: "zależeć od + génitif, répété pour les deux compléments"
+          },
+          {
+            pl: "Ta mniejszość walczy o własne szkoły i dba o swoje zwyczaje.",
+            fr: "Cette minorité se bat pour ses propres écoles et prend soin de ses coutumes.",
+            note: "walczyć o et dbać o, tous deux + accusatif"
+          }
+        ]
+      }
+    ],
+    vocabulary: [
+      { id: "v-74-wojewodztwo", pl: "województwo", fr: "la voïvodie (région administrative)", category: "concept",
+        example: { pl: "Polska składa się z szesnastu województw.", fr: "La Pologne est composée de seize voïvodies." } },
+      { id: "v-74-gwara", pl: "gwara", fr: "le parler local / le dialecte", category: "concept",
+        example: { pl: "Na Śląsku gwara wciąż żyje w domach.", fr: "En Silésie, le parler local vit encore dans les maisons." } },
+      { id: "v-74-mniejszosc", pl: "mniejszość", fr: "la minorité", category: "concept",
+        example: { pl: "Ta mniejszość walczy o własne szkoły.", fr: "Cette minorité se bat pour ses propres écoles." } },
+      { id: "v-74-dziedzictwo", pl: "dziedzictwo", fr: "le patrimoine / l'héritage", category: "concept",
+        example: { pl: "Dbamy o dziedzictwo naszych dziadków.", fr: "Nous prenons soin de l'héritage de nos grands-parents." } },
+      { id: "v-74-pogranicze", pl: "pogranicze", fr: "la zone frontalière", category: "lieu",
+        example: { pl: "Na pograniczu mieszka kilka narodów.", fr: "Plusieurs peuples vivent dans la zone frontalière." } },
+      { id: "v-74-tozsamosc", pl: "tożsamość", fr: "l'identité", category: "concept",
+        example: { pl: "Tożsamość nie zależy tylko od języka.", fr: "L'identité ne dépend pas seulement de la langue." } },
+      { id: "v-74-mieszkaniec", pl: "mieszkaniec", fr: "l'habitant", category: "personne",
+        example: { pl: "Mieszkańcy tych dwóch wsi mówią dwoma językami.", fr: "Les habitants de ces deux villages parlent deux langues." } },
+      { id: "v-74-zwyczaj", pl: "zwyczaj", fr: "la coutume", category: "concept",
+        example: { pl: "Ten zwyczaj pochodzi z czasów tatarskich.", fr: "Cette coutume vient de l'époque tatare." } },
+      { id: "v-74-dwujezyczny", pl: "dwujęzyczny", fr: "bilingue", category: "adjectif",
+        example: { pl: "W kilkunastu gminach tablice są dwujęzyczne.", fr: "Dans une quinzaine de communes, les panneaux sont bilingues." } },
+      { id: "v-74-sasiedztwo", pl: "sąsiedztwo", fr: "le voisinage", category: "concept",
+        example: { pl: "Sąsiedztwo trzech kultur widać tu na każdym kroku.", fr: "Le voisinage de trois cultures se voit ici à chaque pas." } }
+    ],
+    sentences: [
+      { id: "s-74-1", pl: "W tych dwóch województwach mieszka troje moich kuzynów.", fr: "Dans ces deux voïvodies vivent trois de mes cousins.", grammarFocus: "g-74-1",
+        wordBank: ["W", "tych", "dwóch", "województwach", "mieszka", "troje", "moich", "kuzynów", "dwa", "trzy", "województwa", "kuzyni"] },
+      { id: "s-74-2", pl: "Rozmawiałem o pięciu językach z dwoma nauczycielami z Podlasia.", fr: "J'ai parlé de cinq langues avec deux enseignants de Podlachie.", grammarFocus: "g-74-1",
+        wordBank: ["Rozmawiałem", "o", "pięciu", "językach", "z", "dwoma", "nauczycielami", "z", "Podlasia", "pięć", "dwóch", "języki", "nauczycielach"] },
+      { id: "s-74-3", pl: "Tożsamość Kaszubów nie zależy tylko od języka, ale też od morza.", fr: "L'identité des Cachoubes ne dépend pas seulement de la langue, mais aussi de la mer.", grammarFocus: "g-74-2",
+        wordBank: ["Tożsamość", "Kaszubów", "nie", "zależy", "tylko", "od", "języka", "ale", "też", "od", "morza", "zależą", "język", "morze", "Kaszubi"] },
+      { id: "s-74-4", pl: "Ta mniejszość walczy o własne szkoły i dba o swoje zwyczaje.", fr: "Cette minorité se bat pour ses propres écoles et prend soin de ses coutumes.", grammarFocus: "g-74-2",
+        wordBank: ["Ta", "mniejszość", "walczy", "o", "własne", "szkoły", "i", "dba", "o", "swoje", "zwyczaje", "walczą", "dbają", "własnych", "zwyczajów"] }
+    ],
+    dialogues: [
+      {
+        id: "d-74-1",
+        title: "Sur la route du Podhale",
+        lines: [
+          { who: "A", pl: "Skąd pochodzi twoja rodzina?", fr: "D'où vient ta famille ?" },
+          { who: "B", pl: "Ze Śląska, ale dziadkowie przyjechali tam z Podhala.", fr: "De Silésie, mais mes grands-parents y sont arrivés depuis le Podhale." },
+          { who: "A", pl: "Czyli w domu słyszałeś dwie gwary?", fr: "Donc à la maison, tu entendais deux parlers ?" },
+          { who: "B", pl: "Tak, i długo nie wiedziałem, która jest która.", fr: "Oui, et j'ai longtemps ignoré laquelle était laquelle." },
+          { who: "A", pl: "A twoje dzieci mówią jeszcze po śląsku?", fr: "Et tes enfants parlent encore silésien ?" },
+          { who: "B", pl: "Dwoje moich dzieci rozumie gwarę, ale mówi tylko po polsku.", fr: "Deux de mes enfants comprennent le parler local, mais ne parlent que polonais.",
+            target: true, wordBank: ["Dwoje", "moich", "dzieci", "rozumie", "gwarę", "ale", "mówi", "tylko", "po", "polsku", "dwóch", "dwa", "gwara", "rozumieją"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-74-1",
+        title: "Polska, której nie widać z Warszawy",
+        questionLang: "pl",
+        paragraphs: [
+          "Polska bywa opisywana jako kraj jednolity, w którym wszyscy mówią tym samym językiem i chodzą do tego samego kościoła. Wystarczy jednak przejechać kilkaset kilometrów, żeby zobaczyć, jak bardzo ten obraz upraszcza rzeczywistość.",
+          "Kraj składa się z szesnastu województw, a w kilku z nich mieszkają społeczności, które mają własny język, własną kuchnię i własną pamięć. Ich tożsamość nie zależy od granic administracyjnych, lecz od historii, która często sięga dalej niż dzisiejsze państwo.",
+          "Na północy, między Gdańskiem a Słupskiem, żyją Kaszubi. Kaszubski jest jedynym językiem regionalnym uznanym oficjalnie w Polsce, a w kilkunastu gminach tablice są dwujęzyczne. Wielu starszych mieszkańców tych okolic wciąż rozumie mowę dziadków, chociaż w miastach słyszy się ją coraz rzadziej.",
+          "Zupełnie inaczej wygląda Podlasie, gdzie od wieków spotykają się cztery religie i kilka języków. W Kruszynianach i Bohonikach stoją drewniane meczety Tatarów, którzy przyjechali tu w siedemnastym wieku, a w wielu wsiach mówi się po białorusku i po ukraińsku.",
+          "Na południu Ślązacy i Górale różnią się od siebie niemal wszystkim: gwarą, strojem, muzyką i stosunkiem do pracy. Mimo to jedni i drudzy powtarzają, że dbają o to samo, czyli o pamięć miejsca, z którego pochodzą.",
+          "Państwo nie zawsze potrafiło o to dziedzictwo dbać. Po drugiej wojnie światowej Łemków wysiedlono z Beskidów, a gwary uznawano za mowę gorszą, której należy się wstydzić. Dziś mówi się o nich zupełnie inaczej, ale o dwujęzyczne szkoły trzeba się nadal starać."
+        ],
+        questions: [
+          { id: "rq-74-1", question: "Z ilu województw składa się Polska?",
+            options: ["Z szesnastu", "Z dwunastu", "Z dwudziestu"], answer: "Z szesnastu" },
+          { id: "rq-74-2", question: "Który język regionalny jest oficjalnie uznany w Polsce?",
+            options: ["Kaszubski", "Śląski", "Łemkowski"], answer: "Kaszubski" },
+          { id: "rq-74-3", question: "Kto zbudował drewniane meczety w Kruszynianach i Bohonikach?",
+            options: ["Tatarzy", "Kaszubi", "Łemkowie"], answer: "Tatarzy" },
+          { id: "rq-74-4", question: "Co według tekstu powtarzają zarówno Ślązacy, jak i Górale?",
+            options: ["Że dbają o pamięć swojego miejsca", "Że mówią tą samą gwarą", "Że chcą własnego województwa"], answer: "Że dbają o pamięć swojego miejsca" },
+          { id: "rq-74-5", question: "Co stało się z Łemkami po drugiej wojnie światowej?",
+            options: ["Wysiedlono ich z Beskidów", "Otrzymali dwujęzyczne szkoły", "Przyjechali na Podlasie"], answer: "Wysiedlono ich z Beskidów" }
+        ]
+      }
+    ],
+    productions: [
+      { id: "p-74-1", prompt: "Traduis avec des numéraux collectifs : « J'ai trois enfants et deux d'entre eux parlent cachoube. »",
+        answers: ["Mam troje dzieci i dwoje z nich mówi po kaszubsku.", "Mam troje dzieci, a dwoje z nich mówi po kaszubsku."],
+        grammarFocus: "g-74-1", hint: "troje / dwoje + génitif pluriel : obligatoire pour des enfants" },
+      { id: "p-74-2", prompt: "Traduis en déclinant les numéraux : « Dans ces trois voïvodies, on parle deux langues. »",
+        answers: ["W tych trzech województwach mówi się dwoma językami.", "W tych trzech województwach mówi się w dwóch językach."],
+        grammarFocus: "g-74-1", hint: "trzech au locatif après « w », puis dwoma à l'instrumental" },
+      { id: "p-74-3", prompt: "Traduis en respectant les deux régimes : « Leur identité ne dépend pas de la frontière, mais ils prennent soin de leur patrimoine. »",
+        answers: ["Ich tożsamość nie zależy od granicy, ale dbają o swoje dziedzictwo.", "Ich tożsamość nie zależy od granicy, lecz dbają o swoje dziedzictwo."],
+        grammarFocus: "g-74-2", hint: "zależeć od + génitif ; dbać o + accusatif" }
+    ]
+  },
+  /* =============================== 75 ================================ */
+  {
+    id: "lesson-75",
+    order: 75,
+    title: "Sztuka rozmowy — l'art de la conversation",
+    theme: "conversation avancée",
+    mascotIntro:
+      "Dernière étape du parcours. Żubr te tend la parole : reste à concéder, à nuancer, et à ne plus confondre « j'y vais » avec « j'y vais souvent ». 💬",
+    grammarNotes: [
+      {
+        id: "g-75-1",
+        title: "Concéder finement : wprawdzie… jednak, nie tyle… ile",
+        explanationFr:
+          "g-48-1 donnait la concession simple (chociaż, mimo że). Au niveau où l'on accorde un point pour mieux le retourner, le polonais a des couples plus fins. Wprawdzie… jednak (certes… pourtant) : wprawdzie masz rację, jednak to nic nie zmienia. Owszem, ale (oui bien sûr, mais) : le owszem concède franchement avant l'objection. Nie tyle… ile (non pas tant… que) : nie tyle się mylisz, ile patrzysz na to inaczej — la tournure la plus utile pour corriger sans blesser. O ile… o tyle (dans la mesure où… en revanche). Enfin les conditions : pod warunkiem że (à condition que), chyba że (à moins que), nawet jeśli (même si), z tym że (avec cette réserve que). Aucune de ces tournures n'exige de subjonctif : le verbe se conjugue normalement.",
+        examples: [
+          {
+            pl: "Wprawdzie masz rację, jednak nie przekonałeś jeszcze nikogo.",
+            fr: "Certes tu as raison, pourtant tu n'as encore convaincu personne.",
+            note: "wprawdzie ouvre la concession, jednak introduit l'objection"
+          },
+          {
+            pl: "Zgodzę się na to, pod warunkiem że wysłuchasz moich zarzutów.",
+            fr: "J'accepterai cela, à condition que tu écoutes mes objections.",
+            note: "pod warunkiem że + verbe conjugué, sans żeby"
+          }
+        ]
+      },
+      {
+        id: "g-75-2",
+        title: "Déterminés et indéterminés : iść / chodzić, jechać / jeździć",
+        explanationFr:
+          "g-16-1 opposait iść (à pied) à jechać (en véhicule) : c'était le MOYEN. Voici l'autre axe, celui de la FRÉQUENCE, et il double chaque verbe de mouvement. Le déterminé décrit un trajet unique, en cours, dans une direction : idę do pracy (j'y vais, là, maintenant). L'indéterminé décrit l'habitude, la répétition ou le mouvement en tous sens : chodzę do pracy (j'y vais tous les jours), chodzę po mieście (je me promène en ville). Les cinq couples à connaître : iść / chodzić, jechać / jeździć, nieść / nosić, wieźć / wozić, lecieć / latać. Attention, l'indéterminé sert aussi à dire « savoir faire » : ona już chodzi (elle marche déjà), nie latam samolotem (je ne prends pas l'avion, jamais).",
+        examples: [
+          {
+            pl: "Chodzę tam co tydzień, ale dzisiaj idę tam pierwszy raz sam.",
+            fr: "J'y vais chaque semaine, mais aujourd'hui j'y vais pour la première fois seul.",
+            note: "chodzę (habitude) puis idę (ce trajet-ci) dans la même phrase"
+          },
+          {
+            pl: "Nie tyle jeździmy po Polsce, ile wracamy w to samo miejsce.",
+            fr: "Nous ne voyageons pas tant à travers la Pologne que nous revenons au même endroit.",
+            note: "jeździmy : en tous sens, sans destination unique"
+          }
+        ]
+      }
+    ],
+    vocabulary: [
+      { id: "v-75-rozmowca", pl: "rozmówca", fr: "l'interlocuteur", category: "personne",
+        example: { pl: "Dobry rozmówca umie także milczeć.", fr: "Un bon interlocuteur sait aussi se taire." } },
+      { id: "v-75-dyskusja", pl: "dyskusja", fr: "la discussion / le débat", category: "concept",
+        example: { pl: "Dyskusja trwała do późna, ale nikt się nie obraził.", fr: "La discussion a duré tard, mais personne ne s'est vexé." } },
+      { id: "v-75-argument", pl: "argument", fr: "l'argument", category: "concept",
+        example: { pl: "Twój argument jest mocny, chociaż mnie nie przekonuje.", fr: "Ton argument est solide, même s'il ne me convainc pas." } },
+      { id: "v-75-ustepstwo", pl: "ustępstwo", fr: "la concession", category: "concept",
+        example: { pl: "Bez ustępstw z obu stron nie ma porozumienia.", fr: "Sans concessions des deux côtés, il n'y a pas d'accord." } },
+      { id: "v-75-zarzut", pl: "zarzut", fr: "le reproche / l'objection", category: "concept",
+        example: { pl: "To nie zarzut, tylko zwykłe pytanie.", fr: "Ce n'est pas un reproche, juste une simple question." } },
+      { id: "v-75-przekonac", pl: "przekonać", fr: "convaincre", category: "verbe",
+        example: { pl: "Nie przekonasz mnie, nawet jeśli masz rację.", fr: "Tu ne me convaincras pas, même si tu as raison." } },
+      { id: "v-75-wtracic", pl: "wtrącić się", fr: "intervenir / couper la parole", category: "verbe",
+        example: { pl: "Wybacz, że się wtrącam, ale to nieprawda.", fr: "Pardon d'intervenir, mais c'est faux." } },
+      { id: "v-75-uprzejmy", pl: "uprzejmy", fr: "courtois / poli", category: "adjectif",
+        example: { pl: "Był uprzejmy, z tym że bardzo chłodny.", fr: "Il était courtois, avec cette réserve qu'il était très froid." } },
+      { id: "v-75-milczenie", pl: "milczenie", fr: "le silence", category: "concept",
+        example: { pl: "Milczenie też jest odpowiedzią.", fr: "Le silence est aussi une réponse." } },
+      { id: "v-75-nieporozumienie", pl: "nieporozumienie", fr: "le malentendu", category: "concept",
+        example: { pl: "To zwykłe nieporozumienie, a nie kłótnia.", fr: "C'est un simple malentendu, et non une dispute." } }
+    ],
+    sentences: [
+      { id: "s-75-1", pl: "Wprawdzie masz rację, jednak nie przekonałeś jeszcze nikogo.", fr: "Certes tu as raison, pourtant tu n'as encore convaincu personne.", grammarFocus: "g-75-1",
+        wordBank: ["Wprawdzie", "masz", "rację", "jednak", "nie", "przekonałeś", "jeszcze", "nikogo", "chociaż", "przekonałaś", "racja", "nikt"] },
+      { id: "s-75-2", pl: "Zgodzę się na to, pod warunkiem że wysłuchasz moich zarzutów.", fr: "J'accepterai cela, à condition que tu écoutes mes objections.", grammarFocus: "g-75-1",
+        wordBank: ["Zgodzę", "się", "na", "to", "pod", "warunkiem", "że", "wysłuchasz", "moich", "zarzutów", "zgadzam", "warunek", "wysłuchałeś", "zarzuty"] },
+      { id: "s-75-3", pl: "Chodzę tam co tydzień, ale dzisiaj idę tam pierwszy raz sam.", fr: "J'y vais chaque semaine, mais aujourd'hui j'y vais pour la première fois seul.", grammarFocus: "g-75-2",
+        wordBank: ["Chodzę", "tam", "co", "tydzień", "ale", "dzisiaj", "idę", "tam", "pierwszy", "raz", "sam", "idziemy", "chodziłem", "tygodnia", "sama"] },
+      { id: "s-75-4", pl: "Nie tyle jeździmy po Polsce, ile wracamy w to samo miejsce.", fr: "Nous ne voyageons pas tant à travers la Pologne que nous revenons au même endroit.", grammarFocus: "g-75-2",
+        wordBank: ["Nie", "tyle", "jeździmy", "po", "Polsce", "ile", "wracamy", "w", "to", "samo", "miejsce", "jedziemy", "jeździliśmy", "wracaliśmy", "miejsca"] }
+    ],
+    dialogues: [
+      {
+        id: "d-75-1",
+        title: "Un désaccord à table",
+        lines: [
+          { who: "A", pl: "Nie zgadzam się z tobą, i to całkowicie.", fr: "Je ne suis pas d'accord avec toi, et pas du tout." },
+          { who: "B", pl: "Owszem, rozumiem, ale posłuchaj jeszcze jednego argumentu.", fr: "Oui, je comprends, mais écoute encore un argument." },
+          { who: "A", pl: "Proszę, tylko krótko, bo goście już czekają.", fr: "Vas-y, mais brièvement, parce que les invités attendent déjà." },
+          { who: "B", pl: "Chodzi mi tylko o to, że nikt tu nikogo nie oszukał.", fr: "Ce que je veux dire, c'est seulement que personne ici n'a trompé personne." },
+          { who: "A", pl: "To brzmi jak ustępstwo, a nie jak argument.", fr: "Ça sonne comme une concession, pas comme un argument." },
+          { who: "B", pl: "Wprawdzie brzmi jak ustępstwo, jednak zmienia całą rozmowę.", fr: "Certes ça sonne comme une concession, pourtant cela change toute la conversation.",
+            target: true, wordBank: ["Wprawdzie", "brzmi", "jak", "ustępstwo", "jednak", "zmienia", "całą", "rozmowę", "chociaż", "zmieniło", "cała", "rozmowa"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-75-1",
+        title: "Rozmowa po polsku",
+        questionLang: "pl",
+        paragraphs: [
+          "Obcokrajowcy, którzy uczą się polskiego, dziwią się zwykle dwa razy. Najpierw temu, jak długo Polacy rozmawiają przy stole, a potem temu, jak łatwo przechodzą od żartu do poważnego sporu i z powrotem do żartu.",
+          "W polskiej rozmowie przerwanie komuś zdania nie zawsze jest niegrzeczne. Bywa odczytywane jako dowód zainteresowania, zwłaszcza w gronie znajomych. Wprawdzie w sytuacji oficjalnej lepiej poczekać na swoją kolej, jednak w domu milczenie może zostać uznane za obojętność.",
+          "Ważniejsze od tego, kto mówi, jest to, jak się nie zgadza. Polski daje na to całą skalę form. Można zacząć od owszem, ale, można otworzyć zdanie słowem wprawdzie, a można też ustąpić tylko częściowo: nie tyle się mylisz, ile patrzysz na to z innej strony.",
+          "Osobna sprawa to czasowniki ruchu, o które potyka się każdy uczący się polskiego. Idę do pracy znaczy dzisiaj, teraz, w jedną stronę. Chodzę do pracy znaczy zawsze, codziennie, tam i z powrotem. Ta sama różnica dzieli jadę od jeżdżę oraz lecę od latam.",
+          "Nieporozumienia rodzą się częściej z tonu niż ze słów. Krótkie no tak może oznaczać zgodę, zmęczenie albo ironię, zależnie od tego, jak zostanie wypowiedziane. Dlatego warto pytać, zamiast zgadywać, co rozmówca miał na myśli.",
+          "Kto rozmawia po polsku często, zauważa w końcu rzecz najważniejszą: spór nie kończy rozmowy. Można się nie zgadzać przez dwie godziny, a potem razem sprzątać ze stołu. Pod warunkiem że nikt nie potraktował argumentu jako zarzutu wobec osoby."
+        ],
+        questions: [
+          { id: "rq-75-1", question: "Co dziwi obcokrajowców najpierw?",
+            options: ["To, jak długo Polacy rozmawiają przy stole", "To, jak rzadko Polacy się kłócą", "To, jak szybko kończą kolację"], answer: "To, jak długo Polacy rozmawiają przy stole" },
+          { id: "rq-75-2", question: "Jak bywa odczytywane przerwanie komuś zdania w gronie znajomych?",
+            options: ["Jako dowód zainteresowania", "Jako poważna obraza", "Jako znak zmęczenia"], answer: "Jako dowód zainteresowania" },
+          { id: "rq-75-3", question: "Co znaczy zdanie « chodzę do pracy »?",
+            options: ["Zawsze, codziennie, tam i z powrotem", "Dzisiaj, teraz, w jedną stronę", "Nigdy więcej tam nie pójdę"], answer: "Zawsze, codziennie, tam i z powrotem" },
+          { id: "rq-75-4", question: "Z czego według tekstu częściej rodzą się nieporozumienia?",
+            options: ["Z tonu wypowiedzi", "Z użytych słów", "Z długości rozmowy"], answer: "Z tonu wypowiedzi" },
+          { id: "rq-75-5", question: "Pod jakim warunkiem spór nie kończy rozmowy?",
+            options: ["Jeśli nikt nie potraktował argumentu jako zarzutu wobec osoby", "Jeśli rozmowa trwała krócej niż dwie godziny", "Jeśli wszyscy w końcu się zgodzili"], answer: "Jeśli nikt nie potraktował argumentu jako zarzutu wobec osoby" }
+        ]
+      }
+    ],
+    productions: [
+      { id: "p-75-1", prompt: "Traduis en concédant d'abord : « Tu as certes raison, pourtant cela ne change rien. »",
+        answers: ["Wprawdzie masz rację, jednak to nic nie zmienia.", "Owszem, masz rację, ale to nic nie zmienia."],
+        grammarFocus: "g-75-1", hint: "wprawdzie… jednak, ou bien owszem… ale" },
+      { id: "p-75-2", prompt: "Traduis avec une condition : « J'accepte, à condition que tu m'écoutes jusqu'au bout. »",
+        answers: ["Zgadzam się, pod warunkiem że wysłuchasz mnie do końca.", "Zgodzę się, pod warunkiem że wysłuchasz mnie do końca."],
+        grammarFocus: "g-75-1", hint: "pod warunkiem że + verbe conjugué" },
+      { id: "p-75-3", prompt: "Traduis en opposant l'habituel au ponctuel : « D'habitude je vais au théâtre à pied, mais aujourd'hui j'y vais en voiture. »",
+        answers: ["Zwykle chodzę do teatru pieszo, ale dzisiaj jadę samochodem.", "Zazwyczaj chodzę do teatru pieszo, ale dzisiaj jadę samochodem."],
+        grammarFocus: "g-75-2", hint: "chodzę (l'habitude) contre jadę (ce trajet-ci)" }
+    ]
   }
 ];

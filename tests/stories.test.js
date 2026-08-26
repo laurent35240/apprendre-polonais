@@ -7,7 +7,7 @@
      - `wordBank ⊇ mots(pl)` (une réplique qu'aucune combinaison de tuiles ne
        peut former) ;
      - `answer ∈ options` et présence du marqueur `_____` pour un trou ;
-     - unicité des ids d'épreuve, ET disjonction avec les 816 item-ids des
+     - unicité des ids d'épreuve, ET disjonction avec les 1161 item-ids des
        leçons : les deux familles cohabitent dans la MÊME map `lessons` /
        `items` de localStorage, une collision écraserait de la progression.
 
@@ -39,8 +39,8 @@ const mots = (s) => Speech.normalize(s).split(/\s+/).filter(Boolean);
 
 /* ------------------------------ structure ---------------------------- */
 describe("structure des histoires", () => {
-  it("3 histoires, ids uniques", () => {
-    expect(POLISH_STORIES).toHaveLength(3);
+  it("4 histoires, ids uniques", () => {
+    expect(POLISH_STORIES).toHaveLength(4);
     expect(new Set(POLISH_STORIES.map((s) => s.id)).size).toBe(POLISH_STORIES.length);
   });
 
@@ -50,7 +50,7 @@ describe("structure des histoires", () => {
   });
 
   it("trailIndex désigne un sentier qui existe vraiment", () => {
-    // 51 leçons en paquets de 5 → 11 sentiers (indices 0..10).
+    // 75 leçons en paquets de 5 → 15 sentiers (indices 0..14).
     const nbSentiers = Math.ceil(POLISH_LESSONS.length / 5);
     for (const st of POLISH_STORIES) {
       expect(Number.isInteger(st.trailIndex), st.id).toBe(true);

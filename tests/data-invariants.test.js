@@ -1,7 +1,7 @@
 /* =====================================================================
    INVARIANTS DE DONNÉES — data/lessons.js et data/badges.js
    ---------------------------------------------------------------------
-   Ces contraintes ne sont PAS exprimables en TypeScript (unicité sur 947 ids,
+   Ces contraintes ne sont PAS exprimables en TypeScript (unicité sur 1161 ids,
    « exactement une ligne target », wordBank ⊇ mots(pl), clés étrangères…) :
    ce fichier est donc le seul filet possible.
    ===================================================================== */
@@ -46,22 +46,22 @@ const mots = (s) => Speech.normalize(s).split(/\s+/).filter(Boolean);
 
 /* ------------------------------ structure ---------------------------- */
 describe("structure", () => {
-  it("70 leçons, ids uniques", () => {
-    expect(POLISH_LESSONS).toHaveLength(70);
-    expect(new Set(POLISH_LESSONS.map((l) => l.id)).size).toBe(70);
+  it("75 leçons, ids uniques", () => {
+    expect(POLISH_LESSONS).toHaveLength(75);
+    expect(new Set(POLISH_LESSONS.map((l) => l.id)).size).toBe(75);
   });
 
-  it("1086 item-ids au total, tous uniques", () => {
-    expect(vocab).toHaveLength(776);
-    expect(sentences).toHaveLength(280);
-    expect(dialogues).toHaveLength(30);
-    expect(tousLesIds).toHaveLength(1086);
-    expect(new Set(tousLesIds).size).toBe(1086);
+  it("1161 item-ids au total, tous uniques", () => {
+    expect(vocab).toHaveLength(826);
+    expect(sentences).toHaveLength(300);
+    expect(dialogues).toHaveLength(35);
+    expect(tousLesIds).toHaveLength(1161);
+    expect(new Set(tousLesIds).size).toBe(1161);
   });
 
-  it("order est exactement [1..70]", () => {
+  it("order est exactement [1..75]", () => {
     const ordres = POLISH_LESSONS.map((l) => l.order).sort((a, b) => a - b);
-    expect(ordres).toEqual(Array.from({ length: 70 }, (_, i) => i + 1));
+    expect(ordres).toEqual(Array.from({ length: 75 }, (_, i) => i + 1));
   });
 
   it("chaque leçon a 4 phrases et 2 notes de grammaire", () => {
@@ -69,8 +69,8 @@ describe("structure", () => {
       expect(l.sentences, l.id).toHaveLength(4);
       expect(l.grammarNotes, l.id).toHaveLength(2);
     }
-    expect(sentences).toHaveLength(280);
-    expect(grammarNotes).toHaveLength(140);
+    expect(sentences).toHaveLength(300);
+    expect(grammarNotes).toHaveLength(150);
   });
 
   it("les champs obligatoires sont présents partout", () => {
@@ -104,7 +104,7 @@ describe("dialogues", () => {
       expect(cibles[0].wordBank, d.id).toBeTruthy();
     }
     // makeDialogue retourne null sans cible, et session.js l'ignore en silence.
-    expect(dialogues).toHaveLength(30);
+    expect(dialogues).toHaveLength(35);
   });
 
   it("la cible est la dernière ligne, et c'est B qui parle", () => {
@@ -126,7 +126,7 @@ describe("dialogues", () => {
 
 /* ------------------------------- wordBank ---------------------------- */
 describe("wordBank", () => {
-  // 310 exercices « build » : 280 phrases + 30 répliques cibles.
+  // 335 exercices « build » : 300 phrases + 35 répliques cibles.
   const casBuild = [
     ...sentences.map((s) => ({ id: s.id, pl: s.pl, bank: s.wordBank })),
     ...dialogues.map((d) => {
@@ -135,8 +135,8 @@ describe("wordBank", () => {
     })
   ];
 
-  it("couvre tous les mots normalisés de pl (310 cas) — sinon l'exercice est insoluble", () => {
-    expect(casBuild).toHaveLength(310);
+  it("couvre tous les mots normalisés de pl (335 cas) — sinon l'exercice est insoluble", () => {
+    expect(casBuild).toHaveLength(335);
     for (const c of casBuild) {
       const banque = c.bank.map((w) => Speech.normalize(w));
       for (const m of mots(c.pl))
@@ -167,7 +167,7 @@ describe("grammaire", () => {
         n++;
       }
     }
-    expect(n).toBe(280);
+    expect(n).toBe(300);
   });
 
   it("toutes les notes de grammaire sont référencées (réciproque)", () => {
@@ -256,9 +256,9 @@ describe("difficulté des leçons B1/B2 (order >= 66)", () => {
    map `localStorage`, d'où le test de disjonction — le même raisonnement que
    pour les ids d'épreuve d'histoire. */
 describe("lectures (readings)", () => {
-  it("8 lectures, 35 questions, ids uniques", () => {
-    expect(readings).toHaveLength(8);
-    expect(questionsLecture).toHaveLength(35);
+  it("13 lectures, 60 questions, ids uniques", () => {
+    expect(readings).toHaveLength(13);
+    expect(questionsLecture).toHaveLength(60);
     expect(new Set(readings.map((r) => r.id)).size).toBe(readings.length);
     expect(new Set(questionsLecture.map((q) => q.id)).size).toBe(questionsLecture.length);
   });
@@ -297,8 +297,8 @@ describe("lectures (readings)", () => {
 });
 
 describe("productions libres (write)", () => {
-  it("28 productions, ids uniques", () => {
-    expect(productions).toHaveLength(28);
+  it("43 productions, ids uniques", () => {
+    expect(productions).toHaveLength(43);
     expect(new Set(productions.map((pr) => pr.id)).size).toBe(productions.length);
   });
 

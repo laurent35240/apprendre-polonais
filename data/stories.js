@@ -512,5 +512,126 @@ export const POLISH_STORIES = [
         }
       }
     ]
+  },
+  /* ================= Sentier 15 — le sentier des voix ================= */
+  /* Révise ce que le sentier 15 vient d'enseigner, dans l'ordre où il l'a
+     enseigné : voix impersonnelle en -no/-to (podpisano, odzyskano, pokazywano),
+     participe actif en -ący (strajkujący), passif imperfectif (jest pokazywana),
+     `się` impersonnel (idzie się, mówi się), irréel du passé (gdyby nie…,
+     powinniśmy byli), modalisation (podobno), numéraux obliques et collectifs
+     (z dwoma braćmi, z trojgiem dzieci), régimes fixes (interesować się +
+     instrumental), concession fine (wprawdzie… jednak, nie tyle… ile, pod
+     warunkiem że) et l'opposition déterminé / indéterminé (idzie się / jeżdżę). */
+  {
+    id: "story-15-gdansk",
+    trailIndex: 14,
+    icon: "⚓",
+    title: "Brama numer dwa",
+    titleFr: "La porte numéro deux",
+    mascotIntro:
+      "Żubr et Bocian descendent du train à Gdańsk. Orzeł les attend devant l'ancienne porte du chantier naval, et l'histoire d'août 1980 n'est pas encore refermée. ⚓",
+    scenes: [
+      {
+        lines: [
+          { who: "N", pl: "W sobotni poranek Żubr i Bocian wysiedli z pociągu w Gdańsku.", fr: "Un samedi matin, Żubr et Bocian descendirent du train à Gdańsk." },
+          { who: "Ż", pl: "Podobno stąd do stoczni idzie się jakieś dwadzieścia minut.", fr: "Il paraît que d'ici, on met une vingtaine de minutes à pied jusqu'au chantier naval." },
+          { who: "B", pl: "Owszem, ale ja jeżdżę tu co roku i zawsze wolę tramwaj.", fr: "Oui bien sûr, mais moi je viens ici chaque année et je préfère toujours le tram." },
+          { who: "Ż", pl: "Wprawdzie tramwaj jest szybszy, jednak chciałbym zobaczyć miasto.", fr: "Certes le tram est plus rapide, pourtant j'aimerais voir la ville." },
+          { who: "B", pl: "Zgoda, pod warunkiem że nie będziesz narzekał na deszcz.", fr: "D'accord, à condition que tu ne te plaignes pas de la pluie." }
+        ],
+        step: {
+          kind: "quiz",
+          id: "st-15-quiz1",
+          question: "Co jest prawdą? Wybierz dwie odpowiedzi.",
+          questionFr: "Qu'est-ce qui est vrai ? Choisis deux réponses.",
+          options: [
+            "Bocian przyjeżdża do Gdańska co roku",
+            "Żubr chce iść pieszo, żeby zobaczyć miasto",
+            "Bocian woli chodzić pieszo",
+            "Pociąg przyjechał późnym wieczorem"
+          ],
+          answers: ["Bocian przyjeżdża do Gdańska co roku", "Żubr chce iść pieszo, żeby zobaczyć miasto"]
+        }
+      },
+      {
+        lines: [
+          { who: "N", pl: "Przy dawnej bramie numer dwa wisiały wielkie drewniane tablice.", fr: "Près de l'ancienne porte numéro deux étaient accrochées de grandes planches de bois." },
+          { who: "Ż", pl: "To tutaj podpisano porozumienie w sierpniu osiemdziesiątego roku?", fr: "C'est ici que l'accord a été signé en août 1980 ?" },
+          { who: "B", pl: "Tak. Mówi się, że te tablice pisano ręcznie w ciągu jednej nocy.", fr: "Oui. On dit que ces planches ont été écrites à la main en une seule nuit." },
+          { who: "O", pl: "Cześć! Nie wiedziałem, że interesujecie się tą historią.", fr: "Salut ! Je ne savais pas que vous vous intéressiez à cette histoire." },
+          { who: "Ż", pl: "Orzeł! Skąd się tu wziąłeś?", fr: "Orzeł ! D'où sors-tu ?" },
+          { who: "O", pl: "Mój dziadek był stoczniowcem. Przyjeżdżam tu z dwoma braćmi każdego sierpnia.", fr: "Mon grand-père était ouvrier du chantier naval. Je viens ici avec mes deux frères chaque mois d'août." }
+        ],
+        step: {
+          kind: "build",
+          id: "st-15-b1",
+          who: "Ż",
+          pl: "Gdyby nie ci ludzie, wolności nie odzyskano by tak szybko.",
+          fr: "Sans ces gens, la liberté n'aurait pas été retrouvée si vite.",
+          wordBank: ["Gdyby", "nie", "ci", "ludzie", "wolności", "nie", "odzyskano", "by", "tak", "szybko", "odzyskali", "wolność", "odzyskiwano"]
+        }
+      },
+      {
+        lines: [
+          { who: "N", pl: "Wewnątrz muzeum robotnicy strajkujący w stoczni patrzyli ze zdjęć prosto w oczy.", fr: "À l'intérieur du musée, les ouvriers en grève au chantier naval regardaient droit dans les yeux depuis les photos." },
+          { who: "B", pl: "Ta wystawa jest pokazywana od kilkunastu lat i wciąż się zmienia.", fr: "Cette exposition est présentée depuis une quinzaine d'années et elle change encore." },
+          { who: "Ż", pl: "Ilu ludzi zapisało się wtedy do Solidarności?", fr: "Combien de personnes se sont inscrites à Solidarność à l'époque ?" },
+          { who: "O", pl: "Prawie dziesięć milionów. Nigdy później żaden związek nie był tak duży.", fr: "Presque dix millions. Jamais ensuite aucun syndicat ne fut aussi grand." },
+          { who: "N", pl: "Żubr długo stał przed jedną fotografią i nic nie mówił.", fr: "Żubr resta longtemps devant une photographie sans rien dire." }
+        ],
+        step: {
+          kind: "gap",
+          id: "st-15-gap1",
+          who: "Ż",
+          sentence: "Ludzie _____ na tych zdjęciach wyglądają jak moi sąsiedzi.",
+          fr: "Les gens _____ sur ces photos ressemblent à mes voisins.",
+          answer: "strajkujący",
+          options: ["strajkujący", "strajkując", "strajkowali"]
+        }
+      },
+      {
+        lines: [
+          { who: "N", pl: "Na piętrze pokazywano film o trzynastym grudnia i o stanie wojennym.", fr: "À l'étage, on montrait un film sur le 13 décembre et sur l'état de guerre." },
+          { who: "B", pl: "Podobno decyzję przygotowywano od miesięcy, chociaż władza wszystkiego się wypierała.", fr: "Il paraît que la décision était préparée depuis des mois, bien que le pouvoir ait tout nié." },
+          { who: "O", pl: "Mój dziadek wrócił wtedy do domu dopiero po dwóch tygodniach.", fr: "Mon grand-père n'est alors rentré chez lui qu'au bout de deux semaines." },
+          { who: "Ż", pl: "Powinniśmy byli uczyć się tego w szkole znacznie dokładniej.", fr: "Nous aurions dû apprendre cela à l'école bien plus en détail." },
+          { who: "B", pl: "Wprawdzie uczyliśmy się dat, jednak nikt nie mówił nam o ludziach.", fr: "Certes nous apprenions des dates, pourtant personne ne nous parlait des gens." }
+        ],
+        step: {
+          kind: "quiz",
+          id: "st-15-quiz2",
+          question: "Czego według Bociana zabrakło w szkole?",
+          questionFr: "Que manquait-il à l'école, selon Bocian ?",
+          options: [
+            "Opowieści o konkretnych ludziach",
+            "Dat i najważniejszych wydarzeń",
+            "Filmów o stanie wojennym",
+            "Wycieczek szkolnych do Gdańska"
+          ],
+          answers: ["Opowieści o konkretnych ludziach"]
+        }
+      },
+      {
+        lines: [
+          { who: "N", pl: "Wyszli na dziedziniec, gdzie nad murem stały trzy wysokie krzyże.", fr: "Ils sortirent dans la cour, où trois hautes croix se dressaient au-dessus du mur." },
+          { who: "Ż", pl: "Nie tyle jestem zmęczony, ile potrzebuję chwili ciszy.", fr: "Je ne suis pas tant fatigué que j'ai besoin d'un instant de silence." },
+          { who: "O", pl: "Rozumiem. Ja też zawsze milczę tutaj przez kilka minut.", fr: "Je comprends. Moi aussi je me tais toujours ici pendant quelques minutes." },
+          { who: "B", pl: "Za rok przyjadę tu z trojgiem moich dzieci.", fr: "Dans un an, je viendrai ici avec mes trois enfants." },
+          { who: "Ż", pl: "A ja przyjadę z tobą, pod warunkiem że pojedziemy pociągiem.", fr: "Et moi je viendrai avec toi, à condition que nous prenions le train." },
+          { who: "N", pl: "Wieczorem wracali nad morze, a Gdańsk świecił za ich plecami.", fr: "Le soir, ils rentraient vers la mer, et Gdańsk brillait derrière leur dos." }
+        ],
+        step: {
+          kind: "match",
+          id: "st-15-match1",
+          pairs: [
+            { pl: "stoczniowiec", fr: "l'ouvrier des chantiers navals" },
+            { pl: "strajk", fr: "la grève" },
+            { pl: "wolność", fr: "la liberté" },
+            { pl: "podobno", fr: "il paraît que" },
+            { pl: "pod warunkiem że", fr: "à condition que" }
+          ]
+        }
+      }
+    ]
   }
 ];

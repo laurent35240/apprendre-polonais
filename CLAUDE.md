@@ -40,7 +40,7 @@ Le graphe est un DAG strict : `lessons → stories → badges → state → srs 
 speech → gamification → progress → cloud → exercises → session → ui →
 exercise-renderers → app`. `js/config.js` (secrets Firebase) n'a aucune
 dépendance et n'est importé que par `app.js`. Il n'y a **pas** de cycle State
-⇄ Gamification (Gamification → State : 14 références, l'inverse : 0), et
+⇄ Gamification (`gamification.js` importe `state.js`, jamais l'inverse), et
 `js/progress.js` est un module séparé **précisément pour ne pas en créer un**
 (il doit créditer l'XP et toucher les badges, ce que `state.js` ne peut pas) ;
 la logique de streak est dupliquée entre `state.js rolloverDay()` et
@@ -49,7 +49,7 @@ la logique de streak est dupliquée entre `state.js rolloverDay()` et
 besoin de `State`/`Progress`, jamais l'inverse, et n'importe pas `ui.js` (il
 renvoie des faits, `app.js` décide des toasts). `js/exercise-renderers.js`
 porte tout le cycle de vie d'une session d'exercices (déroulé
-question→réponse→feedback→suite et les 19 renderers par type) ; il reçoit
+question→réponse→feedback→suite et un renderer par type d'exercice) ; il reçoit
 `renderHome`/`updateHeader`/`renderSummary` via un `init()` plutôt que par
 import pour rester en aval du DAG, `app.js` restant l'unique module qui
 importe dans les deux sens.
@@ -98,7 +98,7 @@ mot, et ce fichier rend l'accident visible en revue.
 **Aucun fichier `.ts`** : le typage se fait par JSDoc, avec les déclarations
 ambiantes de `types/app.d.ts` (référençables sans `import`) et `tsc --noEmit`
 comme porte de revue. `checkJs` est **faux** dans `tsconfig.json` : le typage est
-en **opt-in** par `// @ts-check` en tête de fichier. Les 10 fichiers de `js/` et
+en **opt-in** par `// @ts-check` en tête de fichier. Tous les fichiers de `js/` et
 `data/` l'ont ; les tests non (26 erreurs de la famille `.find()` → `T |
 undefined`, et JSDoc n'a pas d'opérateur `!` — chaque site coûterait un cast
 illisible).
@@ -190,10 +190,10 @@ doit d'abord **verser `pendingSec`** dans l'état, *puis* écrire. **Ne pas ajou
 encore en mémoire. Injecter un état propre, ou recharger deux fois.
 
 **Écrire dans l'état passe par `js/progress.js`**, jamais par `State.get()`.
-Les 9 intentions (`answerRecorded`, `sessionFinished`, `storyAnswerRecorded`,
+Les 11 intentions (`answerRecorded`, `sessionFinished`, `storyAnswerRecorded`,
 `storyFinished`, `timeSpent`, `dayRolledOver`, `pronunciationPerfect`,
 `settingChanged`, `progressImported` /
-`progressReset`) appliquent la mutation, déclarent les chemins via
+`progressReset`, `cloudMerged`) appliquent la mutation, déclarent les chemins via
 `State.touch()` et programment l'écriture. `State.get()` reste pour les
 **lectures**. L'invariant est verrouillé par un grep sur `app.js` dans
 `tests/progress.test.js`, pas par convention.
@@ -237,15 +237,15 @@ n'est **pas** commitée (dépôt public) ; `.gitignore` couvre
 
 **Module responsibilities:**
 - `js/state.js` — all user progression, persisted to `localStorage` under key `polski-zubr-v1` (cf. § Persistance)
-- `js/progress.js` — les 9 **intentions** de progression : le seul chemin d'écriture dans l'état
+- `js/progress.js` — les 11 **intentions** de progression : le seul chemin d'écriture dans l'état
 - `js/cloud.js` — synchro multi-appareils (Firebase, cf. § Synchronisation) : auth par lien magique, push/pull Firestore
 - `js/srs.js` — Leitner spaced-repetition scheduling (box 0–5, due dates)
 - `js/speech.js` — Web Speech API wrappers (TTS + recognition)
 - `js/gamification.js` — XP, levels, streak, daily goal (30 min), badge checks
-- `js/exercises.js` — exercise generation and answer checking for all types (MCQ, listen, type, word-bank/build, fill-in/cloze, pronunciation, dialogue) + les 4 épreuves d'histoire (cf. § Histoires bonus)
+- `js/exercises.js` — exercise generation and answer checking for all types (MCQ, listen, type, word-bank/build, fill-in/cloze, pronunciation, dialogue, reading, write) + les 4 épreuves d'histoire (cf. § Histoires bonus)
 - `js/session.js` — builds a session array mixing new items + due SRS reviews ; `buildStorySession` pour les histoires (ordre du récit, sans révisions)
 - `js/ui.js` — DOM helpers, mascotte, toasts, confetti, sounds
-- `js/exercise-renderers.js` — le cycle de vie complet d'une session d'exercice (state machine + les 19 renderers par type, cf. § Architecture)
+- `js/exercise-renderers.js` — le cycle de vie complet d'une session d'exercice (state machine + un renderer par type d'exercice, cf. § Architecture)
 - `js/config.js` — clés de config Firebase (`FIREBASE_CONFIG`), aucune dépendance
 - `js/app.js` — screen navigation, home screen (sentiers, recherche de leçons), DOMContentLoaded boot
 
@@ -388,8 +388,8 @@ depuis des tuiles, réutilise `appendWordBankPicker`), `gap` → `story-gap`
 (choisir le mot manquant parmi des tuiles — distinct du `cloze` des leçons, qui
 est en saisie libre et choisit lui-même le mot caché), `match` → `story-match`
 (relier PL↔FR, correction en **tout ou rien**). Les quatre partagent
-`appendSceneContext` (`js/app.js`), qui affiche les répliques de la scène et les
-lit à voix haute. `who` ∈ `{"Ż", "B", "N"}` — `"N"` est le **narrateur**, rendu
+`appendSceneContext` (`js/exercise-renderers.js`), qui affiche les répliques de la scène et les
+lit à voix haute. `who` ∈ `{"Ż", "B", "O", "N"}` (`"O"` = Orzeł) — `"N"` est le **narrateur**, rendu
 en pleine largeur (`.story-narrator`) et laissé sur la voix par défaut par
 `ttsOptsFor`, sans quoi il parlerait comme Żubr.
 
@@ -403,7 +403,8 @@ depuis la table `CHARACTERS` de `js/ui.js` — convention de nommage
 `<personnage>-head.png` dans `public/assets/img/`. Żubr **réutilise
 `zubr-head.png`**, qui sert déjà d'icône PWA (même style, rien à dupliquer) ;
 `bocian-head.png` a été généré avec Gemini en prenant le premier comme référence
-de style. Ajouter un personnage se fait dans cette table, et nulle part ailleurs.
+de style. Ajouter un personnage se fait dans cette table, plus la liste `PERSOS`
+de `tests/assets-paths.test.js`, qui vérifie que son image existe.
 
 ⚠️ `characterImg` rend **`null`** pour un `who` inconnu, donc pour le narrateur
 `"N"`. Ce n'est pas un cas d'échec, c'est le mécanisme : combiné au fait que
@@ -430,7 +431,7 @@ par `Exercises.check`.
 
 ## Content editing
 
-All pedagogical content lives in `data/lessons.js`. To add or fix vocabulary/grammar, edit only that file. Item `id` values (e.g. `v-11-...`) must remain stable — they are the SRS keys in localStorage.
+All lesson content lives in `data/lessons.js` (bonus stories live in `data/stories.js`). To add or fix vocabulary/grammar, edit only that file. Item `id` values (e.g. `v-11-...`) must remain stable — they are the SRS keys in localStorage.
 
 **`wordBank` field on sentences:** used by the `build` exercise (reconstruct the sentence from tiles). It should contain the real sentence words **plus distractors** (wrong but plausible alternatives). The `cloze` exercise (fill-in-the-blank) always derives its words from `sentence.pl` directly — distractors in `wordBank` are ignored there.
 
@@ -454,7 +455,7 @@ test le vérifie. Quatre contraintes à respecter, toutes verrouillées :
 Il n'y a **aucun plafond** de tuiles : `appendWordBankPicker` rend tout ce qu'on
 met dans la banque. Mesuré à 15 tuiles, le repli sur 3 lignes reste propre.
 
-**`dialogues` field on a lesson (optional):** powers the `dialogue` exercise (reconstruct one reply of a mini-dialogue in context). Shape: `{ id, title, lines: [{ who: "A"|"B", pl, fr, target?, wordBank? }] }`. Exactly **one** line must have `target: true` — that's the reply the learner rebuilds from a tile bank (`wordBank` follows the same real-words-plus-distractors rule as `build`; the correct tiles in order must equal the target `pl` after `normalize`). The other lines are shown as context bubbles with audio. Reuses the `build` answer-checking path (`js/exercises.js` `check`). Rendered by `renderDialogue` (`js/app.js`), styled `.dialogue*` (`css/styles.css`).
+**`dialogues` field on a lesson (optional):** powers the `dialogue` exercise (reconstruct one reply of a mini-dialogue in context). Shape: `{ id, title, lines: [{ who: "A"|"B", pl, fr, target?, wordBank? }] }`. Exactly **one** line must have `target: true` — that's the reply the learner rebuilds from a tile bank (`wordBank` follows the same real-words-plus-distractors rule as `build`; the correct tiles in order must equal the target `pl` after `normalize`). The other lines are shown as context bubbles with audio. Reuses the `build` answer-checking path (`js/exercises.js` `check`). Rendered by `renderDialogue` (`js/exercise-renderers.js`), styled `.dialogue*` (`css/styles.css`).
 
 **`readings` field on a lesson (optional):** powers the `reading` exercise
 (compréhension écrite). Shape: `{ id, title, paragraphs: string[], questionLang?:

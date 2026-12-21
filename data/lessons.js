@@ -5304,5 +5304,662 @@ export const POLISH_LESSONS = [
         answers: ["Zwykle chodzę do teatru pieszo, ale dzisiaj jadę samochodem.", "Zazwyczaj chodzę do teatru pieszo, ale dzisiaj jadę samochodem."],
         grammarFocus: "g-75-2", hint: "chodzę (l'habitude) contre jadę (ce trajet-ci)" }
     ]
+  },
+  /* =============================== 76 ================================ */
+  {
+    id: "lesson-76",
+    order: 76,
+    title: "Wynajem mieszkania — louer un appartement",
+    theme: "logement",
+    mascotIntro:
+      "Żubr cherche un appartement à louer. Avant de signer, il faudra savoir où se trouve chaque meuble, et à qui il appartient. 🔑",
+    grammarNotes: [
+      {
+        id: "g-76-1",
+        title: "Verbes de position : être posé ou poser",
+        explanationFr:
+          "Le polonais sépare l'ÉTAT (où est la chose ?) de l'ACTION de la placer (où la met-on ?), et il précise chaque fois la position. L'état : stać (être debout : une armoire, une lampe, une bouteille), leżeć (être couché à plat : un livre, un tapis, des clés), wisieć (être accroché : un tableau, un manteau). Ce sont des verbes d'état, imperfectifs, suivis du lieu : szafa stoi w rogu, obraz wisi nad łóżkiem. L'action a sa propre paire aspectuelle : stawiać / postawić (mettre debout), kłaść / położyć (poser à plat, avec un présent irrégulier kładę), wieszać / powiesić (accrocher). L'objet placé est à l'accusatif, et le lieu reste au locatif après w et na, comme en français : połóż klucze na stole. Pour « mettre dedans », on dit wkładać / włożyć do + génitif : włóż to do szafy.",
+        examples: [
+          {
+            pl: "Szafa stoi w rogu, a obraz wisi nad łóżkiem.",
+            fr: "L'armoire est dans le coin, et le tableau est accroché au-dessus du lit.",
+            note: "stać et wisieć décrivent un état : aucun mouvement"
+          },
+          {
+            pl: "Połóż klucze na stole, a płaszcz powieś w szafie.",
+            fr: "Pose les clés sur la table, et accroche le manteau dans l'armoire.",
+            note: "położyć et powiesić : l'objet à l'accusatif, le lieu au locatif"
+          }
+        ]
+      },
+      {
+        id: "g-76-2",
+        title: "Le possessif réfléchi swój",
+        explanationFr:
+          "Quand le possesseur est le SUJET de la proposition, le polonais emploie swój (swoja, swoje), à toutes les personnes : on sprząta swój pokój (il range sa propre chambre). Jego, jej et ich désignent alors QUELQU'UN D'AUTRE : on sprząta jego pokój veut dire qu'il range la chambre d'un autre homme. Le français laisse l'ambiguïté dans « il range sa chambre », le polonais la lève. À la 1re et à la 2e personne, mój et twój restent possibles (sprzątam mój pokój ou swój pokój) ; à la 3e personne, le choix est obligatoire. Swój se décline comme mój : swojego, swojej, swoim, swoją. Il ne s'emploie jamais DANS le sujet lui-même : jego żona mieszka w Krakowie, et non swoja żona.",
+        examples: [
+          {
+            pl: "Każdy najemca płaci za swój prąd i swoją wodę.",
+            fr: "Chaque locataire paie sa propre électricité et sa propre eau.",
+            note: "swój renvoie au sujet, każdy najemca"
+          },
+          {
+            pl: "Tomek rozmawia z Adamem o swojej pracy, a potem o jego planach.",
+            fr: "Tomek parle avec Adam de son travail à lui, puis des projets d'Adam.",
+            note: "swojej = celle de Tomek ; jego = ceux d'Adam"
+          }
+        ]
+      }
+    ],
+    vocabulary: [
+      { id: "v-76-wynajac", pl: "wynająć", fr: "louer (un logement)", category: "verbe",
+        example: { pl: "Chcę wynająć małe mieszkanie blisko centrum.", fr: "Je veux louer un petit appartement près du centre." } },
+      { id: "v-76-wlasciciel", pl: "właściciel", fr: "le propriétaire", category: "personne",
+        example: { pl: "Właściciel mieszka piętro wyżej.", fr: "Le propriétaire habite à l'étage au-dessus." } },
+      { id: "v-76-najemca", pl: "najemca", fr: "le locataire", category: "personne",
+        example: { pl: "Najemca płaci czynsz na początku miesiąca.", fr: "Le locataire paie le loyer au début du mois." } },
+      { id: "v-76-czynsz", pl: "czynsz", fr: "le loyer", category: "concept",
+        example: { pl: "Czynsz nie obejmuje prądu ani gazu.", fr: "Le loyer ne comprend ni l'électricité ni le gaz." } },
+      { id: "v-76-umowa-najmu", pl: "umowa najmu", fr: "le bail", category: "concept",
+        example: { pl: "Umowę najmu podpisaliśmy na rok.", fr: "Nous avons signé le bail pour un an." } },
+      { id: "v-76-szafa", pl: "szafa", fr: "l'armoire", category: "objet",
+        example: { pl: "Szafa stoi w przedpokoju.", fr: "L'armoire est dans l'entrée." } },
+      { id: "v-76-polka", pl: "półka", fr: "l'étagère", category: "objet",
+        example: { pl: "Książki leżą na najwyższej półce.", fr: "Les livres sont posés sur l'étagère du haut." } },
+      { id: "v-76-postawic", pl: "postawić", fr: "mettre / poser (debout)", category: "verbe",
+        example: { pl: "Postaw lampę obok kanapy.", fr: "Mets la lampe à côté du canapé." } },
+      { id: "v-76-polozyc", pl: "położyć", fr: "poser (à plat)", category: "verbe",
+        example: { pl: "Połóż dokumenty na biurku.", fr: "Pose les documents sur le bureau." } },
+      { id: "v-76-powiesic", pl: "powiesić", fr: "accrocher / suspendre", category: "verbe",
+        example: { pl: "Powiesiłem lustro w łazience.", fr: "J'ai accroché le miroir dans la salle de bains." } }
+    ],
+    sentences: [
+      { id: "s-76-1", pl: "Szafa stoi w rogu, a obraz wisi nad łóżkiem.", fr: "L'armoire est dans le coin, et le tableau est accroché au-dessus du lit.", grammarFocus: "g-76-1",
+        wordBank: ["Szafa", "stoi", "w", "rogu", "a", "obraz", "wisi", "nad", "łóżkiem", "stawia", "róg", "powiesił", "łóżko"] },
+      { id: "s-76-2", pl: "Połóż klucze na stole, a płaszcz powieś w szafie.", fr: "Pose les clés sur la table, et accroche le manteau dans l'armoire.", grammarFocus: "g-76-1",
+        wordBank: ["Połóż", "klucze", "na", "stole", "a", "płaszcz", "powieś", "w", "szafie", "leżą", "stół", "szafę", "wisi"] },
+      { id: "s-76-3", pl: "Każdy najemca płaci za swój prąd i swoją wodę.", fr: "Chaque locataire paie sa propre électricité et sa propre eau.", grammarFocus: "g-76-2",
+        wordBank: ["Każdy", "najemca", "płaci", "za", "swój", "prąd", "i", "swoją", "wodę", "jego", "swoja", "wody", "płacą"] },
+      { id: "s-76-4", pl: "Tomek rozmawia z Adamem o swojej pracy, a potem o jego planach.", fr: "Tomek parle avec Adam de son travail à lui, puis des projets d'Adam.", grammarFocus: "g-76-2",
+        wordBank: ["Tomek", "rozmawia", "z", "Adamem", "o", "swojej", "pracy", "a", "potem", "o", "jego", "planach", "swoich", "jej", "plany", "swoja"] }
+    ],
+    dialogues: [
+      {
+        id: "d-76-1",
+        title: "La visite de l'appartement",
+        lines: [
+          { who: "A", pl: "Dzień dobry, zapraszam. To jest salon, a tam jest kuchnia.", fr: "Bonjour, entrez. Voici le salon, et là-bas c'est la cuisine." },
+          { who: "B", pl: "Bardzo jasne mieszkanie. Czy meble zostają?", fr: "Un appartement très clair. Les meubles restent ?" },
+          { who: "A", pl: "Szafa i kanapa zostają, ale łóżko zabieram do swojego domu.", fr: "L'armoire et le canapé restent, mais j'emporte le lit dans ma maison." },
+          { who: "B", pl: "Rozumiem. A gdzie mogę postawić swoje biurko?", fr: "Je comprends. Et où est-ce que je peux mettre mon bureau ?" },
+          { who: "A", pl: "Najlepiej przy oknie, tam stało biurko poprzedniego najemcy.", fr: "Le mieux, c'est près de la fenêtre : le bureau du locataire précédent y était." },
+          { who: "B", pl: "Dobrze, postawię je przy oknie, a półki powieszę nad nim.", fr: "D'accord, je le mettrai près de la fenêtre, et j'accrocherai les étagères au-dessus.",
+            target: true, wordBank: ["Dobrze", "postawię", "je", "przy", "oknie", "a", "półki", "powieszę", "nad", "nim", "stawiam", "okno", "wiszą", "nią"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-76-1",
+        title: "Jak wynająć mieszkanie w Polsce",
+        questionLang: "pl",
+        paragraphs: [
+          "Kto przyjeżdża do Polski na dłużej, prędzej czy później musi wynająć mieszkanie. W dużych miastach, takich jak Warszawa, Kraków czy Wrocław, ogłoszeń jest bardzo dużo, ale dobre mieszkania znikają w ciągu kilku dni. Dlatego warto szukać wcześnie i mieć przygotowane wszystkie dokumenty.",
+          "Najpierw warto obejrzeć mieszkanie osobiście, bo zdjęcia w internecie często są ładniejsze niż rzeczywistość. Podczas wizyty dobrze jest sprawdzić, czy okna się zamykają, czy w łazience nie ma wilgoci i czy meble naprawdę stoją tam, gdzie stały na zdjęciach.",
+          "Potem podpisuje się umowę najmu. Właściciel zwykle prosi o kaucję, która wynosi tyle, ile czynsz za jeden albo dwa miesiące. Kaucja wraca do najemcy, kiedy ten się wyprowadza, pod warunkiem że niczego nie zniszczył.",
+          "Ważne jest też, co obejmuje czynsz. Czasem trzeba osobno płacić za prąd, gaz i internet, a rachunki przychodzą raz w miesiącu albo co dwa miesiące. Każdy najemca powinien więc dokładnie wiedzieć, za co płaci i ile.",
+          "Polacy mówią, że nowe mieszkanie staje się domem dopiero wtedy, gdy na ścianie wisi pierwszy obraz, a na półce leżą własne książki. Właściciel daje klucze, ale swoje miejsce każdy najemca musi urządzić sam."
+        ],
+        questions: [
+          { id: "rq-76-1", question: "Dlaczego warto obejrzeć mieszkanie osobiście?",
+            options: ["Bo zdjęcia w internecie często są ładniejsze niż rzeczywistość", "Bo właściciel nigdy nie wysyła zdjęć", "Bo ogłoszeń jest bardzo mało"], answer: "Bo zdjęcia w internecie często są ładniejsze niż rzeczywistość" },
+          { id: "rq-76-2", question: "Ile zwykle wynosi kaucja?",
+            options: ["Tyle, ile czynsz za jeden albo dwa miesiące", "Tyle, ile czynsz za cały rok", "Połowę czynszu za jeden miesiąc"], answer: "Tyle, ile czynsz za jeden albo dwa miesiące" },
+          { id: "rq-76-3", question: "Kiedy kaucja wraca do najemcy?",
+            options: ["Kiedy się wyprowadza i niczego nie zniszczył", "Kiedy podpisuje umowę najmu", "Co miesiąc razem z rachunkami"], answer: "Kiedy się wyprowadza i niczego nie zniszczył" },
+          { id: "rq-76-4", question: "Za co czasem trzeba płacić osobno?",
+            options: ["Za prąd, gaz i internet", "Za meble i klucze", "Za wizytę w mieszkaniu"], answer: "Za prąd, gaz i internet" },
+          { id: "rq-76-5", question: "Kiedy według Polaków nowe mieszkanie staje się domem?",
+            options: ["Gdy na ścianie wisi pierwszy obraz", "Gdy właściciel oddaje kaucję", "Gdy najemca podpisuje umowę"], answer: "Gdy na ścianie wisi pierwszy obraz" }
+        ]
+      }
+    ],
+    productions: [
+      { id: "p-76-1", prompt: "Traduis en choisissant le bon verbe de position : « Pose le livre sur l'étagère et mets la lampe à côté du lit. »",
+        answers: ["Połóż książkę na półce i postaw lampę obok łóżka.", "Połóż książkę na półce, a lampę postaw obok łóżka."],
+        grammarFocus: "g-76-1", hint: "położyć (à plat), postawić (debout) ; le lieu au locatif, obok + génitif" },
+      { id: "p-76-2", prompt: "Traduis avec un verbe d'état : « Le tableau est accroché au-dessus du canapé. »",
+        answers: ["Obraz wisi nad kanapą.", "Nad kanapą wisi obraz."],
+        grammarFocus: "g-76-1", hint: "wisieć, puis nad + instrumental" },
+      { id: "p-76-3", prompt: "Traduis en levant l'ambiguïté : « Anna loue son appartement (à elle) à un étudiant. »",
+        answers: ["Anna wynajmuje swoje mieszkanie studentowi.", "Anna wynajmuje studentowi swoje mieszkanie."],
+        grammarFocus: "g-76-2", hint: "swoje, car Anna est le sujet ; l'étudiant au datif" }
+    ]
+  },
+  /* =============================== 77 ================================ */
+  {
+    id: "lesson-77",
+    order: 77,
+    title: "W urzędzie — l'administration et le registre formel",
+    theme: "administration",
+    mascotIntro:
+      "Pour vivre en Pologne, il faut un PESEL, un meldunek et beaucoup de patience. Żubr t'apprend à parler, et à écrire, à l'administration. 🏛️",
+    grammarNotes: [
+      {
+        id: "g-77-1",
+        title: "Le registre formel : Pan, Pani, Państwo",
+        explanationFr:
+          "g-57-2 donnait les formules polies (chciałbym, mógłbym). Voici la grammaire qui les porte : le polonais ne vouvoie pas avec une 2e personne du pluriel, il parle à la 3e PERSONNE avec Pan (à un homme), Pani (à une femme) ou Państwo (à plusieurs personnes, ou à un couple, avec un verbe au pluriel). Czy Pan ma dowód? Czy Pani mogłaby podpisać? Czy Państwo już byli? Pan et Pani se déclinent : Pana, Panu, Panem ; Pani, Panią. Pour une consigne polie, proszę + infinitif : proszę wypełnić formularz (veuillez remplir le formulaire). À l'écrit, une lettre ou un e-mail s'ouvre par Szanowny Panie, Szanowna Pani ou Szanowni Państwo, et se ferme par Z poważaniem. La majuscule de Pan et Pani, dans un message, marque le respect.",
+        examples: [
+          {
+            pl: "Czy Pani mogłaby mi pomóc wypełnić ten wniosek?",
+            fr: "Pourriez-vous m'aider à remplir cette demande ?",
+            note: "Pani + verbe à la 3e personne, ici au conditionnel féminin"
+          },
+          {
+            pl: "Szanowni Państwo, w załączniku przesyłam brakujące dokumenty.",
+            fr: "Madame, Monsieur, vous trouverez en pièce jointe les documents manquants.",
+            note: "la formule d'ouverture d'un courrier officiel"
+          }
+        ]
+      },
+      {
+        id: "g-77-2",
+        title: "niech et l'impératif « faisons »",
+        explanationFr:
+          "g-34-1 donnait l'impératif à la 2e personne (zrób, idź). Deux formes complètent le tableau. Pour la 1re personne du pluriel (« faisons », « allons »), on ajoute -my à la forme de « tu » : zrób → zróbmy, złóż → złóżmy, zjedz → zjedzmy, chodź → chodźmy (allons-y). Pour la 3e personne, on emploie niech + présent ou futur perfectif : niech on zadzwoni (qu'il appelle). Comme Pan et Pani sont des 3e personnes, niech sert aussi à donner une consigne polie : niech Pan usiądzie (asseyez-vous). C'est plus direct que proszę + infinitif, mais toujours poli. Niech exprime enfin un souhait ou une concession : niech będzie (soit, d'accord), niech żyje! (vive… !).",
+        examples: [
+          {
+            pl: "Niech Pan usiądzie i chwilę poczeka.",
+            fr: "Asseyez-vous et attendez un instant.",
+            note: "niech + Pan + futur perfectif : la consigne polie"
+          },
+          {
+            pl: "Chodźmy najpierw do urzędu, a potem zjedzmy obiad.",
+            fr: "Allons d'abord à l'administration, et ensuite déjeunons.",
+            note: "chodź → chodźmy, zjedz → zjedzmy"
+          }
+        ]
+      }
+    ],
+    vocabulary: [
+      { id: "v-77-urzad", pl: "urząd", fr: "l'administration / le bureau officiel", category: "lieu",
+        example: { pl: "Urząd jest czynny od ósmej do szesnastej.", fr: "Le bureau est ouvert de huit heures à seize heures." } },
+      { id: "v-77-urzednik", pl: "urzędnik", fr: "le fonctionnaire / l'employé de bureau", category: "personne",
+        example: { pl: "Urzędnik poprosił mnie o paszport.", fr: "Le fonctionnaire m'a demandé mon passeport." } },
+      { id: "v-77-wniosek", pl: "wniosek", fr: "la demande (officielle)", category: "concept",
+        example: { pl: "Wniosek trzeba złożyć osobiście.", fr: "Il faut déposer la demande en personne." } },
+      { id: "v-77-formularz", pl: "formularz", fr: "le formulaire", category: "objet",
+        example: { pl: "Proszę wypełnić formularz drukowanymi literami.", fr: "Veuillez remplir le formulaire en majuscules." } },
+      { id: "v-77-meldunek", pl: "meldunek", fr: "la déclaration de domicile", category: "concept",
+        example: { pl: "Bez meldunku trudno załatwić niektóre sprawy.", fr: "Sans déclaration de domicile, il est difficile de régler certaines affaires." } },
+      { id: "v-77-dowod-osobisty", pl: "dowód osobisty", fr: "la carte d'identité", category: "objet",
+        example: { pl: "Niech Pan pokaże dowód osobisty.", fr: "Montrez votre carte d'identité, s'il vous plaît." } },
+      { id: "v-77-podpis", pl: "podpis", fr: "la signature", category: "concept",
+        example: { pl: "Brakuje jeszcze Pana podpisu.", fr: "Il manque encore votre signature." } },
+      { id: "v-77-zalatwic", pl: "załatwić", fr: "régler (une affaire)", category: "verbe",
+        example: { pl: "Załatwiłem wszystko w jeden dzień.", fr: "J'ai tout réglé en une journée." } },
+      { id: "v-77-zlozyc-wniosek", pl: "złożyć wniosek", fr: "déposer une demande", category: "verbe",
+        example: { pl: "Złożyłam wniosek o kartę pobytu.", fr: "J'ai déposé une demande de carte de séjour." } },
+      { id: "v-77-kolejka", pl: "kolejka", fr: "la file d'attente", category: "concept",
+        example: { pl: "W kolejce czekało jeszcze dziesięć osób.", fr: "Dix personnes attendaient encore dans la file." } }
+    ],
+    sentences: [
+      { id: "s-77-1", pl: "Czy Pani mogłaby podpisać ten wniosek tutaj?", fr: "Pourriez-vous signer cette demande ici, Madame ?", grammarFocus: "g-77-1",
+        wordBank: ["Czy", "Pani", "mogłaby", "podpisać", "ten", "wniosek", "tutaj", "mógłby", "Panią", "wniosku", "podpisała"] },
+      { id: "s-77-2", pl: "Proszę wypełnić ten formularz i oddać go w okienku.", fr: "Veuillez remplir ce formulaire et le rendre au guichet.", grammarFocus: "g-77-1",
+        wordBank: ["Proszę", "wypełnić", "ten", "formularz", "i", "oddać", "go", "w", "okienku", "wypełnij", "formularza", "oddaj", "jego"] },
+      { id: "s-77-3", pl: "Niech Pan usiądzie i chwilę poczeka.", fr: "Asseyez-vous et attendez un instant, Monsieur.", grammarFocus: "g-77-2",
+        wordBank: ["Niech", "Pan", "usiądzie", "i", "chwilę", "poczeka", "usiądź", "poczekaj", "siedzi", "Panu"] },
+      { id: "s-77-4", pl: "Chodźmy najpierw do urzędu, a potem zjedzmy obiad.", fr: "Allons d'abord à l'administration, et ensuite déjeunons.", grammarFocus: "g-77-2",
+        wordBank: ["Chodźmy", "najpierw", "do", "urzędu", "a", "potem", "zjedzmy", "obiad", "chodź", "urząd", "zjedz", "idziemy"] }
+    ],
+    dialogues: [
+      {
+        id: "d-77-1",
+        title: "Au guichet",
+        lines: [
+          { who: "A", pl: "Dzień dobry. W czym mogę Panu pomóc?", fr: "Bonjour. En quoi puis-je vous aider ?" },
+          { who: "B", pl: "Dzień dobry. Chciałbym złożyć wniosek o meldunek.", fr: "Bonjour. Je voudrais déposer une demande de déclaration de domicile." },
+          { who: "A", pl: "Proszę bardzo. Czy ma Pan umowę najmu i paszport?", fr: "Je vous en prie. Avez-vous votre bail et votre passeport ?" },
+          { who: "B", pl: "Mam umowę, ale paszport zostawiłem w domu.", fr: "J'ai le bail, mais j'ai laissé mon passeport à la maison." },
+          { who: "A", pl: "Niestety bez paszportu nie mogę przyjąć wniosku. Niech Pan wróci jutro.", fr: "Malheureusement, sans passeport, je ne peux pas accepter la demande. Revenez demain." },
+          { who: "B", pl: "Dobrze, niech będzie. Wrócę jutro rano z paszportem.", fr: "Bon, soit. Je reviendrai demain matin avec mon passeport.",
+            target: true, wordBank: ["Dobrze", "niech", "będzie", "wrócę", "jutro", "rano", "z", "paszportem", "wróć", "paszport", "będę", "wracam"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-77-1",
+        title: "Pierwsze tygodnie w urzędzie",
+        questionLang: "pl",
+        paragraphs: [
+          "Każdy, kto zamieszka w Polsce na dłużej, odwiedzi urząd więcej niż raz. Pierwszą sprawą jest zwykle meldunek, czyli informacja, pod jakim adresem się mieszka. Drugą jest numer PESEL, bez którego trudno założyć konto w banku albo zapisać się do lekarza.",
+          "W urzędzie najpierw pobiera się numerek i czeka w kolejce. Kiedy numer pojawi się na ekranie, idzie się do okienka. Urzędnik mówi do klienta Pan albo Pani i oczekuje tego samego. Mówienie do obcej osoby na ty jest w urzędzie niegrzeczne.",
+          "Wiele spraw można dziś załatwić przez internet. Wtedy pisze się wiadomość, która zaczyna się od słów Szanowni Państwo, a kończy formułą Z poważaniem. Do wiadomości dołącza się skany dokumentów.",
+          "Najczęstszy problem to brakujący dokument albo podpis. Urzędnik powie wtedy uprzejmie: niech Pan przyjdzie jeszcze raz. Warto więc przed wizytą sprawdzić na stronie urzędu, czego potrzeba.",
+          "Przydaje się też kilka zwrotów. Proszę wypełnić ten formularz, proszę podpisać tutaj, niech Pan chwilę poczeka: te zdania słyszy się w każdym urzędzie. Kto je rozumie, czuje się przy okienku znacznie pewniej.",
+          "Obcokrajowcy często narzekają na biurokrację, ale Polacy narzekają na nią tak samo. Najlepsza rada jest prosta: chodźmy do urzędu wcześnie rano, zabierzmy wszystkie dokumenty i miejmy dużo cierpliwości."
+        ],
+        questions: [
+          { id: "rq-77-1", question: "Do czego potrzebny jest numer PESEL według tekstu?",
+            options: ["Do założenia konta w banku i zapisania się do lekarza", "Do kupienia biletu na pociąg", "Do wynajęcia samochodu"], answer: "Do założenia konta w banku i zapisania się do lekarza" },
+          { id: "rq-77-2", question: "Co robi się najpierw w urzędzie?",
+            options: ["Pobiera się numerek i czeka w kolejce", "Od razu idzie się do okienka", "Dzwoni się do urzędnika"], answer: "Pobiera się numerek i czeka w kolejce" },
+          { id: "rq-77-3", question: "Jak zaczyna się oficjalna wiadomość?",
+            options: ["Od słów Szanowni Państwo", "Od słowa Cześć", "Od formuły Z poważaniem"], answer: "Od słów Szanowni Państwo" },
+          { id: "rq-77-4", question: "Jaki jest najczęstszy problem w urzędzie?",
+            options: ["Brakujący dokument albo podpis", "Zbyt krótka kolejka", "Niegrzeczny urzędnik"], answer: "Brakujący dokument albo podpis" },
+          { id: "rq-77-5", question: "Jaką radę daje tekst na końcu?",
+            options: ["Przyjść wcześnie rano ze wszystkimi dokumentami", "Załatwiać wszystko tylko przez telefon", "Nie chodzić do urzędu wcale"], answer: "Przyjść wcześnie rano ze wszystkimi dokumentami" }
+        ]
+      }
+    ],
+    productions: [
+      { id: "p-77-1", prompt: "Traduis en vouvoyant une femme : « Pourriez-vous m'aider ? »",
+        answers: ["Czy Pani mogłaby mi pomóc?", "Czy mogłaby mi Pani pomóc?"],
+        grammarFocus: "g-77-1", hint: "Pani + conditionnel à la 3e personne du féminin" },
+      { id: "p-77-2", prompt: "Traduis avec la consigne polie : « Veuillez signer ici. »",
+        answers: ["Proszę tutaj podpisać.", "Proszę podpisać tutaj.", "Proszę tu podpisać.", "Proszę podpisać tu."],
+        grammarFocus: "g-77-1", hint: "proszę + infinitif" },
+      { id: "p-77-3", prompt: "Traduis avec l'impératif de « nous » : « Allons à l'administration et déposons la demande. »",
+        answers: ["Chodźmy do urzędu i złóżmy wniosek.", "Idźmy do urzędu i złóżmy wniosek."],
+        grammarFocus: "g-77-2", hint: "chodź → chodźmy, złóż → złóżmy" }
+    ]
+  },
+  /* =============================== 78 ================================ */
+  {
+    id: "lesson-78",
+    order: 78,
+    title: "Bank i budżet — la banque, l'argent et les pourcentages",
+    theme: "argent",
+    mascotIntro:
+      "Un compte à ouvrir, un loyer à virer, des sondages pleins de pourcentages : Żubr sort sa calculette. Ici, les nombres s'écrivent en toutes lettres. 💰",
+    grammarNotes: [
+      {
+        id: "g-78-1",
+        title: "Fractions et pourcentages : pół, półtora, procent",
+        explanationFr:
+          "Pół (la moitié, un demi) est invariable et régit le génitif : pół godziny, pół roku. Półtora (masculin et neutre) et półtorej (féminin) signifient « un et demi » et régissent aussi le génitif singulier : półtora roku, półtorej godziny. Pour les autres demis, on dit « X i pół », et le nom suit le dernier élément au génitif : trzy i pół godziny, dwa i pół miliona. Ćwierć (un quart) est invariable : ćwierć wieku. Les fractions se disent avec un ordinal au féminin, car on sous-entend część (la partie) : jedna trzecia (un tiers), dwie trzecie (deux tiers). Procent se compte comme un nom ordinaire, mais reste invariable après dwa, trzy, cztery : dwa procent, pięć procent. Ce qui suit est au génitif : dwadzieścia procent mieszkańców. Avec un nombre à partir de cinq, et avec jedna trzecia, le verbe est au singulier : dwadzieścia procent mieszkańców oszczędza.",
+        examples: [
+          {
+            pl: "Na decyzję banku czekałem półtora miesiąca.",
+            fr: "J'ai attendu un mois et demi la décision de la banque.",
+            note: "miesiąc est masculin : półtora + génitif"
+          },
+          {
+            pl: "Dwadzieścia procent mieszkańców oszczędza na mieszkanie.",
+            fr: "Vingt pour cent des habitants économisent pour un logement.",
+            note: "procent + génitif pluriel, verbe au singulier"
+          }
+        ]
+      },
+      {
+        id: "g-78-2",
+        title: "Approximer une quantité : około, ponad, prawie, aż, tylko",
+        explanationFr:
+          "Pour arrondir un montant, le polonais a quelques mots à connaître, et un seul change le cas. Około (environ) est une préposition et régit le GÉNITIF : około dwudziestu tysięcy złotych, około tysiąca osób. Ponad (plus de), prawie (presque), mniej więcej (à peu près), co najmniej (au moins) et najwyżej (au plus) ne changent RIEN : ponad dwa tysiące, prawie sto złotych. Deux particules donnent ensuite un jugement sur la quantité : aż souligne qu'elle est grande ou surprenante (aż trzysta złotych, rien que ça), tylko et zaledwie qu'elle est petite (tylko sto złotych, seulement). Sur un verbe comme wynieść (s'élever à, se monter à) ou kosztować, le montant est à l'accusatif : rachunek wyniósł trzysta złotych.",
+        examples: [
+          {
+            pl: "Remont kosztował nas około dwudziestu tysięcy złotych.",
+            fr: "Les travaux nous ont coûté environ vingt mille zlotys.",
+            note: "około + génitif : dwadzieścia tysięcy → dwudziestu tysięcy"
+          },
+          {
+            pl: "Rachunek za prąd wyniósł aż trzysta złotych, a nie sto jak zwykle.",
+            fr: "La facture d'électricité s'est montée à trois cents zlotys, rien que ça, et non cent comme d'habitude.",
+            note: "aż : la somme est jugée étonnamment élevée"
+          }
+        ]
+      }
+    ],
+    vocabulary: [
+      { id: "v-78-konto", pl: "konto", fr: "le compte (bancaire)", category: "argent",
+        example: { pl: "Założyłem konto w banku obok domu.", fr: "J'ai ouvert un compte dans la banque à côté de chez moi." } },
+      { id: "v-78-przelew", pl: "przelew", fr: "le virement", category: "argent",
+        example: { pl: "Czynsz płacę przelewem na początku miesiąca.", fr: "Je paie le loyer par virement au début du mois." } },
+      { id: "v-78-kredyt", pl: "kredyt", fr: "le crédit / le prêt", category: "argent",
+        example: { pl: "Kupili mieszkanie na kredyt na trzydzieści lat.", fr: "Ils ont acheté l'appartement à crédit sur trente ans." } },
+      { id: "v-78-oszczednosci", pl: "oszczędności", fr: "les économies", category: "argent",
+        example: { pl: "Połowę oszczędności wydaliśmy na remont.", fr: "Nous avons dépensé la moitié de nos économies pour les travaux." } },
+      { id: "v-78-oszczedzac", pl: "oszczędzać", fr: "économiser / épargner", category: "verbe",
+        example: { pl: "Oszczędzam co miesiąc dziesięć procent pensji.", fr: "J'économise chaque mois dix pour cent de mon salaire." } },
+      { id: "v-78-wydatek", pl: "wydatek", fr: "la dépense", category: "argent",
+        example: { pl: "Największy wydatek to czynsz.", fr: "La plus grosse dépense, c'est le loyer." } },
+      { id: "v-78-polowa", pl: "połowa", fr: "la moitié", category: "nombre",
+        example: { pl: "Połowa mieszkańców miasta jeździ rowerem.", fr: "La moitié des habitants de la ville se déplace à vélo." } },
+      { id: "v-78-poltora", pl: "półtora", fr: "un et demi", category: "nombre",
+        example: { pl: "Czekałem półtora roku na to mieszkanie.", fr: "J'ai attendu cet appartement un an et demi." } },
+      { id: "v-78-cwierc", pl: "ćwierć", fr: "un quart", category: "nombre",
+        example: { pl: "Spłacamy kredyt już od ćwierć wieku.", fr: "Nous remboursons le crédit depuis déjà un quart de siècle." } },
+      { id: "v-78-procent", pl: "procent", fr: "le pour cent / le pourcentage", category: "nombre",
+        example: { pl: "Tylko pięć procent klientów narzeka.", fr: "Seulement cinq pour cent des clients se plaignent." } }
+    ],
+    sentences: [
+      { id: "s-78-1", pl: "Na decyzję banku czekałem półtora miesiąca.", fr: "J'ai attendu un mois et demi la décision de la banque.", grammarFocus: "g-78-1",
+        wordBank: ["Na", "decyzję", "banku", "czekałem", "półtora", "miesiąca", "półtorej", "miesiące", "decyzja", "czekam"] },
+      { id: "s-78-2", pl: "Dwadzieścia procent mieszkańców oszczędza na mieszkanie.", fr: "Vingt pour cent des habitants économisent pour un logement.", grammarFocus: "g-78-1",
+        wordBank: ["Dwadzieścia", "procent", "mieszkańców", "oszczędza", "na", "mieszkanie", "procenty", "mieszkańcy", "oszczędzają", "mieszkaniu"] },
+      { id: "s-78-3", pl: "Remont kosztował nas około dwudziestu tysięcy złotych.", fr: "Les travaux nous ont coûté environ vingt mille zlotys.", grammarFocus: "g-78-2",
+        wordBank: ["Remont", "kosztował", "nas", "około", "dwudziestu", "tysięcy", "złotych", "dwadzieścia", "tysiące", "złote", "kosztowało"] },
+      { id: "s-78-4", pl: "Rachunek za prąd wyniósł aż trzysta złotych, a nie sto jak zwykle.", fr: "La facture d'électricité s'est montée à trois cents zlotys, rien que ça, et non cent comme d'habitude.", grammarFocus: "g-78-2",
+        wordBank: ["Rachunek", "za", "prąd", "wyniósł", "aż", "trzysta", "złotych", "a", "nie", "sto", "jak", "zwykle", "wyniosła", "złote", "tylko", "prądu"] }
+    ],
+    dialogues: [
+      {
+        id: "d-78-1",
+        title: "À la banque",
+        lines: [
+          { who: "A", pl: "Dzień dobry. W czym mogę Pani pomóc?", fr: "Bonjour. En quoi puis-je vous aider, Madame ?" },
+          { who: "B", pl: "Chciałabym założyć konto i zamówić kartę.", fr: "Je voudrais ouvrir un compte et commander une carte." },
+          { who: "A", pl: "Oczywiście. Czy będzie Pani dostawać pensję na to konto?", fr: "Bien sûr. Allez-vous recevoir votre salaire sur ce compte ?" },
+          { who: "B", pl: "Tak, i chciałabym płacić z niego czynsz przelewem.", fr: "Oui, et je voudrais payer mon loyer depuis ce compte par virement." },
+          { who: "A", pl: "Konto jest darmowe, jeśli wpływa na nie co najmniej tysiąc złotych miesięcznie.", fr: "Le compte est gratuit s'il reçoit au moins mille zlotys par mois." },
+          { who: "B", pl: "To dobrze, bo zarabiam prawie dwa razy więcej.", fr: "Tant mieux, parce que je gagne presque deux fois plus.",
+            target: true, wordBank: ["To", "dobrze", "bo", "zarabiam", "prawie", "dwa", "razy", "więcej", "około", "dwóch", "mniej", "zarabiała"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-78-1",
+        title: "Ile Polacy oszczędzają?",
+        questionLang: "pl",
+        paragraphs: [
+          "Co roku banki i instytuty badawcze pytają Polaków o ich pieniądze. Wyniki takich sondaży pokazują, że sytuacja zmienia się szybko, ale niektóre przyzwyczajenia pozostają te same.",
+          "Według jednego z ostatnich badań prawie połowa Polaków oszczędza regularnie, czyli co miesiąc odkłada jakąś część pensji. Około dwudziestu procent ankietowanych przyznało jednak, że nie ma w ogóle oszczędności. Pozostali odkładają średnio około dziesięciu procent dochodów.",
+          "Na co Polacy oszczędzają najczęściej? Na pierwszym miejscu są pieniądze na trudne czasy, na drugim wakacje, a na trzecim mieszkanie. Kupno mieszkania to dla wielu rodzin największy wydatek w życiu, dlatego ponad połowa kupujących bierze kredyt.",
+          "Kredyt na mieszkanie spłaca się zwykle przez dwadzieścia albo trzydzieści lat. To długo: ćwierć wieku, a czasem więcej. Wiele osób woli więc najpierw wynajmować i oszczędzać, a dopiero potem kupić własne mieszkanie. Kiedy rosną stopy procentowe, rata kredytu może wzrosnąć nawet o jedną trzecią, a wtedy wiele rodzin musi ograniczyć inne wydatki.",
+          "Coraz więcej płatności odbywa się bez gotówki. Polacy płacą kartą, telefonem albo przelewem, a w niektórych sklepach gotówką płaci tylko co dziesiąty klient. Mimo to aż jedna trzecia ankietowanych mówi, że w domu zawsze trzyma trochę gotówki na wszelki wypadek."
+        ],
+        questions: [
+          { id: "rq-78-1", question: "Jaka część Polaków oszczędza regularnie?",
+            options: ["Prawie połowa", "Ćwierć", "Ponad dziewięćdziesiąt procent"], answer: "Prawie połowa" },
+          { id: "rq-78-2", question: "Ilu ankietowanych nie ma w ogóle oszczędności?",
+            options: ["Około dwudziestu procent", "Prawie połowa", "Jedna trzecia"], answer: "Około dwudziestu procent" },
+          { id: "rq-78-3", question: "Na co Polacy oszczędzają najczęściej?",
+            options: ["Na trudne czasy", "Na wakacje", "Na samochód"], answer: "Na trudne czasy" },
+          { id: "rq-78-4", question: "Jak długo zwykle spłaca się kredyt na mieszkanie?",
+            options: ["Dwadzieścia albo trzydzieści lat", "Półtora roku", "Pięć lat"], answer: "Dwadzieścia albo trzydzieści lat" },
+          { id: "rq-78-5", question: "Co mówi jedna trzecia ankietowanych?",
+            options: ["Że w domu zawsze trzyma trochę gotówki", "Że płaci wyłącznie gotówką", "Że nie ma żadnej karty"], answer: "Że w domu zawsze trzyma trochę gotówki" }
+        ]
+      }
+    ],
+    productions: [
+      { id: "p-78-1", prompt: "Traduis : « J'ai attendu une heure et demie à la banque. »",
+        answers: ["Czekałem w banku półtorej godziny.", "Czekałam w banku półtorej godziny.", "W banku czekałem półtorej godziny.", "W banku czekałam półtorej godziny.", "Czekałem półtorej godziny w banku.", "Czekałam półtorej godziny w banku."],
+        grammarFocus: "g-78-1", hint: "godzina est féminin : półtorej + génitif singulier" },
+      { id: "p-78-2", prompt: "Traduis : « La moitié de mon salaire part dans le loyer. »",
+        answers: ["Połowa mojej pensji idzie na czynsz.", "Pół mojej pensji idzie na czynsz."],
+        grammarFocus: "g-78-1", hint: "połowa ou pół + génitif ; iść na + accusatif" },
+      { id: "p-78-3", prompt: "Traduis en arrondissant : « Le loyer coûte environ deux mille zlotys. »",
+        answers: ["Czynsz kosztuje około dwóch tysięcy złotych.", "Czynsz wynosi około dwóch tysięcy złotych."],
+        grammarFocus: "g-78-2", hint: "około + génitif : dwa tysiące → dwóch tysięcy" }
+    ]
+  },
+  /* =============================== 79 ================================ */
+  {
+    id: "lesson-79",
+    order: 79,
+    title: "Media i wiadomości — la presse et l'actualité",
+    theme: "médias",
+    mascotIntro:
+      "Quelqu'un a dit quelque chose quelque part… Żubr ouvre le journal et apprend à démêler l'information de la rumeur. 📰",
+    grammarNotes: [
+      {
+        id: "g-79-1",
+        title: "Les indéfinis : ktoś, coś, -kolwiek, żaden",
+        explanationFr:
+          "Le polonais fabrique ses indéfinis à partir des mots interrogatifs. Avec -ś, on obtient « quelqu'un, quelque chose, quelque part » : kto → ktoś, co → coś, gdzie → gdzieś, kiedy → kiedyś, jaki → jakiś, czyj → czyjś. Ils se déclinent comme leur base, le -ś restant à la fin : kogoś, czegoś, komuś, z kimś. Avec -kolwiek, on obtient « n'importe qui, n'importe quoi » : ktokolwiek, cokolwiek, gdziekolwiek, kiedykolwiek. Avec ni-, on obtient la négation, qui exige toujours nie devant le verbe (g-06-2) : nikt, nic, nigdzie, nigdy. Żaden (żadna, żadne) veut dire « aucun » : il s'accorde comme un adjectif avec le nom qui le suit et exige lui aussi nie : nie czytam żadnej gazety. Le piège : nikt est un pronom (personne), żaden accompagne un nom (aucun journaliste).",
+        examples: [
+          {
+            pl: "Ktoś coś napisał w internecie, ale nikt tego nie sprawdził.",
+            fr: "Quelqu'un a écrit quelque chose sur internet, mais personne ne l'a vérifié.",
+            note: "ktoś, coś, puis nikt + nie : la double négation"
+          },
+          {
+            pl: "Nie czytam żadnej gazety, która nie podaje źródeł.",
+            fr: "Je ne lis aucun journal qui ne cite pas ses sources.",
+            note: "żadnej s'accorde avec gazety, au génitif après la négation"
+          }
+        ]
+      },
+      {
+        id: "g-79-2",
+        title: "Les conjonctions de temps : zanim, dopóki nie, odkąd, gdy tylko",
+        explanationFr:
+          "Kiedy et gdy (quand) sont acquis. Quatre conjonctions précisent l'ordre des événements. Zanim : avant que, avant de (zanim napiszesz, sprawdź). Dopóki nie : tant que… ne… pas, c'est-à-dire jusqu'à ce que (nie wyjdę, dopóki nie skończę) ; sans nie, dopóki veut dire simplement « tant que » (dopóki pada, siedzimy w domu). Odkąd : depuis que (odkąd mieszkam w Polsce, czytam polską prasę). Gdy tylko ou jak tylko : dès que (gdy tylko dostanę odpowiedź, zadzwonię). Une différence avec le français : pour un événement à venir, on met le FUTUR PERFECTIF après zanim, dopóki nie et gdy tylko, là où le français met un présent ou un subjonctif : zanim wyjdziesz (avant que tu partes), gdy tylko skończę (dès que j'aurai fini).",
+        examples: [
+          {
+            pl: "Zanim udostępnisz artykuł, sprawdź, kto go napisał.",
+            fr: "Avant de partager un article, vérifie qui l'a écrit.",
+            note: "zanim + futur perfectif udostępnisz"
+          },
+          {
+            pl: "Nie wyłączę telewizora, dopóki nie skończą się wiadomości.",
+            fr: "Je n'éteindrai pas la télévision avant la fin du journal.",
+            note: "dopóki nie : jusqu'à ce que, avec la négation obligatoire"
+          }
+        ]
+      }
+    ],
+    vocabulary: [
+      { id: "v-79-wiadomosci", pl: "wiadomości", fr: "les informations / le journal télévisé", category: "communication",
+        example: { pl: "Oglądam wiadomości codziennie wieczorem.", fr: "Je regarde les informations tous les soirs." } },
+      { id: "v-79-prasa", pl: "prasa", fr: "la presse", category: "communication",
+        example: { pl: "Polska prasa jest bardzo różnorodna.", fr: "La presse polonaise est très diverse." } },
+      { id: "v-79-dziennikarz", pl: "dziennikarz", fr: "le journaliste", category: "personne",
+        example: { pl: "Dziennikarz zadzwonił do kogoś z ministerstwa.", fr: "Le journaliste a appelé quelqu'un du ministère." } },
+      { id: "v-79-artykul", pl: "artykuł", fr: "l'article", category: "communication",
+        example: { pl: "Ten artykuł przeczytało już milion osób.", fr: "Un million de personnes ont déjà lu cet article." } },
+      { id: "v-79-zrodlo", pl: "źródło", fr: "la source", category: "concept",
+        example: { pl: "Dobry dziennikarz zawsze podaje źródło.", fr: "Un bon journaliste cite toujours sa source." } },
+      { id: "v-79-plotka", pl: "plotka", fr: "la rumeur / le ragot", category: "concept",
+        example: { pl: "To tylko plotka, nikt jej nie potwierdził.", fr: "Ce n'est qu'une rumeur, personne ne l'a confirmée." } },
+      { id: "v-79-potwierdzic", pl: "potwierdzić", fr: "confirmer", category: "verbe",
+        example: { pl: "Rzecznik nie potwierdził tej informacji.", fr: "Le porte-parole n'a pas confirmé cette information." } },
+      { id: "v-79-udostepnic", pl: "udostępnić", fr: "partager (en ligne)", category: "verbe",
+        example: { pl: "Udostępniłem ten film znajomym.", fr: "J'ai partagé cette vidéo avec mes amis." } },
+      { id: "v-79-ktos", pl: "ktoś", fr: "quelqu'un", category: "pronom",
+        example: { pl: "Ktoś dzwonił do ciebie rano.", fr: "Quelqu'un t'a appelé ce matin." } },
+      { id: "v-79-zaden", pl: "żaden", fr: "aucun", category: "pronom",
+        example: { pl: "Żaden dziennikarz nie przyszedł na konferencję.", fr: "Aucun journaliste n'est venu à la conférence." } }
+    ],
+    sentences: [
+      { id: "s-79-1", pl: "Ktoś coś napisał w internecie, ale nikt tego nie sprawdził.", fr: "Quelqu'un a écrit quelque chose sur internet, mais personne ne l'a vérifié.", grammarFocus: "g-79-1",
+        wordBank: ["Ktoś", "coś", "napisał", "w", "internecie", "ale", "nikt", "tego", "nie", "sprawdził", "kogoś", "nikogo", "czegoś", "sprawdza"] },
+      { id: "s-79-2", pl: "Nie czytam żadnej gazety, która nie podaje źródeł.", fr: "Je ne lis aucun journal qui ne cite pas ses sources.", grammarFocus: "g-79-1",
+        wordBank: ["Nie", "czytam", "żadnej", "gazety", "która", "nie", "podaje", "źródeł", "żadna", "gazetę", "które", "źródło"] },
+      { id: "s-79-3", pl: "Zanim udostępnisz artykuł, sprawdź, kto go napisał.", fr: "Avant de partager un article, vérifie qui l'a écrit.", grammarFocus: "g-79-2",
+        wordBank: ["Zanim", "udostępnisz", "artykuł", "sprawdź", "kto", "go", "napisał", "udostępniasz", "sprawdzasz", "ktoś", "jego"] },
+      { id: "s-79-4", pl: "Nie wyłączę telewizora, dopóki nie skończą się wiadomości.", fr: "Je n'éteindrai pas la télévision avant la fin du journal.", grammarFocus: "g-79-2",
+        wordBank: ["Nie", "wyłączę", "telewizora", "dopóki", "nie", "skończą", "się", "wiadomości", "wyłączam", "telewizor", "odkąd", "skończyły"] }
+    ],
+    dialogues: [
+      {
+        id: "d-79-1",
+        title: "Une nouvelle trop belle",
+        lines: [
+          { who: "A", pl: "Słyszałeś? Podobno od przyszłego roku pociągi będą darmowe.", fr: "Tu as entendu ? Il paraît qu'à partir de l'an prochain, les trains seront gratuits." },
+          { who: "B", pl: "Kto tak powiedział? Czytałeś to w jakiejś gazecie?", fr: "Qui a dit ça ? Tu l'as lu dans un journal ?" },
+          { who: "A", pl: "Ktoś udostępnił artykuł w internecie i wszyscy o tym piszą.", fr: "Quelqu'un a partagé un article sur internet, et tout le monde en parle." },
+          { who: "B", pl: "A czy jakiś minister to potwierdził?", fr: "Et est-ce qu'un ministre l'a confirmé ?" },
+          { who: "A", pl: "Chyba nie, ale nagłówek wyglądał bardzo poważnie.", fr: "Je crois que non, mais le titre avait l'air très sérieux." },
+          { who: "B", pl: "Zanim w to uwierzysz, sprawdź, czy ktoś to potwierdził.", fr: "Avant d'y croire, vérifie si quelqu'un l'a confirmé.",
+            target: true, wordBank: ["Zanim", "w", "to", "uwierzysz", "sprawdź", "czy", "ktoś", "to", "potwierdził", "wierzysz", "nikt", "potwierdza", "coś"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-79-1",
+        title: "Jak czytać wiadomości?",
+        questionLang: "pl",
+        paragraphs: [
+          "Odkąd każdy ma telefon w kieszeni, wiadomości docierają do nas szybciej niż kiedykolwiek. Wystarczy kilka sekund, żeby przeczytać nagłówek, i jedna sekunda, żeby go udostępnić. Właśnie dlatego plotki rozchodzą się dziś tak łatwo.",
+          "Polska prasa jest różnorodna. Są gazety codzienne i tygodniki, stacje radiowe i telewizyjne, a także setki portali internetowych. Niektóre są bliżej rządu, inne bliżej opozycji, a jeszcze inne starają się być niezależne.",
+          "Dziennikarze radzą, żeby przed udostępnieniem artykułu zadać trzy pytania. Kto to napisał? Skąd autor ma te informacje? Czy ktoś inny potwierdził tę samą wiadomość? Jeśli na żadne z tych pytań nie ma odpowiedzi, lepiej poczekać.",
+          "Szczególnie ostrożnie trzeba czytać nagłówki, które obiecują coś sensacyjnego. Często artykuł mówi znacznie mniej niż jego tytuł, a czasem nie mówi nic nowego. Gdy tylko zobaczysz zbyt piękną albo zbyt straszną wiadomość, poszukaj jej źródła.",
+          "Warto też pamiętać, że żadna gazeta nie jest całkowicie obiektywna. Każda redakcja wybiera, o czym pisać, a o czym milczeć. Kto czyta tylko jedno źródło, widzi tylko jedną część świata.",
+          "Nie trzeba przestać czytać wiadomości, żeby nie dać się oszukać. Wystarczy czytać kilka różnych źródeł i nie wierzyć nikomu tylko dlatego, że mówi głośno. Zanim w coś uwierzysz, sprawdź to."
+        ],
+        questions: [
+          { id: "rq-79-1", question: "Dlaczego plotki rozchodzą się dziś tak łatwo?",
+            options: ["Bo nagłówek można udostępnić w jedną sekundę", "Bo gazety są bardzo drogie", "Bo nikt nie ma telefonu"], answer: "Bo nagłówek można udostępnić w jedną sekundę" },
+          { id: "rq-79-2", question: "Jaka jest polska prasa według tekstu?",
+            options: ["Różnorodna", "Całkowicie zależna od rządu", "Wyłącznie internetowa"], answer: "Różnorodna" },
+          { id: "rq-79-3", question: "Co radzą dziennikarze przed udostępnieniem artykułu?",
+            options: ["Zadać trzy pytania", "Przeczytać tylko nagłówek", "Zapytać znajomych w internecie"], answer: "Zadać trzy pytania" },
+          { id: "rq-79-4", question: "Co trzeba zrobić, gdy tylko zobaczy się zbyt piękną wiadomość?",
+            options: ["Poszukać jej źródła", "Od razu ją udostępnić", "Wyłączyć telefon"], answer: "Poszukać jej źródła" },
+          { id: "rq-79-5", question: "Czy według tekstu trzeba przestać czytać wiadomości?",
+            options: ["Nie, wystarczy czytać kilka różnych źródeł", "Tak, bo wszystkie są fałszywe", "Tak, ale tylko w internecie"], answer: "Nie, wystarczy czytać kilka różnych źródeł" }
+        ]
+      }
+    ],
+    productions: [
+      { id: "p-79-1", prompt: "Traduis : « Quelqu'un a appelé, mais n'a rien dit. »",
+        answers: ["Ktoś dzwonił, ale nic nie powiedział.", "Ktoś zadzwonił, ale nic nie powiedział."],
+        grammarFocus: "g-79-1", hint: "ktoś, puis nic + nie" },
+      { id: "p-79-2", prompt: "Traduis : « Je ne connais aucun journaliste. »",
+        answers: ["Nie znam żadnego dziennikarza.", "Ja nie znam żadnego dziennikarza."],
+        grammarFocus: "g-79-1", hint: "żaden au génitif après la négation" },
+      { id: "p-79-3", prompt: "Traduis : « Depuis que j'habite en Pologne, je lis la presse polonaise. »",
+        answers: ["Odkąd mieszkam w Polsce, czytam polską prasę.", "Odkąd mieszkam w Polsce, czytam prasę polską."],
+        grammarFocus: "g-79-2", hint: "odkąd + présent : depuis que" }
+    ]
+  },
+  /* =============================== 80 ================================ */
+  {
+    id: "lesson-80",
+    order: 80,
+    title: "Sąsiedzi i relacje — voisins, couple et réconciliation",
+    theme: "relations",
+    mascotIntro:
+      "Dernière étape du sentier : des voisins, un couple, une dispute et une réconciliation. Żubr te montre qu'en polonais, on se parle « l'un à l'autre » avec un seul petit mot. 🤝",
+    grammarNotes: [
+      {
+        id: "g-80-1",
+        title: "siebie, sobie, sobą : le réfléchi et le réciproque",
+        explanationFr:
+          "Le pronom réfléchi siebie n'a pas de nominatif et sert à TOUTES les personnes : il renvoie toujours au sujet. Ses formes : siebie (génitif et accusatif), sobie (datif et locatif), sobą (instrumental). On l'emploie là où la forme courte się ne suffit pas, d'abord après une préposition : myśli tylko o sobie (il ne pense qu'à lui), mówi do siebie (il parle tout seul), jest zadowolony z siebie (il est content de lui), czuję się u siebie (je me sens chez moi). Avec un sujet pluriel, siebie exprime aussi la RÉCIPROCITÉ : rozmawiają ze sobą (ils se parlent), dbają o siebie (ils prennent soin l'un de l'autre). Chaque verbe garde son cas : pomagać + datif donne pomagają sobie, et non się. Nawzajem (mutuellement) renforce l'idée : pomagamy sobie nawzajem.",
+        examples: [
+          {
+            pl: "Sąsiedzi pomagają sobie nawzajem od wielu lat.",
+            fr: "Les voisins s'entraident depuis de nombreuses années.",
+            note: "pomagać + datif : sobie, pas się"
+          },
+          {
+            pl: "Po kłótni długo ze sobą nie rozmawiali.",
+            fr: "Après la dispute, ils ne se sont pas parlé pendant longtemps.",
+            note: "rozmawiać z + instrumental : ze sobą"
+          }
+        ]
+      },
+      {
+        id: "g-80-2",
+        title: "Les préverbes qui changent le sens",
+        explanationFr:
+          "g-41-2 et g-56-1 ont montré qu'un préverbe crée souvent un perfectif (pisać → napisać) ou oriente un mouvement (wejść, wyjść). Mais un préverbe peut aussi changer le SENS du verbe, et c'est alors un mot nouveau à apprendre. Autour des relations : kłócić się (se disputer) → pokłócić się (se brouiller, perfectif) ; godzić się (accepter) → pogodzić się (se réconcilier) ; stać → rozstać się (se séparer) ; gadać (bavarder) → dogadać się (s'entendre, trouver un accord) ; prowadzić (mener) → wyprowadzić się (quitter un logement) et wprowadzić się (emménager) ; myśleć → przemyśleć (bien réfléchir à). Les valeurs à retenir : roz- sépare, do- mène jusqu'au bout, wy- fait sortir, w- fait entrer, prze- fait passer à travers. Le nom verbal suit le même sens : rozstanie (la séparation), przeprowadzka (le déménagement).",
+        examples: [
+          {
+            pl: "Pokłócili się w piątek, ale w niedzielę już się pogodzili.",
+            fr: "Ils se sont disputés vendredi, mais dimanche ils s'étaient déjà réconciliés.",
+            note: "pokłócić się puis pogodzić się : deux perfectifs, deux sens"
+          },
+          {
+            pl: "Po rozstaniu wyprowadził się z mieszkania i zamieszkał u brata.",
+            fr: "Après la séparation, il a quitté l'appartement et s'est installé chez son frère.",
+            note: "wy- : sortir du logement ; za- : commencer à habiter"
+          }
+        ]
+      }
+    ],
+    vocabulary: [
+      { id: "v-80-zwiazek", pl: "związek", fr: "la relation (de couple)", category: "famille",
+        example: { pl: "Są w związku od pięciu lat.", fr: "Ils sont en couple depuis cinq ans." } },
+      { id: "v-80-klotnia", pl: "kłótnia", fr: "la dispute", category: "concept",
+        example: { pl: "Kłótnia zaczęła się od drobiazgu.", fr: "La dispute a commencé pour un détail." } },
+      { id: "v-80-zaufanie", pl: "zaufanie", fr: "la confiance", category: "concept",
+        example: { pl: "Bez zaufania żaden związek nie przetrwa.", fr: "Sans confiance, aucune relation ne tient." } },
+      { id: "v-80-poklocic", pl: "pokłócić się", fr: "se disputer / se brouiller", category: "verbe",
+        example: { pl: "Pokłóciłem się z sąsiadem o parking.", fr: "Je me suis disputé avec le voisin à cause du parking." } },
+      { id: "v-80-pogodzic", pl: "pogodzić się", fr: "se réconcilier", category: "verbe",
+        example: { pl: "Po tygodniu w końcu się pogodzili.", fr: "Au bout d'une semaine, ils se sont enfin réconciliés." } },
+      { id: "v-80-rozstac", pl: "rozstać się", fr: "se séparer", category: "verbe",
+        example: { pl: "Rozstali się spokojnie, bez kłótni.", fr: "Ils se sont séparés calmement, sans dispute." } },
+      { id: "v-80-dogadac", pl: "dogadać się", fr: "s'entendre / trouver un accord", category: "verbe",
+        example: { pl: "Z nowym sąsiadem łatwo się dogadać.", fr: "On s'entend facilement avec le nouveau voisin." } },
+      { id: "v-80-wyprowadzic", pl: "wyprowadzić się", fr: "déménager (quitter un logement)", category: "verbe",
+        example: { pl: "Wyprowadziłam się od rodziców w zeszłym roku.", fr: "J'ai quitté la maison de mes parents l'an dernier." } },
+      { id: "v-80-wprowadzic", pl: "wprowadzić się", fr: "emménager", category: "verbe",
+        example: { pl: "Wprowadzamy się do nowego mieszkania w sobotę.", fr: "Nous emménageons dans le nouvel appartement samedi." } },
+      { id: "v-80-nawzajem", pl: "nawzajem", fr: "mutuellement / réciproquement", category: "connecteur",
+        example: { pl: "Szanujemy się nawzajem.", fr: "Nous nous respectons mutuellement." } }
+    ],
+    sentences: [
+      { id: "s-80-1", pl: "Sąsiedzi pomagają sobie nawzajem od wielu lat.", fr: "Les voisins s'entraident depuis de nombreuses années.", grammarFocus: "g-80-1",
+        wordBank: ["Sąsiedzi", "pomagają", "sobie", "nawzajem", "od", "wielu", "lat", "siebie", "się", "sobą", "pomagamy"] },
+      { id: "s-80-2", pl: "Po kłótni długo ze sobą nie rozmawiali.", fr: "Après la dispute, ils ne se sont pas parlé pendant longtemps.", grammarFocus: "g-80-1",
+        wordBank: ["Po", "kłótni", "długo", "ze", "sobą", "nie", "rozmawiali", "kłótnię", "siebie", "sobie", "rozmawiać"] },
+      { id: "s-80-3", pl: "Pokłócili się w piątek, ale w niedzielę już się pogodzili.", fr: "Ils se sont disputés vendredi, mais dimanche ils s'étaient déjà réconciliés.", grammarFocus: "g-80-2",
+        wordBank: ["Pokłócili", "się", "w", "piątek", "ale", "w", "niedzielę", "już", "się", "pogodzili", "pogodzą", "godzili", "piątku", "niedziela"] },
+      { id: "s-80-4", pl: "Po rozstaniu wyprowadził się z mieszkania i zamieszkał u brata.", fr: "Après la séparation, il a quitté l'appartement et s'est installé chez son frère.", grammarFocus: "g-80-2",
+        wordBank: ["Po", "rozstaniu", "wyprowadził", "się", "z", "mieszkania", "i", "zamieszkał", "u", "brata", "wprowadził", "rozstał", "mieszkanie", "brat"] }
+    ],
+    dialogues: [
+      {
+        id: "d-80-1",
+        title: "Entre voisins",
+        lines: [
+          { who: "A", pl: "Dzień dobry, sąsiedzie. Czy możemy chwilę porozmawiać?", fr: "Bonjour, cher voisin. Pouvons-nous parler un instant ?" },
+          { who: "B", pl: "Oczywiście. Czy coś się stało?", fr: "Bien sûr. Il s'est passé quelque chose ?" },
+          { who: "A", pl: "Pański pies szczeka w nocy, a ja wstaję o piątej rano.", fr: "Votre chien aboie la nuit, et moi je me lève à cinq heures du matin." },
+          { who: "B", pl: "Przepraszam, nie wiedziałem. On nie lubi zostawać sam w domu.", fr: "Pardon, je ne savais pas. Il n'aime pas rester seul à la maison." },
+          { who: "A", pl: "Rozumiem, ale musimy się jakoś dogadać.", fr: "Je comprends, mais nous devons trouver un arrangement." },
+          { who: "B", pl: "Na pewno się dogadamy, przecież sąsiedzi powinni sobie pomagać.", fr: "On va sûrement s'entendre, après tout les voisins doivent s'entraider.",
+            target: true, wordBank: ["Na", "pewno", "się", "dogadamy", "przecież", "sąsiedzi", "powinni", "sobie", "pomagać", "dogadaliśmy", "siebie", "sąsiadów", "pomagają"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-80-1",
+        title: "Polacy i ich sąsiedzi",
+        questionLang: "pl",
+        paragraphs: [
+          "W polskich blokach mieszka obok siebie kilkadziesiąt rodzin. Niektórzy sąsiedzi znają się od lat, mówią sobie dzień dobry na klatce schodowej i pomagają sobie nawzajem. Inni mijają się codziennie i nie wiedzą o sobie nic.",
+          "Badania pokazują, że Polacy cenią spokój bardziej niż bliskie relacje z sąsiadami. Dobry sąsiad to przede wszystkim ktoś, kto nie hałasuje w nocy, odbiera paczki, kiedy nas nie ma, i podlewa kwiaty w czasie wakacji. Co trzeci ankietowany przyznał jednak, że nie zna nawet imienia swojego sąsiada.",
+          "Konflikty zdarzają się jednak wszędzie. Najczęściej sąsiedzi kłócą się o hałas, o parking i o psy. Wiele sporów zaczyna się od drobiazgu, a kończy dopiero wtedy, gdy ktoś się wyprowadzi. Czasem wystarczy jedno słowo przepraszam, żeby konflikt się skończył.",
+          "Psychologowie radzą, żeby nie czekać zbyt długo. Lepiej od razu porozmawiać ze sobą twarzą w twarz, niż pisać anonimowe kartki na drzwiach. Kto spokojnie przemyśli swoje argumenty, ten łatwiej się dogada.",
+          "Podobnie jest w związkach. Pary, które potrafią się pokłócić i szybko pogodzić, często są ze sobą dłużej niż te, które nigdy się nie kłócą. Najważniejsze jest zaufanie, czyli wiara w to, że druga strona chce się dogadać, a nie wygrać."
+        ],
+        questions: [
+          { id: "rq-80-1", question: "Ile rodzin mieszka obok siebie w polskich blokach?",
+            options: ["Kilkadziesiąt", "Dwie albo trzy", "Kilka tysięcy"], answer: "Kilkadziesiąt" },
+          { id: "rq-80-2", question: "Kim jest dobry sąsiad według badań?",
+            options: ["Kimś, kto nie hałasuje w nocy i pomaga", "Kimś, kto często zaprasza na obiad", "Kimś, kto nigdy nie mówi dzień dobry"], answer: "Kimś, kto nie hałasuje w nocy i pomaga" },
+          { id: "rq-80-3", question: "O co sąsiedzi najczęściej się kłócą?",
+            options: ["O hałas, parking i psy", "O politykę i religię", "O pieniądze i kredyty"], answer: "O hałas, parking i psy" },
+          { id: "rq-80-4", question: "Co radzą psychologowie?",
+            options: ["Porozmawiać ze sobą twarzą w twarz", "Pisać kartki na drzwiach", "Od razu się wyprowadzić"], answer: "Porozmawiać ze sobą twarzą w twarz" },
+          { id: "rq-80-5", question: "Co jest najważniejsze w związku według tekstu?",
+            options: ["Zaufanie", "Brak kłótni", "Wspólne mieszkanie"], answer: "Zaufanie" }
+        ]
+      }
+    ],
+    productions: [
+      { id: "p-80-1", prompt: "Traduis avec le réciproque : « Ils se parlent tous les jours. »",
+        answers: ["Rozmawiają ze sobą codziennie.", "Codziennie rozmawiają ze sobą.", "Oni rozmawiają ze sobą codziennie.", "Rozmawiają z sobą codziennie."],
+        grammarFocus: "g-80-1", hint: "rozmawiać z + instrumental : ze sobą" },
+      { id: "p-80-2", prompt: "Traduis : « Il ne pense qu'à lui-même. »",
+        answers: ["Myśli tylko o sobie.", "On myśli tylko o sobie."],
+        grammarFocus: "g-80-1", hint: "myśleć o + locatif : o sobie" },
+      { id: "p-80-3", prompt: "Traduis : « Ils se sont séparés, mais ils se sont réconciliés au bout d'un mois. »",
+        answers: ["Rozstali się, ale po miesiącu się pogodzili.", "Rozstali się, ale pogodzili się po miesiącu.", "Rozstali się, ale po miesiącu pogodzili się."],
+        grammarFocus: "g-80-2", hint: "rozstać się, puis pogodzić się" }
+    ]
   }
 ];

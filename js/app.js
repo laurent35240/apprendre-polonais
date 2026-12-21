@@ -42,7 +42,8 @@ var TRAILS = [
   { name: "Le sentier du monde", icon: "🌐" },       // 56–60 compréhension de texte, voyage avancé, entretien d'embauche, bien-être, critique de film
   { name: "Le sentier du pays", icon: "🗺️" },        // 61–65 géographie, histoire, politique, institutions religieuses/traditions, écologie
   { name: "Le sentier de la culture", icon: "🎭" },  // 66–70 cuisine, littérature/Nobel, Chopin, sport, idiomes et humour
-  { name: "Le sentier des voix", icon: "🎙️" }      // 71–75 cinéma, théâtre/arts, Solidarność, régions/minorités, art de la conversation (capstone)
+  { name: "Le sentier des voix", icon: "🎙️" },     // 71–75 cinéma, théâtre/arts, Solidarność, régions/minorités, art de la conversation (capstone)
+  { name: "Le sentier de l'installation", icon: "🔑" } // 76–80 logement, administration, banque, médias, voisins et relations
 ];
 var TRAIL_SIZE = 5;
 // Ouverture forcée par l'utilisateur (en mémoire, non persistée) : index -> bool

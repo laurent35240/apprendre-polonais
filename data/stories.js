@@ -633,5 +633,126 @@ export const POLISH_STORIES = [
         }
       }
     ]
+  },
+  /* ============== Sentier 16 — le sentier de l'installation ============== */
+  /* Révise ce que le sentier 16 vient d'enseigner, dans l'ordre où il l'a
+     enseigné : verbes de position (stoi, wisi, postawić, położyć, powiesić),
+     swój contre twój, registre formel (Pani, proszę), niech et l'impératif en
+     -my (chodźmy), fractions et pourcentages (połowa, półtora, procent),
+     approximations (prawie, ponad, aż), indéfinis (ktoś, coś, żaden), zanim,
+     siebie / sobie / ze sobą et les préverbes de sens (dogadać się,
+     przeprowadzić się). */
+  {
+    id: "story-16-klucze",
+    trailIndex: 15,
+    icon: "🔑",
+    title: "Nowe klucze",
+    titleFr: "Les nouvelles clés",
+    mascotIntro:
+      "Żubr a trouvé un appartement à Wrocław. Orzeł lui en confie les clés, Bocian porte les cartons… et le voisin du dessous a déjà entendu parler de lui. 🔑",
+    scenes: [
+      {
+        lines: [
+          { who: "N", pl: "W poniedziałek rano Żubr przyjechał do Wrocławia z dziesięcioma kartonami.", fr: "Lundi matin, Żubr arriva à Wrocław avec dix cartons." },
+          { who: "O", pl: "Witaj! Oto klucze. Szafa stoi w sypialni, a lustro wisi w przedpokoju.", fr: "Bienvenue ! Voici les clés. L'armoire est dans la chambre, et le miroir est accroché dans l'entrée." },
+          { who: "Ż", pl: "Dziękuję. Gdzie mogę postawić swoje biurko?", fr: "Merci. Où est-ce que je peux mettre mon bureau ?" },
+          { who: "O", pl: "Najlepiej przy oknie, tam jest najwięcej światła.", fr: "Le mieux, c'est près de la fenêtre : c'est là qu'il y a le plus de lumière." },
+          { who: "B", pl: "Połóż książki na półce, a ja powieszę twoje obrazy.", fr: "Pose les livres sur l'étagère, et moi j'accrocherai tes tableaux." },
+          { who: "Ż", pl: "Tylko nie wieszaj swojego portretu nad moim łóżkiem!", fr: "Mais n'accroche pas ton portrait au-dessus de mon lit !" }
+        ],
+        step: {
+          kind: "quiz",
+          id: "st-16-quiz1",
+          question: "Co jest prawdą? Wybierz dwie odpowiedzi.",
+          questionFr: "Qu'est-ce qui est vrai ? Choisis deux réponses.",
+          options: [
+            "Szafa stoi w sypialni",
+            "Bocian powiesi obrazy Żubra",
+            "Lustro leży na podłodze",
+            "Żubr przyjechał bez kartonów"
+          ],
+          answers: ["Szafa stoi w sypialni", "Bocian powiesi obrazy Żubra"]
+        }
+      },
+      {
+        lines: [
+          { who: "N", pl: "We wtorek Żubr, Bocian i Orzeł poszli do urzędu, żeby załatwić meldunek.", fr: "Mardi, Żubr, Bocian et Orzeł allèrent à l'administration pour faire la déclaration de domicile." },
+          { who: "B", pl: "Chodźmy wcześnie, bo potem zawsze jest długa kolejka.", fr: "Allons-y tôt, parce qu'après il y a toujours une longue file." },
+          { who: "N", pl: "W okienku urzędniczka poprosiła o umowę najmu i podpis właściciela.", fr: "Au guichet, l'employée demanda le bail et la signature du propriétaire." },
+          { who: "O", pl: "Proszę bardzo. Tu jest umowa, a tu mój podpis.", fr: "Je vous en prie. Voici le bail, et voici ma signature." },
+          { who: "Ż", pl: "Czy muszę wypełnić jeszcze jakiś formularz?", fr: "Est-ce que je dois encore remplir un formulaire ?" },
+          { who: "N", pl: "Urzędniczka uśmiechnęła się i powiedziała: proszę tylko podpisać tutaj.", fr: "L'employée sourit et dit : veuillez seulement signer ici." }
+        ],
+        step: {
+          kind: "build",
+          id: "st-16-b1",
+          who: "Ż",
+          pl: "Niech Pani sprawdzi, czy wszystko jest w porządku.",
+          fr: "Vérifiez, s'il vous plaît, que tout est en ordre.",
+          wordBank: ["Niech", "Pani", "sprawdzi", "czy", "wszystko", "jest", "w", "porządku", "sprawdź", "sprawdzić", "Panią", "porządek"]
+        }
+      },
+      {
+        lines: [
+          { who: "N", pl: "Po południu usiedli w kawiarni, żeby porozmawiać o pieniądzach.", fr: "L'après-midi, ils s'assirent dans un café pour parler d'argent." },
+          { who: "O", pl: "Czynsz wynosi dwa tysiące złotych, a kaucja tyle samo.", fr: "Le loyer est de deux mille zlotys, et la caution autant." },
+          { who: "Ż", pl: "Dwa tysiące? To prawie połowa mojej pensji!", fr: "Deux mille ? C'est presque la moitié de mon salaire !" },
+          { who: "B", pl: "We Wrocławiu ponad czterdzieści procent najemców płaci podobnie.", fr: "À Wrocław, plus de quarante pour cent des locataires paient autant." },
+          { who: "O", pl: "Spokojnie. Pierwszy miesiąc kosztuje tylko połowę, bo mieszkanie stało puste półtora roku.", fr: "Du calme. Le premier mois ne coûte que la moitié, parce que l'appartement est resté vide un an et demi." }
+        ],
+        step: {
+          kind: "gap",
+          id: "st-16-gap1",
+          who: "Ż",
+          sentence: "To znaczy, że czekało na mnie aż _____ roku!",
+          fr: "Ça veut dire qu'il m'a attendu _____ (un an et demi), rien que ça !",
+          answer: "półtora",
+          options: ["półtora", "półtorej", "półtorą"]
+        }
+      },
+      {
+        lines: [
+          { who: "N", pl: "Wieczorem ktoś zapukał do drzwi. Był to sąsiad z dołu.", fr: "Le soir, quelqu'un frappa à la porte. C'était le voisin du dessous." },
+          { who: "N", pl: "Sąsiad powiedział, że ktoś mu coś opowiedział: podobno nowy lokator hałasuje w nocy.", fr: "Le voisin dit que quelqu'un lui avait raconté quelque chose : il paraît que le nouveau locataire fait du bruit la nuit." },
+          { who: "Ż", pl: "Kto panu to powiedział? Nie mam żadnej perkusji ani żadnego psa!", fr: "Qui vous a dit ça ? Je n'ai aucune batterie ni aucun chien !" },
+          { who: "B", pl: "Ktoś coś usłyszał, ktoś coś dodał i tak powstała plotka.", fr: "Quelqu'un a entendu quelque chose, quelqu'un a ajouté quelque chose, et c'est ainsi qu'est née la rumeur." },
+          { who: "O", pl: "Zanim się obrazisz, zaproś go na herbatę.", fr: "Avant de te vexer, invite-le à prendre le thé." }
+        ],
+        step: {
+          kind: "quiz",
+          id: "st-16-quiz2",
+          question: "Skąd wzięła się plotka według Bociana?",
+          questionFr: "D'où vient la rumeur, selon Bocian ?",
+          options: [
+            "Ktoś coś usłyszał i ktoś coś dodał",
+            "Żubr naprawdę hałasował w nocy",
+            "Orzeł opowiedział ją sąsiadowi",
+            "Napisano o tym w gazecie"
+          ],
+          answers: ["Ktoś coś usłyszał i ktoś coś dodał"]
+        }
+      },
+      {
+        lines: [
+          { who: "N", pl: "Sąsiad przyszedł na herbatę i długo rozmawiali ze sobą w kuchni.", fr: "Le voisin vint prendre le thé, et ils discutèrent longtemps dans la cuisine." },
+          { who: "Ż", pl: "Okazało się, że on też przeprowadził się tu z daleka.", fr: "Il s'est avéré que lui aussi avait déménagé ici de loin." },
+          { who: "B", pl: "Widzisz? Wystarczyło porozmawiać, żeby się dogadać.", fr: "Tu vois ? Il suffisait de parler pour s'entendre." },
+          { who: "O", pl: "Teraz będziecie sobie nawzajem podlewać kwiaty.", fr: "Maintenant, vous arroserez les fleurs l'un de l'autre." },
+          { who: "N", pl: "Kiedy wszyscy wyszli, Żubr postawił ostatni karton w kącie i pierwszy raz poczuł się u siebie.", fr: "Quand tout le monde fut parti, Żubr posa le dernier carton dans un coin et, pour la première fois, se sentit chez lui." }
+        ],
+        step: {
+          kind: "match",
+          id: "st-16-match1",
+          pairs: [
+            { pl: "klucze", fr: "les clés" },
+            { pl: "czynsz", fr: "le loyer" },
+            { pl: "plotka", fr: "la rumeur" },
+            { pl: "dogadać się", fr: "s'entendre" },
+            { pl: "nawzajem", fr: "mutuellement" },
+            { pl: "u siebie", fr: "chez soi" }
+          ]
+        }
+      }
+    ]
   }
 ];

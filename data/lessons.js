@@ -2997,11 +2997,11 @@ export const POLISH_LESSONS = [
     ],
     productions: [
       { id: "p-41-1", prompt: "Transforme au perfectif : tu es en train d'écrire une lettre (« Piszę list. ») → dis que tu l'AURAS TERMINÉE ce soir.",
-        answers: ["Napiszę list wieczorem.", "Napiszę ten list wieczorem."], grammarFocus: "g-41-1", hint: "napisać = perfectif de pisać" },
+        answers: ["Napiszę list wieczorem.", "Napiszę ten list wieczorem.", "Wieczorem napiszę list.", "Wieczorem napiszę ten list.", "Dziś wieczorem napiszę list.", "Dzisiaj wieczorem napiszę list.", "Napiszę list dziś wieczorem.", "Napiszę list dzisiaj wieczorem."], grammarFocus: "g-41-1", hint: "napisać = perfectif de pisać" },
       { id: "p-41-2", prompt: "Transforme au passé perfectif : « Codziennie chodzę do szkoły. » → dis qu'hier tu es allé(e) à l'école TARD (późno).",
-        answers: ["Wczoraj poszedłem do szkoły późno.", "Wczoraj poszłam do szkoły późno.", "Wczoraj późno poszedłem do szkoły.", "Wczoraj późno poszłam do szkoły.", "Wczoraj poszedłem późno do szkoły.", "Wczoraj poszłam późno do szkoły."], grammarFocus: "g-41-2", hint: "pójść = perfectif de iść" },
+        answers: ["Wczoraj poszedłem do szkoły późno.", "Wczoraj poszłam do szkoły późno.", "Wczoraj późno poszedłem do szkoły.", "Wczoraj późno poszłam do szkoły.", "Wczoraj poszedłem późno do szkoły.", "Wczoraj poszłam późno do szkoły.", "Poszedłem wczoraj późno do szkoły.", "Poszłam wczoraj późno do szkoły."], grammarFocus: "g-41-2", hint: "pójść = perfectif de iść" },
       { id: "p-41-3", prompt: "Dis, sans « będę » : « Je le finirai demain. »",
-        answers: ["Skończę to jutro."], grammarFocus: "g-41-1" }
+        answers: ["Skończę to jutro.", "Jutro to skończę.", "Jutro skończę to.", "Skończę jutro."], grammarFocus: "g-41-1" }
     ]
   },
 
@@ -3294,11 +3294,11 @@ export const POLISH_LESSONS = [
     ],
     productions: [
       { id: "p-46-1", prompt: "Donne ton avis : à ton avis, le café est délicieux.",
-        answers: ["Moim zdaniem kawa jest smaczna.", "Uważam, że kawa jest smaczna.", "Myślę, że kawa jest dobra."], grammarFocus: "g-46-2", hint: "moim zdaniem / uważam, że…" },
+        answers: ["Moim zdaniem kawa jest smaczna.", "Uważam, że kawa jest smaczna.", "Myślę, że kawa jest dobra.", "Moim zdaniem kawa jest pyszna.", "Moim zdaniem ta kawa jest pyszna.", "Moim zdaniem ta kawa jest smaczna.", "Uważam, że kawa jest pyszna.", "Myślę, że kawa jest smaczna.", "Myślę, że kawa jest pyszna.", "Według mnie kawa jest pyszna.", "Według mnie kawa jest smaczna."], grammarFocus: "g-46-2", hint: "moim zdaniem / uważam, że…" },
       { id: "p-46-2", prompt: "Dis que tu es d'accord avec quelqu'un : « Je suis d'accord avec toi. »",
-        answers: ["Zgadzam się z tobą."], grammarFocus: "g-46-2" },
+        answers: ["Zgadzam się z tobą.", "Ja się z tobą zgadzam.", "Z tobą się zgadzam."], grammarFocus: "g-46-2" },
       { id: "p-46-3", prompt: "Complète : « Je sais que tu as raison. »",
-        answers: ["Wiem, że masz rację."], grammarFocus: "g-46-1" }
+        answers: ["Wiem, że masz rację.", "Ja wiem, że masz rację."], grammarFocus: "g-46-1" }
     ]
   },
 
@@ -3357,11 +3357,11 @@ export const POLISH_LESSONS = [
     ],
     productions: [
       { id: "p-47-1", prompt: "Explique pourquoi tu restes à la maison (cause : il fait froid, « zimno »).",
-        answers: ["Zostaję w domu, bo jest zimno.", "Zostaję w domu, ponieważ jest zimno."], grammarFocus: "g-47-1" },
+        answers: ["Zostaję w domu, bo jest zimno.", "Zostaję w domu, ponieważ jest zimno.", "Zostaję w domu, bo jest dziś zimno.", "Jestem w domu, bo jest zimno.", "Zostaję w domu, dlatego że jest zimno.", "Zostaję w domu, ponieważ na dworze jest zimno.", "Zostaję w domu, bo na dworze jest zimno."], grammarFocus: "g-47-1" },
       { id: "p-47-2", prompt: "Exprime un but : « J'apprends le polonais pour parler avec ma famille. »",
-        answers: ["Uczę się polskiego, żeby rozmawiać z rodziną."], grammarFocus: "g-47-2", hint: "żeby + infinitif si le sujet est le même" },
+        answers: ["Uczę się polskiego, żeby rozmawiać z rodziną.", "Uczę się polskiego, żeby rozmawiać z moją rodziną.", "Uczę się polskiego, żeby rozmawiać ze swoją rodziną.", "Uczę się polskiego, żeby móc rozmawiać z rodziną.", "Uczę się polskiego, by rozmawiać z rodziną.", "Uczę się języka polskiego, żeby rozmawiać z rodziną."], grammarFocus: "g-47-2", hint: "żeby + infinitif si le sujet est le même" },
       { id: "p-47-3", prompt: "Dis : « Je ne viens pas car je suis occupé. »",
-        answers: ["Nie przychodzę, bo jestem zajęty.", "Nie przyjdę, bo jestem zajęty."], grammarFocus: "g-47-1" }
+        answers: ["Nie przychodzę, bo jestem zajęty.", "Nie przyjdę, bo jestem zajęty.", "Nie przychodzę, bo jestem zajęta.", "Nie przyjdę, bo jestem zajęta.", "Nie przyjdę, ponieważ jestem zajęty.", "Nie przyjdę, ponieważ jestem zajęta.", "Nie przychodzę, ponieważ jestem zajęty.", "Nie przychodzę, ponieważ jestem zajęta."], grammarFocus: "g-47-1" }
     ]
   },
 
@@ -3419,9 +3419,9 @@ export const POLISH_LESSONS = [
     ],
     productions: [
       { id: "p-48-1", prompt: "Exprime une concession : « Bien qu'il fasse froid, je sors. »",
-        answers: ["Chociaż jest zimno, wychodzę.", "Mimo że jest zimno, wychodzę."], grammarFocus: "g-48-1" },
+        answers: ["Chociaż jest zimno, wychodzę.", "Mimo że jest zimno, wychodzę.", "Wychodzę, chociaż jest zimno.", "Wychodzę, mimo że jest zimno.", "Choć jest zimno, wychodzę."], grammarFocus: "g-48-1" },
       { id: "p-48-2", prompt: "Dis : « C'est difficile, pourtant j'aime ça. »",
-        answers: ["To jest trudne, jednak to lubię.", "Jest trudne, jednak lubię to."], grammarFocus: "g-48-2", hint: "jednak se place après la première proposition" }
+        answers: ["To jest trudne, jednak to lubię.", "Jest trudne, jednak lubię to.", "To jest trudne, jednak lubię to.", "To trudne, jednak to lubię.", "To trudne, ale to lubię.", "To jest trudne, ale to lubię.", "To jest trudne, ale lubię to."], grammarFocus: "g-48-2", hint: "jednak se place après la première proposition" }
     ]
   },
 
@@ -3511,7 +3511,7 @@ export const POLISH_LESSONS = [
       { id: "p-49-1", prompt: "Rapporte cette phrase de Tomek : « Jestem chory. » → « Tomek a dit qu'il était malade. »",
         answers: ["Tomek powiedział, że jest chory."], grammarFocus: "g-49-1" },
       { id: "p-49-2", prompt: "Rapporte cette question : « Czy masz czas? » → « Il a demandé si j'avais du temps. »",
-        answers: ["Zapytał, czy mam czas."], grammarFocus: "g-49-2" }
+        answers: ["Zapytał, czy mam czas.", "On zapytał, czy mam czas.", "Spytał, czy mam czas.", "Zapytał mnie, czy mam czas."], grammarFocus: "g-49-2" }
     ]
   },
 
@@ -4546,10 +4546,10 @@ export const POLISH_LESSONS = [
         questionLang: "pl",
         paragraphs: [
           "Historia Polski zaczyna się w dziesiątym wieku. W dziewięćset sześćdziesiątym szóstym roku książę Mieszko przyjął chrzest i jego kraj wszedł do chrześcijańskiej Europy. Jego syn, Bolesław Chrobry, został pierwszym królem Polski.",
-          "W szesnastym wieku Polska razem z Litwą była jednym z największych państw w Europie. Żyli tam obok siebie Polacy, Litwini, Żydzi, Niemcy i Ukraińcy. Ten okres nazywa się złotym wiekiem. Potem jednak przyszły wojny i kraj był coraz słabszy.",
+          "W szesnastym wieku Polska razem z Litwą była jednym z największych państw w Europie. Przez wiele lat żyli tam obok siebie Polacy, Litwini, Żydzi, Niemcy i Ukraińcy. Ten okres nazywa się złotym wiekiem. Potem jednak przyszły wojny i kraj był coraz słabszy.",
           "Pod koniec osiemnastego wieku trzy mocarstwa, czyli Rosja, Prusy i Austria, podzieliły Polskę między siebie. Państwo zniknęło z mapy na sto dwadzieścia trzy lata. Polacy organizowali powstania, ale przede wszystkim dalej mówili, pisali i śpiewali po polsku.",
           "Po pierwszej wojnie światowej, jedenastego listopada tysiąc dziewięćset osiemnastego roku, kraj odzyskał niepodległość. Wolność trwała tylko dwadzieścia lat. Podczas drugiej wojny światowej zginęło prawie sześć milionów obywateli Polski, a Warszawa została zniszczona.",
-          "Po wojnie w Polsce rządzili komuniści. W latach osiemdziesiątych powstała Solidarność, wielki ruch robotników. W osiemdziesiątym dziewiątym roku odbyły się częściowo wolne wybory i komunizm upadł. Piętnaście lat później Polska wstąpiła do Unii Europejskiej."
+          "Po wojnie w Polsce rządzili komuniści. W latach osiemdziesiątych powstała Solidarność, wielki ruch robotników. W osiemdziesiątym dziewiątym roku odbyły się częściowo wolne wybory i komunizm upadł. Piętnaście lat później Polska wstąpiła do Unii Europejskiej, a dziś należy do jej największych krajów."
         ],
         questions: [
           { id: "rq-63-1-1", question: "Kto był pierwszym królem Polski?",
@@ -5026,7 +5026,7 @@ export const POLISH_LESSONS = [
         answers: ["Po pokrojeniu kapusty dodaj mięso.", "Po pokrojeniu kapusty dodajemy mięso.", "Po pokrojeniu kapusty należy dodać mięso."],
         grammarFocus: "g-66-1", hint: "po + locatif du nom verbal (pokroić → pokrojenie)" },
       { id: "p-66-2", prompt: "Traduis : « Avant de servir, assaisonne la soupe avec du sel. »",
-        answers: ["Przed podaniem dopraw zupę solą.", "Przed podaniem doprawiamy zupę solą.", "Przed podaniem należy doprawić zupę solą."],
+        answers: ["Przed podaniem dopraw zupę solą.", "Przed podaniem doprawiamy zupę solą.", "Przed podaniem należy doprawić zupę solą.", "Przed podaniem dopraw solą zupę."],
         grammarFocus: "g-66-1", hint: "przed + instrumental du nom verbal ; doprawić + accusatif + instrumental" },
       { id: "p-66-3", prompt: "Traduis en trois ordres perfectifs : « Coupe l'oignon, fais revenir la viande et porte l'eau à ébullition. »",
         answers: ["Pokrój cebulę, podsmaż mięso i zagotuj wodę.", "Pokrój cebulę, podsmaż mięso, zagotuj wodę."],
@@ -5140,13 +5140,13 @@ export const POLISH_LESSONS = [
     ],
     productions: [
       { id: "p-67-1", prompt: "Mets au passif avec « zostać » : « Mickiewicz napisał Pana Tadeusza. » → « Pan Tadeusz… »",
-        answers: ["Pan Tadeusz został napisany przez Mickiewicza."],
+        answers: ["Pan Tadeusz został napisany przez Mickiewicza.", "Pan Tadeusz został przez Mickiewicza napisany."],
         grammarFocus: "g-67-1", hint: "zostać + participe passif, agent à « przez » + accusatif" },
       { id: "p-67-2", prompt: "Traduis : « Ces poèmes sont traduits dans de nombreuses langues. »",
         answers: ["Te wiersze są tłumaczone na wiele języków.", "Te wiersze są przetłumaczone na wiele języków."],
         grammarFocus: "g-67-1", hint: "być + participe passif, pluriel non-masculin-personnel" },
       { id: "p-67-3", prompt: "Traduis : « Je lis un roman primé, traduit du polonais. »",
-        answers: ["Czytam nagrodzoną powieść przetłumaczoną z polskiego.", "Czytam nagrodzoną, przetłumaczoną z polskiego powieść."],
+        answers: ["Czytam nagrodzoną powieść przetłumaczoną z polskiego.", "Czytam nagrodzoną, przetłumaczoną z polskiego powieść.", "Czytam nagrodzoną książkę przetłumaczoną z polskiego.", "Czytam nagrodzoną powieść tłumaczoną z polskiego."],
         grammarFocus: "g-67-2", hint: "deux participes, accordés avec powieść à l'accusatif" }
     ]
   },
@@ -5260,7 +5260,7 @@ export const POLISH_LESSONS = [
         answers: ["Urodził się w tysiąc osiemset dziesiątym roku i zmarł w tysiąc osiemset czterdziestym dziewiątym roku.", "Urodził się w tysiąc osiemset dziesiątym roku, a zmarł w tysiąc osiemset czterdziestym dziewiątym roku."],
         grammarFocus: "g-68-1", hint: "seules la dizaine et l'unité se déclinent, au locatif après « w »" },
       { id: "p-68-2", prompt: "Traduis avec un participe en -ąc : « En écoutant cette mazurka, je pense à la Pologne. »",
-        answers: ["Słuchając tego mazurka, myślę o Polsce."],
+        answers: ["Słuchając tego mazurka, myślę o Polsce.", "Myślę o Polsce, słuchając tego mazurka."],
         grammarFocus: "g-68-2", hint: "-ąc : le sujet des deux actions est le même" },
       { id: "p-68-3", prompt: "Traduis avec un participe antérieur en -wszy : « Après avoir entendu le concert, le public s'est levé. »",
         answers: ["Usłyszawszy koncert, publiczność wstała.", "Usłyszawszy koncert, publiczność podniosła się."],
@@ -5377,7 +5377,7 @@ export const POLISH_LESSONS = [
         answers: ["Trzech zawodników opuściło boisko.", "Trzej zawodnicy opuścili boisko."],
         grammarFocus: "g-69-1", hint: "trzech + génitif + verbe au neutre, ou la variante trzej + nominatif" },
       { id: "p-69-2", prompt: "Traduis : « Cinq supporters attendaient devant le stade. »",
-        answers: ["Pięciu kibiców czekało pod stadionem."],
+        answers: ["Pięciu kibiców czekało pod stadionem.", "Pięciu kibiców czekało przed stadionem."],
         grammarFocus: "g-69-1", hint: "à partir de 5 : génitif et verbe au neutre singulier" },
       { id: "p-69-3", prompt: "Traduis avec « im… tym… » : « Plus il s'entraîne longtemps, mieux il supporte la pression. »",
         answers: ["Im dłużej trenuje, tym lepiej znosi presję."],
@@ -5497,7 +5497,7 @@ export const POLISH_LESSONS = [
         answers: ["Ten egzamin to była bułka z masłem.", "Ten egzamin był bułką z masłem."],
         grammarFocus: "g-70-2", hint: "bułka z masłem, expression figée" },
       { id: "p-70-3", prompt: "Traduis en registre familier : « Tranquille, je vais gérer ça. »",
-        answers: ["Spoko, ogarnę to.", "Spoko, jakoś to ogarnę."],
+        answers: ["Spoko, ogarnę to.", "Spoko, jakoś to ogarnę.", "Spoko, ja to ogarnę.", "Spokojnie, ogarnę to."],
         grammarFocus: "g-70-2", hint: "spoko + ogarnąć au futur perfectif" }
     ]
   },
@@ -5636,7 +5636,7 @@ export const POLISH_LESSONS = [
         answers: ["Ten film nakręcono w Krakowie.", "Nakręcono ten film w Krakowie."],
         grammarFocus: "g-71-1", hint: "nakręcony → nakręcono, invariable et sans sujet" },
       { id: "p-71-2", prompt: "Traduis avec deux formes impersonnelles : « Le scénario a été écrit vite, mais on a longtemps cherché des acteurs. »",
-        answers: ["Scenariusz napisano szybko, ale aktorów szukano długo.", "Scenariusz napisano szybko, ale długo szukano aktorów."],
+        answers: ["Scenariusz napisano szybko, ale aktorów szukano długo.", "Scenariusz napisano szybko, ale długo szukano aktorów.", "Scenariusz szybko napisano, ale długo szukano aktorów."],
         grammarFocus: "g-71-1", hint: "napisano ; szukać → szukano + génitif (aktorów)" },
       { id: "p-71-3", prompt: "Traduis avec un participe actif, sans « który » : « Les spectateurs qui regardent ce film pleurent souvent. »",
         answers: ["Widzowie oglądający ten film często płaczą.", "Widzowie oglądający ten film płaczą często."],
@@ -5765,10 +5765,10 @@ export const POLISH_LESSONS = [
     ],
     productions: [
       { id: "p-72-1", prompt: "Traduis avec le « się » impersonnel : « En Pologne, on va au théâtre le soir. »",
-        answers: ["W Polsce do teatru chodzi się wieczorem.", "W Polsce chodzi się do teatru wieczorem."],
+        answers: ["W Polsce do teatru chodzi się wieczorem.", "W Polsce chodzi się do teatru wieczorem.", "Wieczorem chodzi się w Polsce do teatru.", "W Polsce wieczorem chodzi się do teatru."],
         grammarFocus: "g-72-1", hint: "3e personne du singulier + się, aucun sujet" },
       { id: "p-72-2", prompt: "Traduis avec le « się » impersonnel : « On dit que cette exposition est magnifique. »",
-        answers: ["Mówi się, że ta wystawa jest wspaniała.", "Mówi się, że ta wystawa jest znakomita."],
+        answers: ["Mówi się, że ta wystawa jest wspaniała.", "Mówi się, że ta wystawa jest znakomita.", "Mówi się, że ta wystawa jest cudowna."],
         grammarFocus: "g-72-1", hint: "mówi się, że + subordonnée" },
       { id: "p-72-3", prompt: "Traduis avec un passif imperfectif : « Cette pièce est jouée à Varsovie depuis dix ans. »",
         answers: ["To przedstawienie jest wystawiane w Warszawie od dziesięciu lat.", "Ta sztuka jest wystawiana w Warszawie od dziesięciu lat."],
@@ -6161,13 +6161,13 @@ export const POLISH_LESSONS = [
     ],
     productions: [
       { id: "p-75-1", prompt: "Traduis en concédant d'abord : « Tu as certes raison, pourtant cela ne change rien. »",
-        answers: ["Wprawdzie masz rację, jednak to nic nie zmienia.", "Owszem, masz rację, ale to nic nie zmienia."],
+        answers: ["Wprawdzie masz rację, jednak to nic nie zmienia.", "Owszem, masz rację, ale to nic nie zmienia.", "Wprawdzie masz rację, ale to nic nie zmienia.", "Wprawdzie masz rację, ale to niczego nie zmienia.", "Wprawdzie masz rację, jednak to niczego nie zmienia.", "Owszem, masz rację, ale to niczego nie zmienia."],
         grammarFocus: "g-75-1", hint: "wprawdzie… jednak, ou bien owszem… ale" },
       { id: "p-75-2", prompt: "Traduis avec une condition : « J'accepte, à condition que tu m'écoutes jusqu'au bout. »",
         answers: ["Zgadzam się, pod warunkiem że wysłuchasz mnie do końca.", "Zgodzę się, pod warunkiem że wysłuchasz mnie do końca."],
         grammarFocus: "g-75-1", hint: "pod warunkiem że + verbe conjugué" },
       { id: "p-75-3", prompt: "Traduis en opposant l'habituel au ponctuel : « D'habitude je vais au théâtre à pied, mais aujourd'hui j'y vais en voiture. »",
-        answers: ["Zwykle chodzę do teatru pieszo, ale dzisiaj jadę samochodem.", "Zazwyczaj chodzę do teatru pieszo, ale dzisiaj jadę samochodem."],
+        answers: ["Zwykle chodzę do teatru pieszo, ale dzisiaj jadę samochodem.", "Zazwyczaj chodzę do teatru pieszo, ale dzisiaj jadę samochodem.", "Zwykle chodzę do teatru pieszo, ale dziś jadę samochodem.", "Zazwyczaj chodzę do teatru pieszo, ale dziś jadę samochodem.", "Zwykle chodzę do teatru na piechotę, ale dzisiaj jadę samochodem."],
         grammarFocus: "g-75-2", hint: "chodzę (l'habitude) contre jadę (ce trajet-ci)" }
     ]
   },
@@ -6292,7 +6292,7 @@ export const POLISH_LESSONS = [
     ],
     productions: [
       { id: "p-76-1", prompt: "Traduis en choisissant le bon verbe de position : « Pose le livre sur l'étagère et mets la lampe à côté du lit. »",
-        answers: ["Połóż książkę na półce i postaw lampę obok łóżka.", "Połóż książkę na półce, a lampę postaw obok łóżka."],
+        answers: ["Połóż książkę na półce i postaw lampę obok łóżka.", "Połóż książkę na półce, a lampę postaw obok łóżka.", "Połóż książkę na półce, a lampę postaw koło łóżka.", "Połóż książkę na półce i postaw lampę koło łóżka."],
         grammarFocus: "g-76-1", hint: "położyć (à plat), postawić (debout) ; le lieu au locatif, obok + génitif" },
       { id: "p-76-2", prompt: "Traduis avec un verbe d'état : « Le tableau est accroché au-dessus du canapé. »",
         answers: ["Obraz wisi nad kanapą.", "Nad kanapą wisi obraz."],
@@ -6424,7 +6424,7 @@ export const POLISH_LESSONS = [
     ],
     productions: [
       { id: "p-77-1", prompt: "Traduis en vouvoyant une femme : « Pourriez-vous m'aider ? »",
-        answers: ["Czy Pani mogłaby mi pomóc?", "Czy mogłaby mi Pani pomóc?"],
+        answers: ["Czy Pani mogłaby mi pomóc?", "Czy mogłaby mi Pani pomóc?", "Mogłaby mi Pani pomóc?"],
         grammarFocus: "g-77-1", hint: "Pani + conditionnel à la 3e personne du féminin" },
       { id: "p-77-2", prompt: "Traduis avec la consigne polie : « Veuillez signer ici. »",
         answers: ["Proszę tutaj podpisać.", "Proszę podpisać tutaj.", "Proszę tu podpisać.", "Proszę podpisać tu."],
@@ -6561,7 +6561,7 @@ export const POLISH_LESSONS = [
         answers: ["Połowa mojej pensji idzie na czynsz.", "Pół mojej pensji idzie na czynsz."],
         grammarFocus: "g-78-1", hint: "połowa ou pół + génitif ; iść na + accusatif" },
       { id: "p-78-3", prompt: "Traduis en arrondissant : « Le loyer coûte environ deux mille zlotys. »",
-        answers: ["Czynsz kosztuje około dwóch tysięcy złotych.", "Czynsz wynosi około dwóch tysięcy złotych."],
+        answers: ["Czynsz kosztuje około dwóch tysięcy złotych.", "Czynsz wynosi około dwóch tysięcy złotych.", "Czynsz to około dwóch tysięcy złotych.", "Czynsz kosztuje jakieś dwa tysiące złotych."],
         grammarFocus: "g-78-2", hint: "około + génitif : dwa tysiące → dwóch tysięcy" }
     ]
   },
@@ -6818,13 +6818,13 @@ export const POLISH_LESSONS = [
     ],
     productions: [
       { id: "p-80-1", prompt: "Traduis avec le réciproque : « Ils se parlent tous les jours. »",
-        answers: ["Rozmawiają ze sobą codziennie.", "Codziennie rozmawiają ze sobą.", "Oni rozmawiają ze sobą codziennie.", "Rozmawiają z sobą codziennie."],
+        answers: ["Rozmawiają ze sobą codziennie.", "Codziennie rozmawiają ze sobą.", "Oni rozmawiają ze sobą codziennie.", "Rozmawiają z sobą codziennie.", "Codziennie ze sobą rozmawiają.", "Oni codziennie ze sobą rozmawiają.", "Oni codziennie rozmawiają ze sobą."],
         grammarFocus: "g-80-1", hint: "rozmawiać z + instrumental : ze sobą" },
       { id: "p-80-2", prompt: "Traduis : « Il ne pense qu'à lui-même. »",
         answers: ["Myśli tylko o sobie.", "On myśli tylko o sobie."],
         grammarFocus: "g-80-1", hint: "myśleć o + locatif : o sobie" },
       { id: "p-80-3", prompt: "Traduis : « Ils se sont séparés, mais ils se sont réconciliés au bout d'un mois. »",
-        answers: ["Rozstali się, ale po miesiącu się pogodzili.", "Rozstali się, ale pogodzili się po miesiącu.", "Rozstali się, ale po miesiącu pogodzili się."],
+        answers: ["Rozstali się, ale po miesiącu się pogodzili.", "Rozstali się, ale pogodzili się po miesiącu.", "Rozstali się, ale po miesiącu pogodzili się.", "Rozeszli się, ale po miesiącu się pogodzili."],
         grammarFocus: "g-80-2", hint: "rozstać się, puis pogodzić się" }
     ]
   },

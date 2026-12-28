@@ -64,7 +64,8 @@ function buildIndex() {
         kind: "sentence",
         lessonId: lesson.id,
         wordBank: s.wordBank || s.pl.split(/\s+/),
-        grammarFocus: s.grammarFocus || null
+        grammarFocus: s.grammarFocus || null,
+        clozeWord: s.clozeWord || null
       };
       idx[s.id] = entry;
     });
@@ -276,7 +277,8 @@ function makeDialogue(dlg) {
  * @returns {ClozeExercise}
  */
 function makeCloze(entry) {
-  // Cache un mot "intéressant" de la phrase (le plus long, souvent porteur de grammaire).
+  // Cache le mot que vise la règle étudiée (`clozeWord`, choisi dans la donnée) ;
+  // à défaut le plus long, souvent porteur de grammaire.
   // On utilise toujours la phrase réelle (entry.pl), jamais le wordBank qui peut
   // contenir des distracteurs destinés uniquement à l'exercice "build".
   var words = entry.pl.split(/\s+/);
@@ -284,8 +286,9 @@ function makeCloze(entry) {
   var maxLen = -1;
   words.forEach(function (w, i) {
     var clean = w.replace(/[.,!?]/g, "");
-    if (clean.length > maxLen) {
-      maxLen = clean.length;
+    var poids = clean === entry.clozeWord ? Infinity : clean.length;
+    if (poids > maxLen) {
+      maxLen = poids;
       idx = i;
     }
   });

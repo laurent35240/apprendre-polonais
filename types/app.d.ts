@@ -75,6 +75,8 @@ interface Sentence {
   wordBank: string[];
   /** Clé étrangère vers un GrammarNote.id de la MÊME leçon. */
   grammarFocus: string;
+  /** Mot de `pl` que masque l'exercice à trous. Absent = le mot le plus long. */
+  clozeWord?: string;
 }
 
 interface DialogueLine {
@@ -321,6 +323,7 @@ interface SentenceEntry {
   lessonId: string;
   wordBank: string[];
   grammarFocus: string | null;
+  clozeWord: string | null;
 }
 
 type IndexEntry = VocabEntry | SentenceEntry;

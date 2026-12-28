@@ -9,7 +9,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ```bash
 npm install
 npm run dev        # http://localhost:5173/apprendre-polonais/  (PAS la racine /)
-npm test           # 375 tests, aucun ignoré, ~1,5 s
+npm test           # 376 tests, aucun ignoré, ~1,5 s
 npm run typecheck  # tsc --noEmit, DOIT valoir 0
 npm run build      # dist/
 npm run preview    # http://localhost:4173/apprendre-polonais/
@@ -434,6 +434,12 @@ par `Exercises.check`.
 All lesson content lives in `data/lessons.js` (bonus stories live in `data/stories.js`). To add or fix vocabulary/grammar, edit only that file. Item `id` values (e.g. `v-11-...`) must remain stable — they are the SRS keys in localStorage.
 
 **`wordBank` field on sentences:** used by the `build` exercise (reconstruct the sentence from tiles). It should contain the real sentence words **plus distractors** (wrong but plausible alternatives). The `cloze` exercise (fill-in-the-blank) always derives its words from `sentence.pl` directly — distractors in `wordBank` are ignored there.
+
+**`clozeWord` field on sentences (optional):** le mot que masque le `cloze`. Sans
+lui, `makeCloze` masque le mot **le plus long**, qui rate souvent la règle de la
+leçon (*Poproszę* au lieu de *kawę* dans la leçon sur l'accusatif). Le renseigner
+dès que le mot visé par `grammarFocus` n'est pas le plus long ; il doit apparaître
+**exactement une fois** dans `pl`, casse et diacritiques compris (testé).
 
 Les distracteurs sont le seul levier de difficulté de cet exercice : sans eux, le
 `build` n'est qu'une remise en ordre. Depuis l'`order` 66 le standard est de **3

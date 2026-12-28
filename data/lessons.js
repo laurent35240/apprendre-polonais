@@ -296,11 +296,11 @@ export const POLISH_LESSONS = [
       { id: "v-03-dziadek", pl: "dziadek", fr: "le grand-père", category: "famille" }
     ],
     sentences: [
-      { id: "s-03-1", pl: "To jest moja rodzina.", fr: "Voici ma famille.", grammarFocus: "g-03-1",
+      { id: "s-03-1", pl: "To jest moja rodzina.", fr: "Voici ma famille.", grammarFocus: "g-03-1", clozeWord: "moja",
         wordBank: ["To", "jest", "moja", "rodzina"] },
-      { id: "s-03-2", pl: "Mój brat ma na imię Piotr.", fr: "Mon frère s'appelle Piotr.", grammarFocus: "g-03-1",
+      { id: "s-03-2", pl: "Mój brat ma na imię Piotr.", fr: "Mon frère s'appelle Piotr.", grammarFocus: "g-03-1", clozeWord: "Mój",
         wordBank: ["Mój", "brat", "ma", "na", "imię", "Piotr"] },
-      { id: "s-03-3", pl: "Moja żona jest Polką.", fr: "Ma femme est polonaise.", grammarFocus: "g-03-2",
+      { id: "s-03-3", pl: "Moja żona jest Polką.", fr: "Ma femme est polonaise.", grammarFocus: "g-03-2", clozeWord: "Moja",
         wordBank: ["Moja", "żona", "jest", "Polką"] },
       { id: "s-03-4", pl: "Mam dwoje dzieci.", fr: "J'ai deux enfants.", grammarFocus: "g-03-2",
         wordBank: ["Mam", "dwoje", "dzieci"] }
@@ -352,13 +352,13 @@ export const POLISH_LESSONS = [
       { id: "v-04-rok", pl: "rok", fr: "an / année", category: "temps" }
     ],
     sentences: [
-      { id: "s-04-1", pl: "Ile masz lat?", fr: "Quel âge as-tu ?", grammarFocus: "g-04-2",
+      { id: "s-04-1", pl: "Ile masz lat?", fr: "Quel âge as-tu ?", grammarFocus: "g-04-2", clozeWord: "lat",
         wordBank: ["Ile", "masz", "lat"] },
-      { id: "s-04-2", pl: "Mam czterdzieści lat.", fr: "J'ai quarante ans.", grammarFocus: "g-04-2",
+      { id: "s-04-2", pl: "Mam czterdzieści lat.", fr: "J'ai quarante ans.", grammarFocus: "g-04-2", clozeWord: "lat",
         wordBank: ["Mam", "czterdzieści", "lat"] },
       { id: "s-04-3", pl: "Mam troje dzieci.", fr: "J'ai trois enfants.", grammarFocus: "g-04-1",
         wordBank: ["Mam", "troje", "dzieci"] },
-      { id: "s-04-4", pl: "Moja córka ma pięć lat.", fr: "Ma fille a cinq ans.", grammarFocus: "g-04-2",
+      { id: "s-04-4", pl: "Moja córka ma pięć lat.", fr: "Ma fille a cinq ans.", grammarFocus: "g-04-2", clozeWord: "lat",
         wordBank: ["Moja", "córka", "ma", "pięć", "lat"] }
     ]
   },
@@ -410,9 +410,9 @@ export const POLISH_LESSONS = [
         example: { pl: "To kosztuje dziesięć złotych.", fr: "Ça coûte dix zlotys." } }
     ],
     sentences: [
-      { id: "s-22-1", pl: "Mam osiemnaście lat.", fr: "J'ai dix-huit ans.", grammarFocus: "g-22-2",
+      { id: "s-22-1", pl: "Mam osiemnaście lat.", fr: "J'ai dix-huit ans.", grammarFocus: "g-22-2", clozeWord: "lat",
         wordBank: ["Mam", "osiemnaście", "lat", "lata"] },
-      { id: "s-22-2", pl: "Ile masz lat?", fr: "Quel âge as-tu ?", grammarFocus: "g-22-2",
+      { id: "s-22-2", pl: "Ile masz lat?", fr: "Quel âge as-tu ?", grammarFocus: "g-22-2", clozeWord: "lat",
         wordBank: ["Ile", "masz", "lat", "rok"] },
       { id: "s-22-3", pl: "To kosztuje piętnaście złotych.", fr: "Ça coûte quinze zlotys.", grammarFocus: "g-22-1",
         wordBank: ["To", "kosztuje", "piętnaście", "szesnaście", "złotych"] },
@@ -467,13 +467,13 @@ export const POLISH_LESSONS = [
         example: { pl: "Około trzydziestu minut.", fr: "Environ trente minutes." } }
     ],
     sentences: [
-      { id: "s-23-1", pl: "Mam trzydzieści pięć lat.", fr: "J'ai trente-cinq ans.", grammarFocus: "g-23-2",
+      { id: "s-23-1", pl: "Mam trzydzieści pięć lat.", fr: "J'ai trente-cinq ans.", grammarFocus: "g-23-2", clozeWord: "lat",
         wordBank: ["Mam", "trzydzieści", "pięć", "cztery", "lat", "lata"] },
       { id: "s-23-2", pl: "To kosztuje czterdzieści złotych.", fr: "Ça coûte quarante zlotys.", grammarFocus: "g-23-1",
         wordBank: ["To", "kosztuje", "czterdzieści", "pięćdziesiąt", "złotych"] },
-      { id: "s-23-3", pl: "Mieszka tu około stu osób.", fr: "Environ cent personnes habitent ici.", grammarFocus: "g-23-1",
+      { id: "s-23-3", pl: "Mieszka tu około stu osób.", fr: "Environ cent personnes habitent ici.", grammarFocus: "g-23-1", clozeWord: "stu",
         wordBank: ["Mieszka", "tu", "około", "stu", "dziesięciu", "osób"] },
-      { id: "s-23-4", pl: "Mam dwadzieścia dwa lata.", fr: "J'ai vingt-deux ans.", grammarFocus: "g-23-2",
+      { id: "s-23-4", pl: "Mam dwadzieścia dwa lata.", fr: "J'ai vingt-deux ans.", grammarFocus: "g-23-2", clozeWord: "lata",
         wordBank: ["Mam", "dwadzieścia", "dwa", "dwie", "lata", "lat"] }
     ]
   },
@@ -521,11 +521,11 @@ export const POLISH_LESSONS = [
       { id: "v-05-smacznego", pl: "smacznego", fr: "bon appétit", category: "restaurant" }
     ],
     sentences: [
-      { id: "s-05-1", pl: "Poproszę kawę.", fr: "Un café, s'il vous plaît.", grammarFocus: "g-05-1",
+      { id: "s-05-1", pl: "Poproszę kawę.", fr: "Un café, s'il vous plaît.", grammarFocus: "g-05-1", clozeWord: "kawę",
         wordBank: ["Poproszę", "kawę"] },
-      { id: "s-05-2", pl: "Poproszę wodę i chleb.", fr: "De l'eau et du pain, s'il vous plaît.", grammarFocus: "g-05-1",
+      { id: "s-05-2", pl: "Poproszę wodę i chleb.", fr: "De l'eau et du pain, s'il vous plaît.", grammarFocus: "g-05-1", clozeWord: "wodę",
         wordBank: ["Poproszę", "wodę", "i", "chleb"] },
-      { id: "s-05-3", pl: "Poproszę rachunek.", fr: "L'addition, s'il vous plaît.", grammarFocus: "g-05-2",
+      { id: "s-05-3", pl: "Poproszę rachunek.", fr: "L'addition, s'il vous plaît.", grammarFocus: "g-05-2", clozeWord: "rachunek",
         wordBank: ["Poproszę", "rachunek"] },
       { id: "s-05-4", pl: "Smacznego!", fr: "Bon appétit !", grammarFocus: "g-05-2",
         wordBank: ["Smacznego"] }
@@ -576,13 +576,13 @@ export const POLISH_LESSONS = [
       { id: "v-06-wiedziec", pl: "wiedzieć", fr: "savoir", category: "verbe" }
     ],
     sentences: [
-      { id: "s-06-1", pl: "Co robisz dzisiaj?", fr: "Qu'est-ce que tu fais aujourd'hui ?", grammarFocus: "g-06-1",
+      { id: "s-06-1", pl: "Co robisz dzisiaj?", fr: "Qu'est-ce que tu fais aujourd'hui ?", grammarFocus: "g-06-1", clozeWord: "robisz",
         wordBank: ["Co", "robisz", "dzisiaj"] },
       { id: "s-06-2", pl: "Chcę pić kawę.", fr: "Je veux boire un café.", grammarFocus: "g-06-1",
         wordBank: ["Chcę", "pić", "kawę"] },
-      { id: "s-06-3", pl: "Nic nie robię.", fr: "Je ne fais rien.", grammarFocus: "g-06-2",
+      { id: "s-06-3", pl: "Nic nie robię.", fr: "Je ne fais rien.", grammarFocus: "g-06-2", clozeWord: "nie",
         wordBank: ["Nic", "nie", "robię"] },
-      { id: "s-06-4", pl: "Lubię czytać książki.", fr: "J'aime lire des livres.", grammarFocus: "g-06-1",
+      { id: "s-06-4", pl: "Lubię czytać książki.", fr: "J'aime lire des livres.", grammarFocus: "g-06-1", clozeWord: "Lubię",
         wordBank: ["Lubię", "czytać", "książki"] }
     ]
   },
@@ -632,13 +632,13 @@ export const POLISH_LESSONS = [
       { id: "v-07-tutaj", pl: "tutaj", fr: "ici", category: "lieu" }
     ],
     sentences: [
-      { id: "s-07-1", pl: "Gdzie jesteś?", fr: "Où es-tu ?", grammarFocus: "g-07-2",
+      { id: "s-07-1", pl: "Gdzie jesteś?", fr: "Où es-tu ?", grammarFocus: "g-07-2", clozeWord: "Gdzie",
         wordBank: ["Gdzie", "jesteś"] },
-      { id: "s-07-2", pl: "Jestem w domu.", fr: "Je suis à la maison.", grammarFocus: "g-07-1",
+      { id: "s-07-2", pl: "Jestem w domu.", fr: "Je suis à la maison.", grammarFocus: "g-07-1", clozeWord: "domu",
         wordBank: ["Jestem", "w", "domu"] },
       { id: "s-07-3", pl: "Mama jest w kuchni.", fr: "Maman est dans la cuisine.", grammarFocus: "g-07-1",
         wordBank: ["Mama", "jest", "w", "kuchni"] },
-      { id: "s-07-4", pl: "Mieszkam w Polsce.", fr: "J'habite en Pologne.", grammarFocus: "g-07-1",
+      { id: "s-07-4", pl: "Mieszkam w Polsce.", fr: "J'habite en Pologne.", grammarFocus: "g-07-1", clozeWord: "Polsce",
         wordBank: ["Mieszkam", "w", "Polsce"] }
     ]
   },
@@ -687,9 +687,9 @@ export const POLISH_LESSONS = [
       { id: "v-08-tydzien", pl: "tydzień", fr: "la semaine", category: "temps" }
     ],
     sentences: [
-      { id: "s-08-1", pl: "Która godzina?", fr: "Quelle heure est-il ?", grammarFocus: "g-08-2",
+      { id: "s-08-1", pl: "Która godzina?", fr: "Quelle heure est-il ?", grammarFocus: "g-08-2", clozeWord: "Która",
         wordBank: ["Która", "godzina"] },
-      { id: "s-08-2", pl: "Dzisiaj jest sobota.", fr: "Aujourd'hui c'est samedi.", grammarFocus: "g-08-1",
+      { id: "s-08-2", pl: "Dzisiaj jest sobota.", fr: "Aujourd'hui c'est samedi.", grammarFocus: "g-08-1", clozeWord: "sobota",
         wordBank: ["Dzisiaj", "jest", "sobota"] },
       { id: "s-08-3", pl: "Jutro pracuję rano.", fr: "Demain je travaille le matin.", grammarFocus: "g-08-1",
         wordBank: ["Jutro", "pracuję", "rano"] },
@@ -752,9 +752,9 @@ export const POLISH_LESSONS = [
       { id: "v-cal-kalendarz", pl: "kalendarz", fr: "le calendrier", category: "temps" }
     ],
     sentences: [
-      { id: "s-cal-1", pl: "Dzisiaj jest środa.", fr: "Aujourd'hui c'est mercredi.", grammarFocus: "g-cal-2",
+      { id: "s-cal-1", pl: "Dzisiaj jest środa.", fr: "Aujourd'hui c'est mercredi.", grammarFocus: "g-cal-2", clozeWord: "środa",
         wordBank: ["Dzisiaj", "jest", "środa"] },
-      { id: "s-cal-2", pl: "Moje urodziny są w maju.", fr: "Mon anniversaire est en mai.", grammarFocus: "g-cal-1",
+      { id: "s-cal-2", pl: "Moje urodziny są w maju.", fr: "Mon anniversaire est en mai.", grammarFocus: "g-cal-1", clozeWord: "maju",
         wordBank: ["Moje", "urodziny", "są", "w", "maju"] },
       { id: "s-cal-3", pl: "W sobotę idę do sklepu.", fr: "Samedi je vais au magasin.", grammarFocus: "g-cal-2",
         wordBank: ["W", "sobotę", "idę", "do", "sklepu"] },
@@ -810,9 +810,9 @@ export const POLISH_LESSONS = [
         wordBank: ["Ile", "to", "kosztuje"] },
       { id: "s-09-2", pl: "Nie ma chleba.", fr: "Il n'y a pas de pain.", grammarFocus: "g-09-1",
         wordBank: ["Nie", "ma", "chleba"] },
-      { id: "s-09-3", pl: "Poproszę kilogram jabłek.", fr: "Un kilo de pommes, s'il vous plaît.", grammarFocus: "g-09-2",
+      { id: "s-09-3", pl: "Poproszę kilogram jabłek.", fr: "Un kilo de pommes, s'il vous plaît.", grammarFocus: "g-09-2", clozeWord: "jabłek",
         wordBank: ["Poproszę", "kilogram", "jabłek"] },
-      { id: "s-09-4", pl: "Kupuję dużo mleka.", fr: "J'achète beaucoup de lait.", grammarFocus: "g-09-2",
+      { id: "s-09-4", pl: "Kupuję dużo mleka.", fr: "J'achète beaucoup de lait.", grammarFocus: "g-09-2", clozeWord: "mleka",
         wordBank: ["Kupuję", "dużo", "mleka"] }
     ]
   },
@@ -860,13 +860,13 @@ export const POLISH_LESSONS = [
       { id: "v-10-razem", pl: "razem", fr: "ensemble", category: "adverbe" }
     ],
     sentences: [
-      { id: "s-10-1", pl: "Jutro będę pracować.", fr: "Demain je travaillerai.", grammarFocus: "g-10-2",
+      { id: "s-10-1", pl: "Jutro będę pracować.", fr: "Demain je travaillerai.", grammarFocus: "g-10-2", clozeWord: "będę",
         wordBank: ["Jutro", "będę", "pracować"] },
       { id: "s-10-2", pl: "Zrobię to na pewno.", fr: "Je le ferai à coup sûr.", grammarFocus: "g-10-1",
         wordBank: ["Zrobię", "to", "na", "pewno"] },
       { id: "s-10-3", pl: "Może pojedziemy razem.", fr: "Peut-être qu'on ira ensemble.", grammarFocus: "g-10-2",
         wordBank: ["Może", "pojedziemy", "razem"] },
-      { id: "s-10-4", pl: "Będę pić mniej kawy.", fr: "Je boirai moins de café.", grammarFocus: "g-10-1",
+      { id: "s-10-4", pl: "Będę pić mniej kawy.", fr: "Je boirai moins de café.", grammarFocus: "g-10-1", clozeWord: "Będę",
         wordBank: ["Będę", "pić", "mniej", "kawy"] }
     ]
   },
@@ -922,7 +922,7 @@ export const POLISH_LESSONS = [
         wordBank: ["Moja", "sukienka", "jest", "niebieska"] },
       { id: "s-12-3", pl: "Zielone jabłko jest małe.", fr: "La pomme verte est petite.", grammarFocus: "g-12-1",
         wordBank: ["Zielone", "jabłko", "jest", "małe"] },
-      { id: "s-12-4", pl: "Jaki to kolor?", fr: "C'est quelle couleur ?", grammarFocus: "g-12-2",
+      { id: "s-12-4", pl: "Jaki to kolor?", fr: "C'est quelle couleur ?", grammarFocus: "g-12-2", clozeWord: "Jaki",
         wordBank: ["Jaki", "to", "kolor"] }
     ]
   },
@@ -971,11 +971,11 @@ export const POLISH_LESSONS = [
       { id: "v-13-wycieczka", pl: "wycieczka", fr: "l'excursion", category: "voyage" }
     ],
     sentences: [
-      { id: "s-13-1", pl: "Wczoraj byłem w Krakowie.", fr: "Hier j'étais à Cracovie.", grammarFocus: "g-13-1",
+      { id: "s-13-1", pl: "Wczoraj byłem w Krakowie.", fr: "Hier j'étais à Cracovie.", grammarFocus: "g-13-1", clozeWord: "byłem",
         wordBank: ["Wczoraj", "byłem", "w", "Krakowie"] },
-      { id: "s-13-2", pl: "Ona była w pracy.", fr: "Elle était au travail.", grammarFocus: "g-13-1",
+      { id: "s-13-2", pl: "Ona była w pracy.", fr: "Elle était au travail.", grammarFocus: "g-13-1", clozeWord: "była",
         wordBank: ["Ona", "była", "w", "pracy"] },
-      { id: "s-13-3", pl: "Rok temu byłem w Polsce.", fr: "Il y a un an j'étais en Pologne.", grammarFocus: "g-13-2",
+      { id: "s-13-3", pl: "Rok temu byłem w Polsce.", fr: "Il y a un an j'étais en Pologne.", grammarFocus: "g-13-2", clozeWord: "temu",
         wordBank: ["Rok", "temu", "byłem", "w", "Polsce"] },
       { id: "s-13-4", pl: "Potem byliśmy w domu.", fr: "Ensuite nous étions à la maison.", grammarFocus: "g-13-2",
         wordBank: ["Potem", "byliśmy", "w", "domu"] }
@@ -1026,11 +1026,11 @@ export const POLISH_LESSONS = [
       { id: "v-14-codziennie", pl: "codziennie", fr: "tous les jours", category: "temps" }
     ],
     sentences: [
-      { id: "s-14-1", pl: "Budzę się o siódmej.", fr: "Je me réveille à sept heures.", grammarFocus: "g-14-1",
+      { id: "s-14-1", pl: "Budzę się o siódmej.", fr: "Je me réveille à sept heures.", grammarFocus: "g-14-1", clozeWord: "się",
         wordBank: ["Budzę", "się", "o", "siódmej"] },
-      { id: "s-14-2", pl: "Uczę się polskiego codziennie.", fr: "J'apprends le polonais tous les jours.", grammarFocus: "g-14-1",
+      { id: "s-14-2", pl: "Uczę się polskiego codziennie.", fr: "J'apprends le polonais tous les jours.", grammarFocus: "g-14-1", clozeWord: "Uczę",
         wordBank: ["Uczę", "się", "polskiego", "codziennie"] },
-      { id: "s-14-3", pl: "Jak się nazywasz?", fr: "Comment t'appelles-tu ?", grammarFocus: "g-14-2",
+      { id: "s-14-3", pl: "Jak się nazywasz?", fr: "Comment t'appelles-tu ?", grammarFocus: "g-14-2", clozeWord: "się",
         wordBank: ["Jak", "się", "nazywasz"] },
       { id: "s-14-4", pl: "Muszę się spieszyć.", fr: "Je dois me dépêcher.", grammarFocus: "g-14-2",
         wordBank: ["Muszę", "się", "spieszyć"] }
@@ -1082,7 +1082,7 @@ export const POLISH_LESSONS = [
       { id: "v-15-lek", pl: "lek", fr: "le médicament", category: "santé" }
     ],
     sentences: [
-      { id: "s-15-1", pl: "Boli mnie głowa.", fr: "J'ai mal à la tête.", grammarFocus: "g-15-1",
+      { id: "s-15-1", pl: "Boli mnie głowa.", fr: "J'ai mal à la tête.", grammarFocus: "g-15-1", clozeWord: "Boli",
         wordBank: ["Boli", "mnie", "głowa"] },
       { id: "s-15-2", pl: "Bolą mnie nogi.", fr: "J'ai mal aux jambes.", grammarFocus: "g-15-1",
         wordBank: ["Bolą", "mnie", "nogi"] },
@@ -1138,13 +1138,13 @@ export const POLISH_LESSONS = [
       { id: "v-16-mapa", pl: "mapa", fr: "la carte", category: "ville" }
     ],
     sentences: [
-      { id: "s-16-1", pl: "Idę na dworzec.", fr: "Je vais à la gare.", grammarFocus: "g-16-1",
+      { id: "s-16-1", pl: "Idę na dworzec.", fr: "Je vais à la gare.", grammarFocus: "g-16-1", clozeWord: "na",
         wordBank: ["Idę", "na", "dworzec", "do", "dworcu"] },
       { id: "s-16-2", pl: "Jadę do Warszawy.", fr: "Je vais à Varsovie.", grammarFocus: "g-16-1",
         wordBank: ["Jadę", "do", "Warszawy"] },
-      { id: "s-16-3", pl: "Skręć w prawo.", fr: "Tourne à droite.", grammarFocus: "g-16-2",
+      { id: "s-16-3", pl: "Skręć w prawo.", fr: "Tourne à droite.", grammarFocus: "g-16-2", clozeWord: "prawo",
         wordBank: ["Skręć", "w", "prawo"] },
-      { id: "s-16-4", pl: "Przystanek jest blisko.", fr: "L'arrêt est près.", grammarFocus: "g-16-2",
+      { id: "s-16-4", pl: "Przystanek jest blisko.", fr: "L'arrêt est près.", grammarFocus: "g-16-2", clozeWord: "blisko",
         wordBank: ["Przystanek", "jest", "blisko"] }
     ]
   },
@@ -1250,13 +1250,13 @@ export const POLISH_LESSONS = [
       { id: "v-18-podobamisie", pl: "podoba mi się", fr: "ça me plaît", category: "expression" }
     ],
     sentences: [
-      { id: "s-18-1", pl: "Podoba mi się Kraków.", fr: "Cracovie me plaît.", grammarFocus: "g-18-1",
+      { id: "s-18-1", pl: "Podoba mi się Kraków.", fr: "Cracovie me plaît.", grammarFocus: "g-18-1", clozeWord: "mi",
         wordBank: ["Podoba", "mi", "się", "Kraków"] },
-      { id: "s-18-2", pl: "Smakuje mi ta zupa.", fr: "Cette soupe me plaît.", grammarFocus: "g-18-1",
+      { id: "s-18-2", pl: "Smakuje mi ta zupa.", fr: "Cette soupe me plaît.", grammarFocus: "g-18-1", clozeWord: "mi",
         wordBank: ["Smakuje", "mi", "ta", "zupa"] },
-      { id: "s-18-3", pl: "Daję prezent mamie.", fr: "Je donne un cadeau à maman.", grammarFocus: "g-18-2",
+      { id: "s-18-3", pl: "Daję prezent mamie.", fr: "Je donne un cadeau à maman.", grammarFocus: "g-18-2", clozeWord: "mamie",
         wordBank: ["Daję", "prezent", "mamie"] },
-      { id: "s-18-4", pl: "Pomagam koledze.", fr: "J'aide un copain.", grammarFocus: "g-18-2",
+      { id: "s-18-4", pl: "Pomagam koledze.", fr: "J'aide un copain.", grammarFocus: "g-18-2", clozeWord: "koledze",
         wordBank: ["Pomagam", "koledze"] }
     ]
   },
@@ -1308,7 +1308,7 @@ export const POLISH_LESSONS = [
     sentences: [
       { id: "s-19-1", pl: "Ten hotel jest tańszy.", fr: "Cet hôtel est moins cher.", grammarFocus: "g-19-1",
         wordBank: ["Ten", "hotel", "jest", "tańszy"] },
-      { id: "s-19-2", pl: "Warszawa jest większa niż Kraków.", fr: "Varsovie est plus grande que Cracovie.", grammarFocus: "g-19-1",
+      { id: "s-19-2", pl: "Warszawa jest większa niż Kraków.", fr: "Varsovie est plus grande que Cracovie.", grammarFocus: "g-19-1", clozeWord: "większa",
         wordBank: ["Warszawa", "jest", "większa", "niż", "Kraków"] },
       { id: "s-19-3", pl: "To jest najlepszy hotel.", fr: "C'est le meilleur hôtel.", grammarFocus: "g-19-2",
         wordBank: ["To", "jest", "najlepszy", "hotel"] },
@@ -1364,11 +1364,11 @@ export const POLISH_LESSONS = [
     sentences: [
       { id: "s-20-1", pl: "Dziś jest zimno.", fr: "Aujourd'hui il fait froid.", grammarFocus: "g-20-1",
         wordBank: ["Dziś", "jest", "zimno"] },
-      { id: "s-20-2", pl: "Pada deszcz.", fr: "Il pleut.", grammarFocus: "g-20-1",
+      { id: "s-20-2", pl: "Pada deszcz.", fr: "Il pleut.", grammarFocus: "g-20-1", clozeWord: "Pada",
         wordBank: ["Pada", "deszcz"] },
-      { id: "s-20-3", pl: "Latem jest gorąco.", fr: "En été il fait chaud.", grammarFocus: "g-20-2",
+      { id: "s-20-3", pl: "Latem jest gorąco.", fr: "En été il fait chaud.", grammarFocus: "g-20-2", clozeWord: "Latem",
         wordBank: ["Latem", "jest", "gorąco"] },
-      { id: "s-20-4", pl: "Zimą pada śnieg.", fr: "En hiver il neige.", grammarFocus: "g-20-2",
+      { id: "s-20-4", pl: "Zimą pada śnieg.", fr: "En hiver il neige.", grammarFocus: "g-20-2", clozeWord: "Zimą",
         wordBank: ["Zimą", "pada", "śnieg"] }
     ]
   },
@@ -1418,13 +1418,13 @@ export const POLISH_LESSONS = [
       { id: "v-21-rezerwacja", pl: "rezerwacja", fr: "la réservation", category: "voyage" }
     ],
     sentences: [
-      { id: "s-21-1", pl: "Chciałbym zarezerwować stolik.", fr: "Je voudrais réserver une table.", grammarFocus: "g-21-1",
+      { id: "s-21-1", pl: "Chciałbym zarezerwować stolik.", fr: "Je voudrais réserver une table.", grammarFocus: "g-21-1", clozeWord: "Chciałbym",
         wordBank: ["Chciałbym", "zarezerwować", "stolik"] },
       { id: "s-21-2", pl: "Chciałabym kawę.", fr: "Je voudrais un café.", grammarFocus: "g-21-1",
         wordBank: ["Chciałabym", "kawę"] },
       { id: "s-21-3", pl: "Czy mógłbyś mi pomóc?", fr: "Pourrais-tu m'aider ?", grammarFocus: "g-21-2",
         wordBank: ["Czy", "mógłbyś", "mi", "pomóc"] },
-      { id: "s-21-4", pl: "Wolałbym jechać pociągiem.", fr: "Je préférerais aller en train.", grammarFocus: "g-21-2",
+      { id: "s-21-4", pl: "Wolałbym jechać pociągiem.", fr: "Je préférerais aller en train.", grammarFocus: "g-21-2", clozeWord: "Wolałbym",
         wordBank: ["Wolałbym", "jechać", "pociągiem"] }
     ]
   },
@@ -1551,7 +1551,7 @@ export const POLISH_LESSONS = [
     sentences: [
       { id: "s-25-1", pl: "Muszę iść do pracy.", fr: "Je dois aller au travail.", grammarFocus: "g-25-1",
         wordBank: ["Muszę", "iść", "do", "pracy", "mogę"] },
-      { id: "s-25-2", pl: "Czy mogę tu usiąść?", fr: "Puis-je m'asseoir ici ?", grammarFocus: "g-25-1",
+      { id: "s-25-2", pl: "Czy mogę tu usiąść?", fr: "Puis-je m'asseoir ici ?", grammarFocus: "g-25-1", clozeWord: "mogę",
         wordBank: ["Czy", "mogę", "tu", "usiąść", "muszę"] },
       { id: "s-25-3", pl: "Tu nie wolno palić.", fr: "Ici il est interdit de fumer.", grammarFocus: "g-25-2",
         wordBank: ["Tu", "nie", "wolno", "palić", "można"] },
@@ -1622,7 +1622,7 @@ export const POLISH_LESSONS = [
         wordBank: ["Gram", "w", "piłkę", "nożną", "na"] },
       { id: "s-26-2", pl: "Ona gra na gitarze.", fr: "Elle joue de la guitare.", grammarFocus: "g-26-1",
         wordBank: ["Ona", "gra", "na", "gitarze", "w"] },
-      { id: "s-26-3", pl: "Lubię pływać w weekend.", fr: "J'aime nager le week-end.", grammarFocus: "g-26-2",
+      { id: "s-26-3", pl: "Lubię pływać w weekend.", fr: "J'aime nager le week-end.", grammarFocus: "g-26-2", clozeWord: "pływać",
         wordBank: ["Lubię", "pływać", "w", "weekend", "biegać"] },
       { id: "s-26-4", pl: "Co robisz w czasie wolnym?", fr: "Que fais-tu pendant ton temps libre ?", grammarFocus: "g-26-2",
         wordBank: ["Co", "robisz", "w", "czasie", "wolnym"] }
@@ -1687,11 +1687,11 @@ export const POLISH_LESSONS = [
       { id: "v-27-punktualnie", pl: "punktualnie", fr: "à l'heure / ponctuellement", category: "temps" }
     ],
     sentences: [
-      { id: "s-27-1", pl: "Która jest godzina?", fr: "Quelle heure est-il ?", grammarFocus: "g-27-1",
+      { id: "s-27-1", pl: "Która jest godzina?", fr: "Quelle heure est-il ?", grammarFocus: "g-27-1", clozeWord: "Która",
         wordBank: ["Która", "jest", "godzina"] },
       { id: "s-27-2", pl: "Jest wpół do ósmej.", fr: "Il est sept heures et demie.", grammarFocus: "g-27-1",
         wordBank: ["Jest", "wpół", "do", "ósmej", "piątej"] },
-      { id: "s-27-3", pl: "Spotkajmy się o piątej.", fr: "Retrouvons-nous à cinq heures.", grammarFocus: "g-27-2",
+      { id: "s-27-3", pl: "Spotkajmy się o piątej.", fr: "Retrouvons-nous à cinq heures.", grammarFocus: "g-27-2", clozeWord: "piątej",
         wordBank: ["Spotkajmy", "się", "o", "piątej", "piąta"] },
       { id: "s-27-4", pl: "Za kwadrans będzie południe.", fr: "Dans un quart d'heure il sera midi.", grammarFocus: "g-27-1",
         wordBank: ["Za", "kwadrans", "będzie", "południe", "północ"] }
@@ -1758,9 +1758,9 @@ export const POLISH_LESSONS = [
     sentences: [
       { id: "s-28-1", pl: "To jest mój pierwszy dzień w pracy.", fr: "C'est mon premier jour au travail.", grammarFocus: "g-28-1",
         wordBank: ["To", "jest", "mój", "pierwszy", "dzień", "w", "pracy"] },
-      { id: "s-28-2", pl: "Ona mieszka na trzecim piętrze.", fr: "Elle habite au troisième étage.", grammarFocus: "g-28-1",
+      { id: "s-28-2", pl: "Ona mieszka na trzecim piętrze.", fr: "Elle habite au troisième étage.", grammarFocus: "g-28-1", clozeWord: "trzecim",
         wordBank: ["Ona", "mieszka", "na", "trzecim", "piętrze", "trzeci"] },
-      { id: "s-28-3", pl: "Moje urodziny są piątego lipca.", fr: "Mon anniversaire est le 5 juillet.", grammarFocus: "g-28-2",
+      { id: "s-28-3", pl: "Moje urodziny są piątego lipca.", fr: "Mon anniversaire est le 5 juillet.", grammarFocus: "g-28-2", clozeWord: "piątego",
         wordBank: ["Moje", "urodziny", "są", "piątego", "lipca", "piąty"] },
       { id: "s-28-4", pl: "Którego dzisiaj mamy?", fr: "Le combien sommes-nous aujourd'hui ?", grammarFocus: "g-28-2",
         wordBank: ["Którego", "dzisiaj", "mamy"] }
@@ -1832,7 +1832,7 @@ export const POLISH_LESSONS = [
         wordBank: ["Gotuję", "obiad", "dla", "rodziny", "rodzina"] },
       { id: "s-29-3", pl: "Ten przepis jest bardzo prosty.", fr: "Cette recette est très simple.", grammarFocus: "g-29-1",
         wordBank: ["Ten", "przepis", "jest", "bardzo", "prosty"] },
-      { id: "s-29-4", pl: "Potrzebuję noża i widelca.", fr: "J'ai besoin d'un couteau et d'une fourchette.", grammarFocus: "g-29-2",
+      { id: "s-29-4", pl: "Potrzebuję noża i widelca.", fr: "J'ai besoin d'un couteau et d'une fourchette.", grammarFocus: "g-29-2", clozeWord: "noża",
         wordBank: ["Potrzebuję", "noża", "i", "widelca", "nóż", "widelec"] }
     ],
     dialogues: [
@@ -1897,7 +1897,7 @@ export const POLISH_LESSONS = [
     sentences: [
       { id: "s-30-1", pl: "To są moje książki.", fr: "Ce sont mes livres.", grammarFocus: "g-30-1",
         wordBank: ["To", "są", "moje", "książki", "książka"] },
-      { id: "s-30-2", pl: "W parku są psy i koty.", fr: "Dans le parc il y a des chiens et des chats.", grammarFocus: "g-30-1",
+      { id: "s-30-2", pl: "W parku są psy i koty.", fr: "Dans le parc il y a des chiens et des chats.", grammarFocus: "g-30-1", clozeWord: "koty",
         wordBank: ["W", "parku", "są", "psy", "i", "koty"] },
       { id: "s-30-3", pl: "Te miasta są bardzo duże.", fr: "Ces villes sont très grandes.", grammarFocus: "g-30-1",
         wordBank: ["Te", "miasta", "są", "bardzo", "duże", "miasto"] },
@@ -1968,7 +1968,7 @@ export const POLISH_LESSONS = [
         wordBank: ["Mam", "nową", "czerwoną", "sukienkę", "nowa"] },
       { id: "s-31-2", pl: "To są ciekawe książki.", fr: "Ce sont des livres intéressants.", grammarFocus: "g-31-2",
         wordBank: ["To", "są", "ciekawe", "książki", "ciekawa"] },
-      { id: "s-31-3", pl: "Lubię trudne pytania.", fr: "J'aime les questions difficiles.", grammarFocus: "g-31-2",
+      { id: "s-31-3", pl: "Lubię trudne pytania.", fr: "J'aime les questions difficiles.", grammarFocus: "g-31-2", clozeWord: "trudne",
         wordBank: ["Lubię", "trudne", "pytania", "trudny"] },
       { id: "s-31-4", pl: "Czytam bardzo ciekawą książkę.", fr: "Je lis un livre très intéressant.", grammarFocus: "g-31-1",
         wordBank: ["Czytam", "bardzo", "ciekawą", "książkę", "ciekawa"] }
@@ -2035,11 +2035,11 @@ export const POLISH_LESSONS = [
     sentences: [
       { id: "s-32-1", pl: "Jestem bardzo szczęśliwy.", fr: "Je suis très heureux.", grammarFocus: "g-32-1",
         wordBank: ["Jestem", "bardzo", "szczęśliwy", "szczęśliwa"] },
-      { id: "s-32-2", pl: "Ona jest dzisiaj smutna.", fr: "Elle est triste aujourd'hui.", grammarFocus: "g-32-1",
+      { id: "s-32-2", pl: "Ona jest dzisiaj smutna.", fr: "Elle est triste aujourd'hui.", grammarFocus: "g-32-1", clozeWord: "smutna",
         wordBank: ["Ona", "jest", "dzisiaj", "smutna", "smutny"] },
       { id: "s-32-3", pl: "Cieszę się, że jesteś.", fr: "Je suis content que tu sois là.", grammarFocus: "g-32-2",
         wordBank: ["Cieszę", "się", "że", "jesteś"] },
-      { id: "s-32-4", pl: "Boję się psów.", fr: "J'ai peur des chiens.", grammarFocus: "g-32-2",
+      { id: "s-32-4", pl: "Boję się psów.", fr: "J'ai peur des chiens.", grammarFocus: "g-32-2", clozeWord: "psów",
         wordBank: ["Boję", "się", "psów", "koty"] }
     ],
     dialogues: [
@@ -2177,7 +2177,7 @@ export const POLISH_LESSONS = [
         wordBank: ["Zamknij", "okno", "proszę", "otwórz"] },
       { id: "s-34-3", pl: "Nie martw się!", fr: "Ne t'inquiète pas !", grammarFocus: "g-34-2",
         wordBank: ["Nie", "martw", "się"] },
-      { id: "s-34-4", pl: "Weź parasol, pada deszcz.", fr: "Prends un parapluie, il pleut.", grammarFocus: "g-34-1",
+      { id: "s-34-4", pl: "Weź parasol, pada deszcz.", fr: "Prends un parapluie, il pleut.", grammarFocus: "g-34-1", clozeWord: "Weź",
         wordBank: ["Weź", "parasol", "pada", "deszcz", "chodź"] }
     ],
     dialogues: [
@@ -2244,7 +2244,7 @@ export const POLISH_LESSONS = [
         wordBank: ["Chcę", "zarezerwować", "pokój"] },
       { id: "s-35-2", pl: "Gdzie jest moja walizka?", fr: "Où est ma valise ?", grammarFocus: "g-35-2",
         wordBank: ["Gdzie", "jest", "moja", "walizka"] },
-      { id: "s-35-3", pl: "Mamy rezerwację na dwie noce.", fr: "Nous avons une réservation pour deux nuits.", grammarFocus: "g-35-1",
+      { id: "s-35-3", pl: "Mamy rezerwację na dwie noce.", fr: "Nous avons une réservation pour deux nuits.", grammarFocus: "g-35-1", clozeWord: "noce",
         wordBank: ["Mamy", "rezerwację", "na", "dwie", "noce"] },
       { id: "s-35-4", pl: "Lubię zwiedzać stare miasta.", fr: "J'aime visiter les vieilles villes.", grammarFocus: "g-35-2",
         wordBank: ["Lubię", "zwiedzać", "stare", "miasta", "miasto"] }
@@ -2309,11 +2309,11 @@ export const POLISH_LESSONS = [
       { id: "v-36-polaczenie", pl: "połączenie", fr: "la connexion / l'appel", category: "communication" }
     ],
     sentences: [
-      { id: "s-36-1", pl: "Zadzwonię do ciebie wieczorem.", fr: "Je t'appellerai ce soir.", grammarFocus: "g-36-1",
+      { id: "s-36-1", pl: "Zadzwonię do ciebie wieczorem.", fr: "Je t'appellerai ce soir.", grammarFocus: "g-36-1", clozeWord: "ciebie",
         wordBank: ["Zadzwonię", "do", "ciebie", "wieczorem"] },
-      { id: "s-36-2", pl: "Wysłałem ci wiadomość.", fr: "Je t'ai envoyé un message.", grammarFocus: "g-36-2",
+      { id: "s-36-2", pl: "Wysłałem ci wiadomość.", fr: "Je t'ai envoyé un message.", grammarFocus: "g-36-2", clozeWord: "Wysłałem",
         wordBank: ["Wysłałem", "ci", "wiadomość"] },
-      { id: "s-36-3", pl: "Nie pamiętam hasła.", fr: "Je ne me souviens pas du mot de passe.", grammarFocus: "g-36-2",
+      { id: "s-36-3", pl: "Nie pamiętam hasła.", fr: "Je ne me souviens pas du mot de passe.", grammarFocus: "g-36-2", clozeWord: "hasła",
         wordBank: ["Nie", "pamiętam", "hasła", "hasło"] },
       { id: "s-36-4", pl: "Jaki masz numer telefonu?", fr: "Quel est ton numéro de téléphone ?", grammarFocus: "g-36-1",
         wordBank: ["Jaki", "masz", "numer", "telefonu", "telefon"] }
@@ -2384,7 +2384,7 @@ export const POLISH_LESSONS = [
         wordBank: ["Życzę", "ci", "zdrowia", "i", "szczęścia"] },
       { id: "s-37-3", pl: "W grudniu świętujemy Boże Narodzenie.", fr: "En décembre nous fêtons Noël.", grammarFocus: "g-37-2",
         wordBank: ["W", "grudniu", "świętujemy", "Boże", "Narodzenie"] },
-      { id: "s-37-4", pl: "Dziękuję za prezent.", fr: "Merci pour le cadeau.", grammarFocus: "g-37-2",
+      { id: "s-37-4", pl: "Dziękuję za prezent.", fr: "Merci pour le cadeau.", grammarFocus: "g-37-2", clozeWord: "za",
         wordBank: ["Dziękuję", "za", "prezent"] }
     ],
     dialogues: [
@@ -2447,13 +2447,13 @@ export const POLISH_LESSONS = [
       { id: "v-38-im", pl: "im", fr: "leur / à eux (datif)", category: "pronom" }
     ],
     sentences: [
-      { id: "s-38-1", pl: "Znam go dobrze.", fr: "Je le connais bien.", grammarFocus: "g-38-1",
+      { id: "s-38-1", pl: "Znam go dobrze.", fr: "Je le connais bien.", grammarFocus: "g-38-1", clozeWord: "go",
         wordBank: ["Znam", "go", "dobrze", "ją"] },
-      { id: "s-38-2", pl: "Czy ją widzisz?", fr: "La vois-tu ?", grammarFocus: "g-38-1",
+      { id: "s-38-2", pl: "Czy ją widzisz?", fr: "La vois-tu ?", grammarFocus: "g-38-1", clozeWord: "ją",
         wordBank: ["Czy", "ją", "widzisz", "go", "jej"] },
-      { id: "s-38-3", pl: "Daj mi to.", fr: "Donne-moi ça.", grammarFocus: "g-38-2",
+      { id: "s-38-3", pl: "Daj mi to.", fr: "Donne-moi ça.", grammarFocus: "g-38-2", clozeWord: "mi",
         wordBank: ["Daj", "mi", "to", "ci"] },
-      { id: "s-38-4", pl: "Pomogę wam jutro.", fr: "Je vous aiderai demain.", grammarFocus: "g-38-2",
+      { id: "s-38-4", pl: "Pomogę wam jutro.", fr: "Je vous aiderai demain.", grammarFocus: "g-38-2", clozeWord: "wam",
         wordBank: ["Pomogę", "wam", "jutro", "nam"] }
     ],
     dialogues: [
@@ -2516,11 +2516,11 @@ export const POLISH_LESSONS = [
       { id: "v-39-zubr", pl: "żubr", fr: "le bison", category: "animaux" }
     ],
     sentences: [
-      { id: "s-39-1", pl: "W lesie mieszkają dzikie zwierzęta.", fr: "Des animaux sauvages vivent dans la forêt.", grammarFocus: "g-39-1",
+      { id: "s-39-1", pl: "W lesie mieszkają dzikie zwierzęta.", fr: "Des animaux sauvages vivent dans la forêt.", grammarFocus: "g-39-1", clozeWord: "lesie",
         wordBank: ["W", "lesie", "mieszkają", "dzikie", "zwierzęta", "lasie"] },
-      { id: "s-39-2", pl: "Latem jeżdżę nad morze.", fr: "En été je vais à la mer.", grammarFocus: "g-39-2",
+      { id: "s-39-2", pl: "Latem jeżdżę nad morze.", fr: "En été je vais à la mer.", grammarFocus: "g-39-2", clozeWord: "morze",
         wordBank: ["Latem", "jeżdżę", "nad", "morze", "morzem"] },
-      { id: "s-39-3", pl: "Żubr to symbol Polski.", fr: "Le bison est un symbole de la Pologne.", grammarFocus: "g-39-1",
+      { id: "s-39-3", pl: "Żubr to symbol Polski.", fr: "Le bison est un symbole de la Pologne.", grammarFocus: "g-39-1", clozeWord: "Polski",
         wordBank: ["Żubr", "to", "symbol", "Polski"] },
       { id: "s-39-4", pl: "Nad jeziorem rosną wysokie drzewa.", fr: "De grands arbres poussent au bord du lac.", grammarFocus: "g-39-1",
         wordBank: ["Nad", "jeziorem", "rosną", "wysokie", "drzewa", "jezioro"] }
@@ -2585,13 +2585,13 @@ export const POLISH_LESSONS = [
       { id: "v-40-historia", pl: "historia", fr: "l'histoire", category: "récit" }
     ],
     sentences: [
-      { id: "s-40-1", pl: "Najpierw zjadłem śniadanie.", fr: "D'abord j'ai mangé le petit-déjeuner.", grammarFocus: "g-40-1",
+      { id: "s-40-1", pl: "Najpierw zjadłem śniadanie.", fr: "D'abord j'ai mangé le petit-déjeuner.", grammarFocus: "g-40-1", clozeWord: "Najpierw",
         wordBank: ["Najpierw", "zjadłem", "śniadanie", "potem"] },
       { id: "s-40-2", pl: "Potem poszedłem do pracy.", fr: "Ensuite je suis allé au travail.", grammarFocus: "g-40-2",
         wordBank: ["Potem", "poszedłem", "do", "pracy", "najpierw"] },
       { id: "s-40-3", pl: "Nagle zaczął padać deszcz.", fr: "Soudain il s'est mis à pleuvoir.", grammarFocus: "g-40-2",
         wordBank: ["Nagle", "zaczął", "padać", "deszcz"] },
-      { id: "s-40-4", pl: "W końcu wróciłem do domu.", fr: "Finalement je suis rentré à la maison.", grammarFocus: "g-40-1",
+      { id: "s-40-4", pl: "W końcu wróciłem do domu.", fr: "Finalement je suis rentré à la maison.", grammarFocus: "g-40-1", clozeWord: "końcu",
         wordBank: ["W", "końcu", "wróciłem", "do", "domu", "później"] }
     ],
     dialogues: [
@@ -2662,11 +2662,11 @@ export const POLISH_LESSONS = [
       { id: "v-43-rozmawiac", pl: "rozmawiać", fr: "discuter / parler avec", category: "verbe" }
     ],
     sentences: [
-      { id: "s-43-1", pl: "Szukam miłego sąsiada.", fr: "Je cherche un voisin sympathique.", grammarFocus: "g-43-1",
+      { id: "s-43-1", pl: "Szukam miłego sąsiada.", fr: "Je cherche un voisin sympathique.", grammarFocus: "g-43-1", clozeWord: "miłego",
         wordBank: ["Szukam", "miłego", "sąsiada", "miły", "sąsiad"] },
-      { id: "s-43-2", pl: "Nie mam gotowego rozwiązania.", fr: "Je n'ai pas de solution toute prête.", grammarFocus: "g-43-1",
+      { id: "s-43-2", pl: "Nie mam gotowego rozwiązania.", fr: "Je n'ai pas de solution toute prête.", grammarFocus: "g-43-1", clozeWord: "gotowego",
         wordBank: ["Nie", "mam", "gotowego", "rozwiązania", "gotowe", "rozwiązanie"] },
-      { id: "s-43-3", pl: "Rozmawiam z zajętym kolegą.", fr: "Je parle avec un collègue occupé.", grammarFocus: "g-43-2",
+      { id: "s-43-3", pl: "Rozmawiam z zajętym kolegą.", fr: "Je parle avec un collègue occupé.", grammarFocus: "g-43-2", clozeWord: "zajętym",
         wordBank: ["Rozmawiam", "z", "zajętym", "kolegą", "zajęty", "kolega"] },
       { id: "s-43-4", pl: "Myślę o trudnej decyzji.", fr: "Je pense à une décision difficile.", grammarFocus: "g-43-2",
         wordBank: ["Myślę", "o", "trudnej", "decyzji", "trudna", "decyzja"] }
@@ -2717,13 +2717,13 @@ export const POLISH_LESSONS = [
       { id: "v-41-wreszcie", pl: "wreszcie", fr: "enfin", category: "adverbe" }
     ],
     sentences: [
-      { id: "s-41-1", pl: "Codziennie chodzę do pracy o ósmej, ale dziś pójdę wcześniej.", fr: "Chaque jour je vais au travail à huit heures, mais aujourd'hui j'irai plus tôt.", grammarFocus: "g-41-2",
+      { id: "s-41-1", pl: "Codziennie chodzę do pracy o ósmej, ale dziś pójdę wcześniej.", fr: "Chaque jour je vais au travail à huit heures, mais aujourd'hui j'irai plus tôt.", grammarFocus: "g-41-2", clozeWord: "chodzę",
         wordBank: ["Codziennie", "chodzę", "do", "pracy", "o", "ósmej", "ale", "dziś", "pójdę", "wcześniej", "idę", "chodzić"] },
       { id: "s-41-2", pl: "Przeczytam tę książkę do piątku.", fr: "Je lirai ce livre avant vendredi.", grammarFocus: "g-41-1",
         wordBank: ["Przeczytam", "tę", "książkę", "do", "piątku", "czytam"] },
       { id: "s-41-3", pl: "Wczoraj zobaczyłem coś dziwnego.", fr: "Hier j'ai vu quelque chose de bizarre.", grammarFocus: "g-41-2",
         wordBank: ["Wczoraj", "zobaczyłem", "coś", "dziwnego", "widziałem"] },
-      { id: "s-41-4", pl: "Napiszę ci wiadomość, jak tylko skończę.", fr: "Je t'écrirai un message dès que j'aurai fini.", grammarFocus: "g-41-1",
+      { id: "s-41-4", pl: "Napiszę ci wiadomość, jak tylko skończę.", fr: "Je t'écrirai un message dès que j'aurai fini.", grammarFocus: "g-41-1", clozeWord: "Napiszę",
         wordBank: ["Napiszę", "ci", "wiadomość", "jak", "tylko", "skończę", "piszę"] }
     ],
     productions: [
@@ -2780,13 +2780,13 @@ export const POLISH_LESSONS = [
       { id: "v-42-przyjaciel", pl: "przyjaciel", fr: "l'ami", category: "personne" }
     ],
     sentences: [
-      { id: "s-42-1", pl: "Mamo, gdzie jesteś?", fr: "Maman, où es-tu ?", grammarFocus: "g-42-1",
+      { id: "s-42-1", pl: "Mamo, gdzie jesteś?", fr: "Maman, où es-tu ?", grammarFocus: "g-42-1", clozeWord: "Mamo",
         wordBank: ["Mamo", "gdzie", "jesteś"] },
-      { id: "s-42-2", pl: "Anno, chodź tutaj!", fr: "Anna, viens ici !", grammarFocus: "g-42-1",
+      { id: "s-42-2", pl: "Anno, chodź tutaj!", fr: "Anna, viens ici !", grammarFocus: "g-42-1", clozeWord: "Anno",
         wordBank: ["Anno", "chodź", "tutaj"] },
       { id: "s-42-3", pl: "Panie Piotrze, ma Pan chwilę?", fr: "Monsieur Piotr, avez-vous un instant ?", grammarFocus: "g-42-2",
         wordBank: ["Panie", "Piotrze", "ma", "Pan", "chwilę", "Pani"] },
-      { id: "s-42-4", pl: "Tomku, wszystkiego najlepszego!", fr: "Tomek, tous mes vœux !", grammarFocus: "g-42-2",
+      { id: "s-42-4", pl: "Tomku, wszystkiego najlepszego!", fr: "Tomek, tous mes vœux !", grammarFocus: "g-42-2", clozeWord: "Tomku",
         wordBank: ["Tomku", "wszystkiego", "najlepszego"] }
     ],
     dialogues: [
@@ -2849,13 +2849,13 @@ export const POLISH_LESSONS = [
       { id: "v-44-u", pl: "u", fr: "chez (+ génitif)", category: "préposition" }
     ],
     sentences: [
-      { id: "s-44-1", pl: "Zostanę u niej na obiad.", fr: "Je resterai chez elle pour le déjeuner.", grammarFocus: "g-44-1",
+      { id: "s-44-1", pl: "Zostanę u niej na obiad.", fr: "Je resterai chez elle pour le déjeuner.", grammarFocus: "g-44-1", clozeWord: "niej",
         wordBank: ["Zostanę", "u", "niej", "na", "obiad"] },
       { id: "s-44-2", pl: "Nie mogę żyć bez ciebie.", fr: "Je ne peux pas vivre sans toi.", grammarFocus: "g-44-1",
         wordBank: ["Nie", "mogę", "żyć", "bez", "ciebie"] },
-      { id: "s-44-3", pl: "Chcę iść z tobą.", fr: "Je veux aller avec toi.", grammarFocus: "g-44-2",
+      { id: "s-44-3", pl: "Chcę iść z tobą.", fr: "Je veux aller avec toi.", grammarFocus: "g-44-2", clozeWord: "tobą",
         wordBank: ["Chcę", "iść", "z", "tobą"] },
-      { id: "s-44-4", pl: "Myślę o nim cały czas.", fr: "Je pense à lui tout le temps.", grammarFocus: "g-44-2",
+      { id: "s-44-4", pl: "Myślę o nim cały czas.", fr: "Je pense à lui tout le temps.", grammarFocus: "g-44-2", clozeWord: "nim",
         wordBank: ["Myślę", "o", "nim", "cały", "czas"] }
     ]
   },
@@ -2905,13 +2905,13 @@ export const POLISH_LESSONS = [
       { id: "v-45-spiewac", pl: "śpiewać", fr: "chanter", category: "verbe" }
     ],
     sentences: [
-      { id: "s-45-1", pl: "To jest kobieta, która śpiewa.", fr: "C'est la femme qui chante.", grammarFocus: "g-45-1",
+      { id: "s-45-1", pl: "To jest kobieta, która śpiewa.", fr: "C'est la femme qui chante.", grammarFocus: "g-45-1", clozeWord: "która",
         wordBank: ["To", "jest", "kobieta", "która", "śpiewa", "który"] },
-      { id: "s-45-2", pl: "Znam mężczyznę, który tam stoi.", fr: "Je connais l'homme qui se tient là.", grammarFocus: "g-45-1",
+      { id: "s-45-2", pl: "Znam mężczyznę, który tam stoi.", fr: "Je connais l'homme qui se tient là.", grammarFocus: "g-45-1", clozeWord: "który",
         wordBank: ["Znam", "mężczyznę", "który", "tam", "stoi", "która"] },
-      { id: "s-45-3", pl: "To jest serial, który oglądam.", fr: "C'est la série que je regarde.", grammarFocus: "g-45-2",
+      { id: "s-45-3", pl: "To jest serial, który oglądam.", fr: "C'est la série que je regarde.", grammarFocus: "g-45-2", clozeWord: "który",
         wordBank: ["To", "jest", "serial", "który", "oglądam", "którego"] },
-      { id: "s-45-4", pl: "To jest dom, w którym mieszkam.", fr: "C'est la maison dans laquelle j'habite.", grammarFocus: "g-45-2",
+      { id: "s-45-4", pl: "To jest dom, w którym mieszkam.", fr: "C'est la maison dans laquelle j'habite.", grammarFocus: "g-45-2", clozeWord: "którym",
         wordBank: ["To", "jest", "dom", "w", "którym", "mieszkam", "której"] }
     ],
     readings: [
@@ -2979,7 +2979,7 @@ export const POLISH_LESSONS = [
     sentences: [
       { id: "s-46-1", pl: "Myślę, że to dobry plan.", fr: "Je pense que c'est un bon plan.", grammarFocus: "g-46-1",
         wordBank: ["Myślę", "że", "to", "dobry", "plan"] },
-      { id: "s-46-2", pl: "Wiem, że masz rację.", fr: "Je sais que tu as raison.", grammarFocus: "g-46-1",
+      { id: "s-46-2", pl: "Wiem, że masz rację.", fr: "Je sais que tu as raison.", grammarFocus: "g-46-1", clozeWord: "że",
         wordBank: ["Wiem", "że", "masz", "rację", "racja"] },
       { id: "s-46-3", pl: "Moim zdaniem to świetny film.", fr: "À mon avis, c'est un excellent film.", grammarFocus: "g-46-2",
         wordBank: ["Moim", "zdaniem", "to", "świetny", "film"] },
@@ -3053,13 +3053,13 @@ export const POLISH_LESSONS = [
       { id: "v-47-cel", pl: "cel", fr: "le but", category: "objet" }
     ],
     sentences: [
-      { id: "s-47-1", pl: "Nie idę, bo jestem chory.", fr: "Je n'y vais pas car je suis malade.", grammarFocus: "g-47-1",
+      { id: "s-47-1", pl: "Nie idę, bo jestem chory.", fr: "Je n'y vais pas car je suis malade.", grammarFocus: "g-47-1", clozeWord: "bo",
         wordBank: ["Nie", "idę", "bo", "jestem", "chory", "ponieważ"] },
-      { id: "s-47-2", pl: "Zostałem w domu, ponieważ padał deszcz.", fr: "Je suis resté à la maison parce qu'il pleuvait.", grammarFocus: "g-47-1",
+      { id: "s-47-2", pl: "Zostałem w domu, ponieważ padał deszcz.", fr: "Je suis resté à la maison parce qu'il pleuvait.", grammarFocus: "g-47-1", clozeWord: "ponieważ",
         wordBank: ["Zostałem", "w", "domu", "ponieważ", "padał", "deszcz", "bo"] },
-      { id: "s-47-3", pl: "Pracuję, żeby zarobić pieniądze.", fr: "Je travaille pour gagner de l'argent.", grammarFocus: "g-47-2",
+      { id: "s-47-3", pl: "Pracuję, żeby zarobić pieniądze.", fr: "Je travaille pour gagner de l'argent.", grammarFocus: "g-47-2", clozeWord: "żeby",
         wordBank: ["Pracuję", "żeby", "zarobić", "pieniądze"] },
-      { id: "s-47-4", pl: "Mówię głośno, żebyś mnie usłyszał.", fr: "Je parle fort pour que tu m'entendes.", grammarFocus: "g-47-2",
+      { id: "s-47-4", pl: "Mówię głośno, żebyś mnie usłyszał.", fr: "Je parle fort pour que tu m'entendes.", grammarFocus: "g-47-2", clozeWord: "żebyś",
         wordBank: ["Mówię", "głośno", "żebyś", "mnie", "usłyszał"] }
     ],
     productions: [
@@ -3115,13 +3115,13 @@ export const POLISH_LESSONS = [
       { id: "v-48-slaby", pl: "słaby", fr: "faible", category: "description" }
     ],
     sentences: [
-      { id: "s-48-1", pl: "Chociaż jestem zmęczony, idę na siłownię.", fr: "Bien que je sois fatigué, je vais à la salle de sport.", grammarFocus: "g-48-1",
+      { id: "s-48-1", pl: "Chociaż jestem zmęczony, idę na siłownię.", fr: "Bien que je sois fatigué, je vais à la salle de sport.", grammarFocus: "g-48-1", clozeWord: "Chociaż",
         wordBank: ["Chociaż", "jestem", "zmęczony", "idę", "na", "siłownię"] },
-      { id: "s-48-2", pl: "Mimo że pada deszcz, wychodzę na spacer.", fr: "Malgré la pluie, je sors me promener.", grammarFocus: "g-48-1",
+      { id: "s-48-2", pl: "Mimo że pada deszcz, wychodzę na spacer.", fr: "Malgré la pluie, je sors me promener.", grammarFocus: "g-48-1", clozeWord: "Mimo",
         wordBank: ["Mimo", "że", "pada", "deszcz", "wychodzę", "na", "spacer"] },
-      { id: "s-48-3", pl: "To jest drogie, jednak warto.", fr: "C'est cher, pourtant ça vaut le coup.", grammarFocus: "g-48-2",
+      { id: "s-48-3", pl: "To jest drogie, jednak warto.", fr: "C'est cher, pourtant ça vaut le coup.", grammarFocus: "g-48-2", clozeWord: "jednak",
         wordBank: ["To", "jest", "drogie", "jednak", "warto"] },
-      { id: "s-48-4", pl: "Chcę iść, ale jestem chory.", fr: "Je veux y aller, mais je suis malade.", grammarFocus: "g-48-2",
+      { id: "s-48-4", pl: "Chcę iść, ale jestem chory.", fr: "Je veux y aller, mais je suis malade.", grammarFocus: "g-48-2", clozeWord: "ale",
         wordBank: ["Chcę", "iść", "ale", "jestem", "chory"] }
     ],
     productions: [
@@ -3175,13 +3175,13 @@ export const POLISH_LESSONS = [
       { id: "v-49-klamac", pl: "kłamać", fr: "mentir", category: "verbe" }
     ],
     sentences: [
-      { id: "s-49-1", pl: "Powiedział, że jest zajęty.", fr: "Il a dit qu'il était occupé.", grammarFocus: "g-49-1",
+      { id: "s-49-1", pl: "Powiedział, że jest zajęty.", fr: "Il a dit qu'il était occupé.", grammarFocus: "g-49-1", clozeWord: "jest",
         wordBank: ["Powiedział", "że", "jest", "zajęty", "powiedziała"] },
-      { id: "s-49-2", pl: "Powiedziała, że przyjdzie później.", fr: "Elle a dit qu'elle viendrait plus tard.", grammarFocus: "g-49-1",
+      { id: "s-49-2", pl: "Powiedziała, że przyjdzie później.", fr: "Elle a dit qu'elle viendrait plus tard.", grammarFocus: "g-49-1", clozeWord: "przyjdzie",
         wordBank: ["Powiedziała", "że", "przyjdzie", "później", "powiedział"] },
-      { id: "s-49-3", pl: "Zapytał, czy przyjdę.", fr: "Il a demandé si je viendrais.", grammarFocus: "g-49-2",
+      { id: "s-49-3", pl: "Zapytał, czy przyjdę.", fr: "Il a demandé si je viendrais.", grammarFocus: "g-49-2", clozeWord: "czy",
         wordBank: ["Zapytał", "czy", "przyjdę", "zapytała"] },
-      { id: "s-49-4", pl: "Zapytała, gdzie jestem.", fr: "Elle a demandé où j'étais.", grammarFocus: "g-49-2",
+      { id: "s-49-4", pl: "Zapytała, gdzie jestem.", fr: "Elle a demandé où j'étais.", grammarFocus: "g-49-2", clozeWord: "gdzie",
         wordBank: ["Zapytała", "gdzie", "jestem", "zapytał"] }
     ],
     dialogues: [
@@ -3267,11 +3267,11 @@ export const POLISH_LESSONS = [
     sentences: [
       { id: "s-50-1", pl: "Zgubiłem się w lesie, lecz wreszcie znalazłem drogę.", fr: "Je me suis perdu dans la forêt, mais j'ai enfin trouvé le chemin.", grammarFocus: "g-50-2",
         wordBank: ["Zgubiłem", "się", "w", "lesie", "lecz", "wreszcie", "znalazłem", "drogę"] },
-      { id: "s-50-2", pl: "Najpierw szukałem spokoju, potem zobaczyłem księżyc.", fr: "D'abord je cherchais la tranquillité, ensuite j'ai vu la lune.", grammarFocus: "g-50-1",
+      { id: "s-50-2", pl: "Najpierw szukałem spokoju, potem zobaczyłem księżyc.", fr: "D'abord je cherchais la tranquillité, ensuite j'ai vu la lune.", grammarFocus: "g-50-1", clozeWord: "potem",
         wordBank: ["Najpierw", "szukałem", "spokoju", "potem", "zobaczyłem", "księżyc"] },
-      { id: "s-50-3", pl: "Mimo że było ciemno, nie bałem się.", fr: "Bien qu'il fasse sombre, je n'avais pas peur.", grammarFocus: "g-50-1",
+      { id: "s-50-3", pl: "Mimo że było ciemno, nie bałem się.", fr: "Bien qu'il fasse sombre, je n'avais pas peur.", grammarFocus: "g-50-1", clozeWord: "Mimo",
         wordBank: ["Mimo", "że", "było", "ciemno", "nie", "bałem", "się"] },
-      { id: "s-50-4", pl: "Byłem przestraszony, jednak szedłem dalej.", fr: "J'étais effrayé, pourtant je continuais à marcher.", grammarFocus: "g-50-2",
+      { id: "s-50-4", pl: "Byłem przestraszony, jednak szedłem dalej.", fr: "J'étais effrayé, pourtant je continuais à marcher.", grammarFocus: "g-50-2", clozeWord: "jednak",
         wordBank: ["Byłem", "przestraszony", "jednak", "szedłem", "dalej"] }
     ],
     readings: [
@@ -3342,11 +3342,11 @@ export const POLISH_LESSONS = [
       { id: "v-52-glaskac", pl: "głaskać", fr: "caresser", category: "verbe" }
     ],
     sentences: [
-      { id: "s-52-1", pl: "Mam psa i kota.", fr: "J'ai un chien et un chat.", grammarFocus: "g-52-1",
+      { id: "s-52-1", pl: "Mam psa i kota.", fr: "J'ai un chien et un chat.", grammarFocus: "g-52-1", clozeWord: "psa",
         wordBank: ["Mam", "psa", "i", "kota", "pies", "kot"] },
       { id: "s-52-2", pl: "Lubię zwierzęta domowe.", fr: "J'aime les animaux domestiques.", grammarFocus: "g-52-2",
         wordBank: ["Lubię", "zwierzęta", "domowe", "zwierzę"] },
-      { id: "s-52-3", pl: "Codziennie karmię rybki.", fr: "Je nourris les poissons chaque jour.", grammarFocus: "g-52-2",
+      { id: "s-52-3", pl: "Codziennie karmię rybki.", fr: "Je nourris les poissons chaque jour.", grammarFocus: "g-52-2", clozeWord: "rybki",
         wordBank: ["Codziennie", "karmię", "rybki", "rybka"] },
       { id: "s-52-4", pl: "Widzę małego chomika.", fr: "Je vois un petit hamster.", grammarFocus: "g-52-1",
         wordBank: ["Widzę", "małego", "chomika", "chomik"] }
@@ -3414,11 +3414,11 @@ export const POLISH_LESSONS = [
     sentences: [
       { id: "s-53-1", pl: "Na wsi są krowy i konie.", fr: "À la campagne il y a des vaches et des chevaux.", grammarFocus: "g-53-1",
         wordBank: ["Na", "wsi", "są", "krowy", "i", "konie", "krowa"] },
-      { id: "s-53-2", pl: "Mamy dwa konie i pięć krów.", fr: "Nous avons deux chevaux et cinq vaches.", grammarFocus: "g-53-2",
+      { id: "s-53-2", pl: "Mamy dwa konie i pięć krów.", fr: "Nous avons deux chevaux et cinq vaches.", grammarFocus: "g-53-2", clozeWord: "krów",
         wordBank: ["Mamy", "dwa", "konie", "i", "pięć", "krów", "krowy"] },
-      { id: "s-53-3", pl: "Kury chodzą po podwórku.", fr: "Les poules se promènent dans la cour.", grammarFocus: "g-53-1",
+      { id: "s-53-3", pl: "Kury chodzą po podwórku.", fr: "Les poules se promènent dans la cour.", grammarFocus: "g-53-1", clozeWord: "Kury",
         wordBank: ["Kury", "chodzą", "po", "podwórku", "podwórko"] },
-      { id: "s-53-4", pl: "W stodole jest sześć kur.", fr: "Il y a six poules dans la grange.", grammarFocus: "g-53-2",
+      { id: "s-53-4", pl: "W stodole jest sześć kur.", fr: "Il y a six poules dans la grange.", grammarFocus: "g-53-2", clozeWord: "kur",
         wordBank: ["W", "stodole", "jest", "sześć", "kur", "kury"] }
     ],
     dialogues: [
@@ -3486,7 +3486,7 @@ export const POLISH_LESSONS = [
         wordBank: ["Słoń", "jest", "większy", "niż", "lew", "mniejszy"] },
       { id: "s-54-2", pl: "Lew jest drapieżnikiem.", fr: "Le lion est un prédateur.", grammarFocus: "g-54-2",
         wordBank: ["Lew", "jest", "drapieżnikiem", "drapieżnik"] },
-      { id: "s-54-3", pl: "Żyrafa jest wyższa od słonia.", fr: "La girafe est plus haute que l'éléphant.", grammarFocus: "g-54-1",
+      { id: "s-54-3", pl: "Żyrafa jest wyższa od słonia.", fr: "La girafe est plus haute que l'éléphant.", grammarFocus: "g-54-1", clozeWord: "słonia",
         wordBank: ["Żyrafa", "jest", "wyższa", "od", "słonia", "słoń"] },
       { id: "s-54-4", pl: "Gepard jest najszybszym zwierzęciem na świecie.", fr: "Le guépard est l'animal le plus rapide du monde.", grammarFocus: "g-54-2",
         wordBank: ["Gepard", "jest", "najszybszym", "zwierzęciem", "na", "świecie", "szybszym"] }
@@ -3554,11 +3554,11 @@ export const POLISH_LESSONS = [
     sentences: [
       { id: "s-55-1", pl: "W tym lesie nie ma wilków.", fr: "Il n'y a pas de loups dans cette forêt.", grammarFocus: "g-55-1",
         wordBank: ["W", "tym", "lesie", "nie", "ma", "wilków", "wilki"] },
-      { id: "s-55-2", pl: "Nad rzeką jest dużo saren.", fr: "Il y a beaucoup de chevreuils au bord de la rivière.", grammarFocus: "g-55-1",
+      { id: "s-55-2", pl: "Nad rzeką jest dużo saren.", fr: "Il y a beaucoup de chevreuils au bord de la rivière.", grammarFocus: "g-55-1", clozeWord: "saren",
         wordBank: ["Nad", "rzeką", "jest", "dużo", "saren", "sarny"] },
       { id: "s-55-3", pl: "Mały zajączek biegnie przez las.", fr: "Un petit levraut court à travers la forêt.", grammarFocus: "g-55-2",
         wordBank: ["Mały", "zajączek", "biegnie", "przez", "las", "zając"] },
-      { id: "s-55-4", pl: "Lisek śpi pod drzewem.", fr: "Le petit renard dort sous l'arbre.", grammarFocus: "g-55-2",
+      { id: "s-55-4", pl: "Lisek śpi pod drzewem.", fr: "Le petit renard dort sous l'arbre.", grammarFocus: "g-55-2", clozeWord: "Lisek",
         wordBank: ["Lisek", "śpi", "pod", "drzewem", "lis"] }
     ],
     dialogues: [
@@ -3619,11 +3619,11 @@ export const POLISH_LESSONS = [
       { id: "v-56-taksowka", pl: "taksówka", fr: "le taxi", category: "transport" }
     ],
     sentences: [
-      { id: "s-56-1", pl: "Pociąg przyjechał z dwugodzinnym opóźnieniem.", fr: "Le train est arrivé avec deux heures de retard.", grammarFocus: "g-56-1",
+      { id: "s-56-1", pl: "Pociąg przyjechał z dwugodzinnym opóźnieniem.", fr: "Le train est arrivé avec deux heures de retard.", grammarFocus: "g-56-1", clozeWord: "przyjechał",
         wordBank: ["Pociąg", "przyjechał", "z", "dwugodzinnym", "opóźnieniem"] },
-      { id: "s-56-2", pl: "Musieliśmy wejść do innego wagonu po awarii.", fr: "Nous avons dû monter dans un autre wagon après une panne.", grammarFocus: "g-56-2",
+      { id: "s-56-2", pl: "Musieliśmy wejść do innego wagonu po awarii.", fr: "Nous avons dû monter dans un autre wagon après une panne.", grammarFocus: "g-56-2", clozeWord: "wejść",
         wordBank: ["Musieliśmy", "wejść", "do", "innego", "wagonu", "po", "awarii"] },
-      { id: "s-56-3", pl: "Autobus odjechał, zanim zdążyliśmy na przesiadkę.", fr: "Le bus est parti avant que nous n'ayons eu le temps pour la correspondance.", grammarFocus: "g-56-1",
+      { id: "s-56-3", pl: "Autobus odjechał, zanim zdążyliśmy na przesiadkę.", fr: "Le bus est parti avant que nous n'ayons eu le temps pour la correspondance.", grammarFocus: "g-56-1", clozeWord: "odjechał",
         wordBank: ["Autobus", "odjechał", "zanim", "zdążyliśmy", "na", "przesiadkę"] },
       { id: "s-56-4", pl: "Wyszliśmy z dworca i poszliśmy szukać taksówki.", fr: "Nous sommes sortis de la gare et sommes allés chercher un taxi.", grammarFocus: "g-56-2",
         wordBank: ["Wyszliśmy", "z", "dworca", "i", "poszliśmy", "szukać", "taksówki"] }
@@ -3671,11 +3671,11 @@ export const POLISH_LESSONS = [
       { id: "v-57-pracodawca", pl: "pracodawca", fr: "l'employeur", category: "travail" }
     ],
     sentences: [
-      { id: "s-57-1", pl: "Gdybym miał więcej doświadczenia, dostałbym to stanowisko.", fr: "Si j'avais plus d'expérience, j'obtiendrais ce poste.", grammarFocus: "g-57-1",
+      { id: "s-57-1", pl: "Gdybym miał więcej doświadczenia, dostałbym to stanowisko.", fr: "Si j'avais plus d'expérience, j'obtiendrais ce poste.", grammarFocus: "g-57-1", clozeWord: "Gdybym",
         wordBank: ["Gdybym", "miał", "więcej", "doświadczenia", "dostałbym", "to", "stanowisko"] },
-      { id: "s-57-2", pl: "Gdyby zaproponowali lepsze wynagrodzenie, zostałabym dłużej.", fr: "S'ils proposaient un meilleur salaire, je resterais plus longtemps.", grammarFocus: "g-57-1",
+      { id: "s-57-2", pl: "Gdyby zaproponowali lepsze wynagrodzenie, zostałabym dłużej.", fr: "S'ils proposaient un meilleur salaire, je resterais plus longtemps.", grammarFocus: "g-57-1", clozeWord: "Gdyby",
         wordBank: ["Gdyby", "zaproponowali", "lepsze", "wynagrodzenie", "zostałabym", "dłużej"] },
-      { id: "s-57-3", pl: "Chciałbym opowiedzieć o moich umiejętnościach i wyzwaniach.", fr: "Je voudrais parler de mes compétences et de mes défis.", grammarFocus: "g-57-2",
+      { id: "s-57-3", pl: "Chciałbym opowiedzieć o moich umiejętnościach i wyzwaniach.", fr: "Je voudrais parler de mes compétences et de mes défis.", grammarFocus: "g-57-2", clozeWord: "Chciałbym",
         wordBank: ["Chciałbym", "opowiedzieć", "o", "moich", "umiejętnościach", "i", "wyzwaniach"] },
       { id: "s-57-4", pl: "Czy mógłbym zadać pytanie o rozwój w tej firmie?", fr: "Pourrais-je poser une question sur l'évolution dans cette entreprise ?", grammarFocus: "g-57-2",
         wordBank: ["Czy", "mógłbym", "zadać", "pytanie", "o", "rozwój", "w", "tej", "firmie"] }
@@ -3723,11 +3723,11 @@ export const POLISH_LESSONS = [
       { id: "v-58-cel", pl: "cel", fr: "le but / l'objectif", category: "zdrowie" }
     ],
     sentences: [
-      { id: "s-58-1", pl: "Trener motywuje mnie, żebym ćwiczył codziennie.", fr: "L'entraîneur me motive pour que je fasse de l'exercice tous les jours.", grammarFocus: "g-58-1",
+      { id: "s-58-1", pl: "Trener motywuje mnie, żebym ćwiczył codziennie.", fr: "L'entraîneur me motive pour que je fasse de l'exercice tous les jours.", grammarFocus: "g-58-1", clozeWord: "żebym",
         wordBank: ["Trener", "motywuje", "mnie", "żebym", "ćwiczył", "codziennie"] },
-      { id: "s-58-2", pl: "Rodzice gotują zdrowo, żebyśmy mieli lepsze nawyki.", fr: "Les parents cuisinent sain pour que nous ayons de meilleures habitudes.", grammarFocus: "g-58-1",
+      { id: "s-58-2", pl: "Rodzice gotują zdrowo, żebyśmy mieli lepsze nawyki.", fr: "Les parents cuisinent sain pour que nous ayons de meilleures habitudes.", grammarFocus: "g-58-1", clozeWord: "żebyśmy",
         wordBank: ["Rodzice", "gotują", "zdrowo", "żebyśmy", "mieli", "lepsze", "nawyki"] },
-      { id: "s-58-3", pl: "Warto spać osiem godzin, żeby zapobiegać stresowi.", fr: "Ça vaut la peine de dormir huit heures pour prévenir le stress.", grammarFocus: "g-58-2",
+      { id: "s-58-3", pl: "Warto spać osiem godzin, żeby zapobiegać stresowi.", fr: "Ça vaut la peine de dormir huit heures pour prévenir le stress.", grammarFocus: "g-58-2", clozeWord: "Warto",
         wordBank: ["Warto", "spać", "osiem", "godzin", "żeby", "zapobiegać", "stresowi"] },
       { id: "s-58-4", pl: "Powinieneś zrobić badania, jeśli źle się czujesz.", fr: "Tu devrais faire des examens médicaux si tu te sens mal.", grammarFocus: "g-58-2",
         wordBank: ["Powinieneś", "zrobić", "badania", "jeśli", "źle", "się", "czujesz"] }
@@ -3777,11 +3777,11 @@ export const POLISH_LESSONS = [
     sentences: [
       { id: "s-59-1", pl: "Reżyser opowiadał historię miłości, a widzowie zapłakali na koniec.", fr: "Le réalisateur racontait une histoire d'amour, et les spectateurs ont fondu en larmes à la fin.", grammarFocus: "g-59-1",
         wordBank: ["Reżyser", "opowiadał", "historię", "miłości", "a", "widzowie", "zapłakali", "na", "koniec"] },
-      { id: "s-59-2", pl: "Główna aktorka grała świetnie, ale scenarzysta popełnił jeden błąd.", fr: "L'actrice principale jouait très bien, mais le scénariste a fait une erreur.", grammarFocus: "g-59-1",
+      { id: "s-59-2", pl: "Główna aktorka grała świetnie, ale scenarzysta popełnił jeden błąd.", fr: "L'actrice principale jouait très bien, mais le scénariste a fait une erreur.", grammarFocus: "g-59-1", clozeWord: "popełnił",
         wordBank: ["Główna", "aktorka", "grała", "świetnie", "ale", "scenarzysta", "popełnił", "jeden", "błąd"] },
-      { id: "s-59-3", pl: "Z jednej strony fabuła była ciekawa, z drugiej strony zakończenie mnie zawiodło.", fr: "D'un côté l'intrigue était intéressante, de l'autre la fin m'a déçu.", grammarFocus: "g-59-2",
+      { id: "s-59-3", pl: "Z jednej strony fabuła była ciekawa, z drugiej strony zakończenie mnie zawiodło.", fr: "D'un côté l'intrigue était intéressante, de l'autre la fin m'a déçu.", grammarFocus: "g-59-2", clozeWord: "drugiej",
         wordBank: ["Z", "jednej", "strony", "fabuła", "była", "ciekawa", "z", "drugiej", "strony", "zakończenie", "mnie", "zawiodło"] },
-      { id: "s-59-4", pl: "Według mnie warto zobaczyć ten film, mimo że jest długi.", fr: "Selon moi, ça vaut la peine de voir ce film, bien qu'il soit long.", grammarFocus: "g-59-2",
+      { id: "s-59-4", pl: "Według mnie warto zobaczyć ten film, mimo że jest długi.", fr: "Selon moi, ça vaut la peine de voir ce film, bien qu'il soit long.", grammarFocus: "g-59-2", clozeWord: "Według",
         wordBank: ["Według", "mnie", "warto", "zobaczyć", "ten", "film", "mimo", "że", "jest", "długi"] }
     ]
   },
@@ -3830,11 +3830,11 @@ export const POLISH_LESSONS = [
     sentences: [
       { id: "s-62-1", pl: "Wisła jest najdłuższą rzeką w Polsce.", fr: "La Vistule est le plus long fleuve de Pologne.", grammarFocus: "g-62-2",
         wordBank: ["Wisła", "jest", "najdłuższą", "rzeką", "w", "Polsce"] },
-      { id: "s-62-2", pl: "Polska graniczy z Niemcami na zachodzie.", fr: "La Pologne est frontalière de l'Allemagne à l'ouest.", grammarFocus: "g-62-1",
+      { id: "s-62-2", pl: "Polska graniczy z Niemcami na zachodzie.", fr: "La Pologne est frontalière de l'Allemagne à l'ouest.", grammarFocus: "g-62-1", clozeWord: "Niemcami",
         wordBank: ["Polska", "graniczy", "z", "Niemcami", "na", "zachodzie"] },
       { id: "s-62-3", pl: "Tatry są najwyższymi górami w Polsce.", fr: "Les Tatras sont les montagnes les plus hautes de Pologne.", grammarFocus: "g-62-2",
         wordBank: ["Tatry", "są", "najwyższymi", "górami", "w", "Polsce"] },
-      { id: "s-62-4", pl: "Na północy kraju leży wybrzeże Bałtyku.", fr: "Dans le nord du pays se trouve le littoral de la Baltique.", grammarFocus: "g-62-1",
+      { id: "s-62-4", pl: "Na północy kraju leży wybrzeże Bałtyku.", fr: "Dans le nord du pays se trouve le littoral de la Baltique.", grammarFocus: "g-62-1", clozeWord: "północy",
         wordBank: ["Na", "północy", "kraju", "leży", "wybrzeże", "Bałtyku"] }
     ]
   },
@@ -3881,13 +3881,13 @@ export const POLISH_LESSONS = [
       { id: "v-63-wstapic-do", pl: "wstąpić do", fr: "adhérer à", category: "histoire" }
     ],
     sentences: [
-      { id: "s-63-1", pl: "Najpierw Polska była podzielona między trzy mocarstwa.", fr: "D'abord, la Pologne a été partagée entre trois puissances.", grammarFocus: "g-63-1",
+      { id: "s-63-1", pl: "Najpierw Polska była podzielona między trzy mocarstwa.", fr: "D'abord, la Pologne a été partagée entre trois puissances.", grammarFocus: "g-63-1", clozeWord: "Najpierw",
         wordBank: ["Najpierw", "Polska", "była", "podzielona", "między", "trzy", "mocarstwa"] },
-      { id: "s-63-2", pl: "Potem, po pierwszej wojnie światowej, kraj odzyskał niepodległość.", fr: "Ensuite, après la Première Guerre mondiale, le pays a recouvré son indépendance.", grammarFocus: "g-63-1",
+      { id: "s-63-2", pl: "Potem, po pierwszej wojnie światowej, kraj odzyskał niepodległość.", fr: "Ensuite, après la Première Guerre mondiale, le pays a recouvré son indépendance.", grammarFocus: "g-63-1", clozeWord: "Potem",
         wordBank: ["Potem", "po", "pierwszej", "wojnie", "światowej", "kraj", "odzyskał", "niepodległość"] },
-      { id: "s-63-3", pl: "Podczas drugiej wojny światowej Polska bardzo ucierpiała.", fr: "Pendant la Seconde Guerre mondiale, la Pologne a beaucoup souffert.", grammarFocus: "g-63-2",
+      { id: "s-63-3", pl: "Podczas drugiej wojny światowej Polska bardzo ucierpiała.", fr: "Pendant la Seconde Guerre mondiale, la Pologne a beaucoup souffert.", grammarFocus: "g-63-2", clozeWord: "Podczas",
         wordBank: ["Podczas", "drugiej", "wojny", "światowej", "Polska", "bardzo", "ucierpiała"] },
-      { id: "s-63-4", pl: "W końcu, po upadku komunizmu, kraj wstąpił do Unii Europejskiej.", fr: "Finalement, après la chute du communisme, le pays a rejoint l'Union européenne.", grammarFocus: "g-63-2",
+      { id: "s-63-4", pl: "W końcu, po upadku komunizmu, kraj wstąpił do Unii Europejskiej.", fr: "Finalement, après la chute du communisme, le pays a rejoint l'Union européenne.", grammarFocus: "g-63-2", clozeWord: "upadku",
         wordBank: ["W", "końcu", "po", "upadku", "komunizmu", "kraj", "wstąpił", "do", "Unii", "Europejskiej"] }
     ]
   },
@@ -3934,13 +3934,13 @@ export const POLISH_LESSONS = [
       { id: "v-64-rzad", pl: "rząd", fr: "le gouvernement", category: "politique" }
     ],
     sentences: [
-      { id: "s-64-1", pl: "Uważam, że każdy obywatel powinien głosować.", fr: "Je pense que chaque citoyen devrait voter.", grammarFocus: "g-64-1",
+      { id: "s-64-1", pl: "Uważam, że każdy obywatel powinien głosować.", fr: "Je pense que chaque citoyen devrait voter.", grammarFocus: "g-64-1", clozeWord: "Uważam",
         wordBank: ["Uważam", "że", "każdy", "obywatel", "powinien", "głosować"] },
-      { id: "s-64-2", pl: "Moim zdaniem wybory są bardzo ważne dla demokracji.", fr: "Selon moi, les élections sont très importantes pour la démocratie.", grammarFocus: "g-64-1",
+      { id: "s-64-2", pl: "Moim zdaniem wybory są bardzo ważne dla demokracji.", fr: "Selon moi, les élections sont très importantes pour la démocratie.", grammarFocus: "g-64-1", clozeWord: "zdaniem",
         wordBank: ["Moim", "zdaniem", "wybory", "są", "bardzo", "ważne", "dla", "demokracji"] },
-      { id: "s-64-3", pl: "Wielu ludzi głosuje, ponieważ chce mieć wpływ na przyszłość kraju.", fr: "Beaucoup de gens votent parce qu'ils veulent avoir une influence sur l'avenir du pays.", grammarFocus: "g-64-2",
+      { id: "s-64-3", pl: "Wielu ludzi głosuje, ponieważ chce mieć wpływ na przyszłość kraju.", fr: "Beaucoup de gens votent parce qu'ils veulent avoir une influence sur l'avenir du pays.", grammarFocus: "g-64-2", clozeWord: "ponieważ",
         wordBank: ["Wielu", "ludzi", "głosuje", "ponieważ", "chce", "mieć", "wpływ", "na", "przyszłość", "kraju"] },
-      { id: "s-64-4", pl: "Rząd wprowadza nowe prawo, żeby pomóc obywatelom.", fr: "Le gouvernement introduit une nouvelle loi pour aider les citoyens.", grammarFocus: "g-64-2",
+      { id: "s-64-4", pl: "Rząd wprowadza nowe prawo, żeby pomóc obywatelom.", fr: "Le gouvernement introduit une nouvelle loi pour aider les citoyens.", grammarFocus: "g-64-2", clozeWord: "żeby",
         wordBank: ["Rząd", "wprowadza", "nowe", "prawo", "żeby", "pomóc", "obywatelom"] }
     ]
   },
@@ -3986,13 +3986,13 @@ export const POLISH_LESSONS = [
       { id: "v-65-obchodzic", pl: "obchodzić", fr: "célébrer (une fête)", category: "religion" }
     ],
     sentences: [
-      { id: "s-65-1", pl: "Polacy obchodzą Wigilię dwudziestego czwartego grudnia.", fr: "Les Polonais célèbrent le réveillon de Noël le 24 décembre.", grammarFocus: "g-65-1",
+      { id: "s-65-1", pl: "Polacy obchodzą Wigilię dwudziestego czwartego grudnia.", fr: "Les Polonais célèbrent le réveillon de Noël le 24 décembre.", grammarFocus: "g-65-1", clozeWord: "Wigilię",
         wordBank: ["Polacy", "obchodzą", "Wigilię", "dwudziestego", "czwartego", "grudnia"] },
       { id: "s-65-2", pl: "Życzymy sobie wesołych świąt i zdrowia.", fr: "Nous nous souhaitons un joyeux Noël et la santé.", grammarFocus: "g-65-1",
         wordBank: ["Życzymy", "sobie", "wesołych", "świąt", "i", "zdrowia"] },
-      { id: "s-65-3", pl: "Mimo że nie wszyscy są wierzący, wielu obchodzi te święta jako tradycję rodzinną.", fr: "Bien que tout le monde ne soit pas croyant, beaucoup célèbrent ces fêtes comme une tradition familiale.", grammarFocus: "g-65-2",
+      { id: "s-65-3", pl: "Mimo że nie wszyscy są wierzący, wielu obchodzi te święta jako tradycję rodzinną.", fr: "Bien que tout le monde ne soit pas croyant, beaucoup célèbrent ces fêtes comme une tradition familiale.", grammarFocus: "g-65-2", clozeWord: "Mimo",
         wordBank: ["Mimo", "że", "nie", "wszyscy", "są", "wierzący", "wielu", "obchodzi", "te", "święta", "jako", "tradycję", "rodzinną"] },
-      { id: "s-65-4", pl: "Niezależnie od wiary, Wigilia jest ważna dla wielu polskich rodzin.", fr: "Indépendamment de la croyance, le réveillon de Noël est important pour de nombreuses familles polonaises.", grammarFocus: "g-65-2",
+      { id: "s-65-4", pl: "Niezależnie od wiary, Wigilia jest ważna dla wielu polskich rodzin.", fr: "Indépendamment de la croyance, le réveillon de Noël est important pour de nombreuses familles polonaises.", grammarFocus: "g-65-2", clozeWord: "wiary",
         wordBank: ["Niezależnie", "od", "wiary", "Wigilia", "jest", "ważna", "dla", "wielu", "polskich", "rodzin"] }
     ]
   },
@@ -4041,7 +4041,7 @@ export const POLISH_LESSONS = [
     sentences: [
       { id: "s-60-1", pl: "W naszym mieście jest coraz mniej problemów ze smogiem.", fr: "Dans notre ville, il y a de moins en moins de problèmes de smog.", grammarFocus: "g-60-1",
         wordBank: ["W", "naszym", "mieście", "jest", "coraz", "mniej", "problemów", "ze", "smogiem"] },
-      { id: "s-60-2", pl: "Miasto zamknęło kilka starych fabryk.", fr: "La ville a fermé plusieurs vieilles usines.", grammarFocus: "g-60-1",
+      { id: "s-60-2", pl: "Miasto zamknęło kilka starych fabryk.", fr: "La ville a fermé plusieurs vieilles usines.", grammarFocus: "g-60-1", clozeWord: "fabryk",
         wordBank: ["Miasto", "zamknęło", "kilka", "starych", "fabryk"] },
       { id: "s-60-3", pl: "Brak recyklingu szkodzi środowisku.", fr: "L'absence de recyclage nuit à l'environnement.", grammarFocus: "g-60-2",
         wordBank: ["Brak", "recyklingu", "szkodzi", "środowisku"] },
@@ -4112,9 +4112,9 @@ export const POLISH_LESSONS = [
         wordBank: ["Po", "ugotowaniu", "kapusty", "dodaj", "grzyby", "i", "gotuj", "jeszcze", "pół", "godziny", "ugotowaniem", "gotowaniu", "dodanie", "kapustę"] },
       { id: "s-66-2", pl: "Przed podaniem żurku warto dodać jajko i białą kiełbasę.", fr: "Avant de servir le żurek, il vaut la peine d'ajouter un œuf et de la saucisse blanche.", grammarFocus: "g-66-1",
         wordBank: ["Przed", "podaniem", "żurku", "warto", "dodać", "jajko", "i", "białą", "kiełbasę", "podaniu", "podać", "biała", "kiełbasa"] },
-      { id: "s-66-3", pl: "Pokrój cebulę w kostkę i podsmaż ją na maśle przez chwilę.", fr: "Coupe l'oignon en dés et fais-le revenir un instant dans le beurre.", grammarFocus: "g-66-2",
+      { id: "s-66-3", pl: "Pokrój cebulę w kostkę i podsmaż ją na maśle przez chwilę.", fr: "Coupe l'oignon en dés et fais-le revenir un instant dans le beurre.", grammarFocus: "g-66-2", clozeWord: "Pokrój",
         wordBank: ["Pokrój", "cebulę", "w", "kostkę", "i", "podsmaż", "ją", "na", "maśle", "przez", "chwilę", "krój", "smaż", "masło", "cebula"] },
-      { id: "s-66-4", pl: "Zagotuj wodę, a potem wymieszaj mąkę z zimną wodą.", fr: "Porte l'eau à ébullition, puis mélange la farine avec de l'eau froide.", grammarFocus: "g-66-2",
+      { id: "s-66-4", pl: "Zagotuj wodę, a potem wymieszaj mąkę z zimną wodą.", fr: "Porte l'eau à ébullition, puis mélange la farine avec de l'eau froide.", grammarFocus: "g-66-2", clozeWord: "Zagotuj",
         wordBank: ["Zagotuj", "wodę", "a", "potem", "wymieszaj", "mąkę", "z", "zimną", "wodą", "ugotuj", "mieszaj", "zimna", "mąka"] }
     ],
     dialogues: [
@@ -4225,13 +4225,13 @@ export const POLISH_LESSONS = [
         example: { pl: "Bohater tej książki nie ma imienia.", fr: "Le personnage de ce livre n'a pas de prénom." } }
     ],
     sentences: [
-      { id: "s-67-1", pl: "Ta nagroda została przyznana polskiej pisarce w dwa tysiące osiemnastym roku.", fr: "Ce prix a été décerné à une écrivaine polonaise en 2018.", grammarFocus: "g-67-1",
+      { id: "s-67-1", pl: "Ta nagroda została przyznana polskiej pisarce w dwa tysiące osiemnastym roku.", fr: "Ce prix a été décerné à une écrivaine polonaise en 2018.", grammarFocus: "g-67-1", clozeWord: "przyznana",
         wordBank: ["Ta", "nagroda", "została", "przyznana", "polskiej", "pisarce", "w", "dwa", "tysiące", "osiemnastym", "roku", "przyznany", "przyznane", "pisarka", "osiemnasty"] },
-      { id: "s-67-2", pl: "Wiersze Szymborskiej są tłumaczone na wiele języków świata.", fr: "Les poèmes de Szymborska sont traduits dans de nombreuses langues du monde.", grammarFocus: "g-67-1",
+      { id: "s-67-2", pl: "Wiersze Szymborskiej są tłumaczone na wiele języków świata.", fr: "Les poèmes de Szymborska sont traduits dans de nombreuses langues du monde.", grammarFocus: "g-67-1", clozeWord: "tłumaczone",
         wordBank: ["Wiersze", "Szymborskiej", "są", "tłumaczone", "na", "wiele", "języków", "świata", "zostały", "tłumaczeni", "języki", "jest"] },
-      { id: "s-67-3", pl: "Nagrodzona powieść została wydana przez małe krakowskie wydawnictwo.", fr: "Le roman primé a été publié par une petite maison d'édition de Cracovie.", grammarFocus: "g-67-2",
+      { id: "s-67-3", pl: "Nagrodzona powieść została wydana przez małe krakowskie wydawnictwo.", fr: "Le roman primé a été publié par une petite maison d'édition de Cracovie.", grammarFocus: "g-67-2", clozeWord: "Nagrodzona",
         wordBank: ["Nagrodzona", "powieść", "została", "wydana", "przez", "małe", "krakowskie", "wydawnictwo", "nagrodzone", "wydany", "mały", "wydawnictwa"] },
-      { id: "s-67-4", pl: "Czytam teraz książkę napisaną przez polskiego laureata Nagrody Nobla.", fr: "Je lis en ce moment un livre écrit par un lauréat polonais du prix Nobel.", grammarFocus: "g-67-2",
+      { id: "s-67-4", pl: "Czytam teraz książkę napisaną przez polskiego laureata Nagrody Nobla.", fr: "Je lis en ce moment un livre écrit par un lauréat polonais du prix Nobel.", grammarFocus: "g-67-2", clozeWord: "napisaną",
         wordBank: ["Czytam", "teraz", "książkę", "napisaną", "przez", "polskiego", "laureata", "Nagrody", "Nobla", "napisana", "napisany", "polski", "laureat"] }
     ],
     dialogues: [
@@ -4346,7 +4346,7 @@ export const POLISH_LESSONS = [
         wordBank: ["Chopin", "dał", "swój", "pierwszy", "koncert", "w", "tysiąc", "osiemset", "osiemnastym", "roku", "osiemnasty", "osiemnastego", "pierwszego", "rok"] },
       { id: "s-68-2", pl: "W dziewiętnastym wieku fortepian stał się najważniejszym instrumentem salonów.", fr: "Au XIXe siècle, le piano devint l'instrument le plus important des salons.", grammarFocus: "g-68-1",
         wordBank: ["W", "dziewiętnastym", "wieku", "fortepian", "stał", "się", "najważniejszym", "instrumentem", "salonów", "dziewiętnasty", "wiek", "najważniejszy", "instrument"] },
-      { id: "s-68-3", pl: "Grając nocą, Chopin zapominał o swojej tęsknocie za krajem.", fr: "En jouant la nuit, Chopin oubliait sa nostalgie de son pays.", grammarFocus: "g-68-2",
+      { id: "s-68-3", pl: "Grając nocą, Chopin zapominał o swojej tęsknocie za krajem.", fr: "En jouant la nuit, Chopin oubliait sa nostalgie de son pays.", grammarFocus: "g-68-2", clozeWord: "Grając",
         wordBank: ["Grając", "nocą", "Chopin", "zapominał", "o", "swojej", "tęsknocie", "za", "krajem", "grał", "graniu", "tęsknota", "kraj"] },
       { id: "s-68-4", pl: "Usłyszawszy pierwsze takty mazurka, publiczność natychmiast przestała rozmawiać.", fr: "Après avoir entendu les premières mesures de la mazurka, le public cessa immédiatement de parler.", grammarFocus: "g-68-2",
         wordBank: ["Usłyszawszy", "pierwsze", "takty", "mazurka", "publiczność", "natychmiast", "przestała", "rozmawiać", "usłyszał", "słuchając", "mazurek", "publiczności"] }
@@ -4459,13 +4459,13 @@ export const POLISH_LESSONS = [
         example: { pl: "Skocznia w Zakopanem jest najbardziej znana.", fr: "Le tremplin de Zakopane est le plus connu." } }
     ],
     sentences: [
-      { id: "s-69-1", pl: "Trzech polskich skoczków stanęło na podium w Zakopanem.", fr: "Trois sauteurs polonais sont montés sur le podium à Zakopane.", grammarFocus: "g-69-1",
+      { id: "s-69-1", pl: "Trzech polskich skoczków stanęło na podium w Zakopanem.", fr: "Trois sauteurs polonais sont montés sur le podium à Zakopane.", grammarFocus: "g-69-1", clozeWord: "Trzech",
         wordBank: ["Trzech", "polskich", "skoczków", "stanęło", "na", "podium", "w", "Zakopanem", "trzej", "stanęli", "skoczkowie", "polscy"] },
-      { id: "s-69-2", pl: "Pięciu kibiców czekało pod stadionem od szóstej rano.", fr: "Cinq supporters attendaient devant le stade depuis six heures du matin.", grammarFocus: "g-69-1",
+      { id: "s-69-2", pl: "Pięciu kibiców czekało pod stadionem od szóstej rano.", fr: "Cinq supporters attendaient devant le stade depuis six heures du matin.", grammarFocus: "g-69-1", clozeWord: "Pięciu",
         wordBank: ["Pięciu", "kibiców", "czekało", "pod", "stadionem", "od", "szóstej", "rano", "pięć", "czekali", "kibice", "szósta"] },
-      { id: "s-69-3", pl: "Nasza drużyna gra coraz lepiej, ale kibiców jest coraz mniej.", fr: "Notre équipe joue de mieux en mieux, mais il y a de moins en moins de supporters.", grammarFocus: "g-69-2",
+      { id: "s-69-3", pl: "Nasza drużyna gra coraz lepiej, ale kibiców jest coraz mniej.", fr: "Notre équipe joue de mieux en mieux, mais il y a de moins en moins de supporters.", grammarFocus: "g-69-2", clozeWord: "lepiej",
         wordBank: ["Nasza", "drużyna", "gra", "coraz", "lepiej", "ale", "kibiców", "jest", "coraz", "mniej", "lepszy", "mniejszy", "kibice", "dobrze"] },
-      { id: "s-69-4", pl: "Im dłużej trenujesz, tym łatwiej znosisz porażki i krytykę.", fr: "Plus tu t'entraînes longtemps, plus facilement tu supportes les défaites et la critique.", grammarFocus: "g-69-2",
+      { id: "s-69-4", pl: "Im dłużej trenujesz, tym łatwiej znosisz porażki i krytykę.", fr: "Plus tu t'entraînes longtemps, plus facilement tu supportes les défaites et la critique.", grammarFocus: "g-69-2", clozeWord: "łatwiej",
         wordBank: ["Im", "dłużej", "trenujesz", "tym", "łatwiej", "znosisz", "porażki", "i", "krytykę", "dłuższy", "łatwy", "porażka", "krytyka"] }
     ],
     dialogues: [
@@ -4576,13 +4576,13 @@ export const POLISH_LESSONS = [
         example: { pl: "Polski kocha zdrobnienia.", fr: "Le polonais adore les diminutifs." } }
     ],
     sentences: [
-      { id: "s-70-1", pl: "Wpadnij wieczorem na kawkę, mam dla ciebie małą książeczkę.", fr: "Passe ce soir boire un petit café, j'ai un petit livre pour toi.", grammarFocus: "g-70-1",
+      { id: "s-70-1", pl: "Wpadnij wieczorem na kawkę, mam dla ciebie małą książeczkę.", fr: "Passe ce soir boire un petit café, j'ai un petit livre pour toi.", grammarFocus: "g-70-1", clozeWord: "kawkę",
         wordBank: ["Wpadnij", "wieczorem", "na", "kawkę", "mam", "dla", "ciebie", "małą", "książeczkę", "kawa", "książka", "mały", "tobie"] },
-      { id: "s-70-2", pl: "Daj mi chwilkę, zrobię ci herbatkę i kanapeczkę.", fr: "Donne-moi un petit instant, je te fais un petit thé et un petit sandwich.", grammarFocus: "g-70-1",
+      { id: "s-70-2", pl: "Daj mi chwilkę, zrobię ci herbatkę i kanapeczkę.", fr: "Donne-moi un petit instant, je te fais un petit thé et un petit sandwich.", grammarFocus: "g-70-1", clozeWord: "chwilkę",
         wordBank: ["Daj", "mi", "chwilkę", "zrobię", "ci", "herbatkę", "i", "kanapeczkę", "chwila", "herbata", "kanapka", "tobie"] },
-      { id: "s-70-3", pl: "Ten egzamin to była bułka z masłem, spoko.", fr: "Cet examen, c'était les doigts dans le nez, tranquille.", grammarFocus: "g-70-2",
+      { id: "s-70-3", pl: "Ten egzamin to była bułka z masłem, spoko.", fr: "Cet examen, c'était les doigts dans le nez, tranquille.", grammarFocus: "g-70-2", clozeWord: "bułka",
         wordBank: ["Ten", "egzamin", "to", "była", "bułka", "z", "masłem", "spoko", "masło", "bułeczka", "był", "spokojnie"] },
-      { id: "s-70-4", pl: "Tłumaczenie mu tego to rzucanie grochem o ścianę.", fr: "Lui expliquer ça, c'est parler dans le vide.", grammarFocus: "g-70-2",
+      { id: "s-70-4", pl: "Tłumaczenie mu tego to rzucanie grochem o ścianę.", fr: "Lui expliquer ça, c'est parler dans le vide.", grammarFocus: "g-70-2", clozeWord: "grochem",
         wordBank: ["Tłumaczenie", "mu", "tego", "to", "rzucanie", "grochem", "o", "ścianę", "groch", "ściana", "rzucać", "jemu"] }
     ],
     dialogues: [
@@ -4718,13 +4718,13 @@ export const POLISH_LESSONS = [
         example: { pl: "To najbardziej wzruszający film, jaki widziałem.", fr: "C'est le film le plus émouvant que j'aie vu." } }
     ],
     sentences: [
-      { id: "s-71-1", pl: "W Łodzi nakręcono wiele najważniejszych polskich filmów.", fr: "C'est à Łódź qu'ont été tournés beaucoup des plus importants films polonais.", grammarFocus: "g-71-1",
+      { id: "s-71-1", pl: "W Łodzi nakręcono wiele najważniejszych polskich filmów.", fr: "C'est à Łódź qu'ont été tournés beaucoup des plus importants films polonais.", grammarFocus: "g-71-1", clozeWord: "nakręcono",
         wordBank: ["W", "Łodzi", "nakręcono", "wiele", "najważniejszych", "polskich", "filmów", "nakręcili", "najważniejsze", "polskie", "filmy"] },
-      { id: "s-71-2", pl: "Scenariusz napisano szybko, ale zdjęcia robiono przez dwa lata.", fr: "Le scénario a été écrit vite, mais le tournage a duré deux ans.", grammarFocus: "g-71-1",
+      { id: "s-71-2", pl: "Scenariusz napisano szybko, ale zdjęcia robiono przez dwa lata.", fr: "Le scénario a été écrit vite, mais le tournage a duré deux ans.", grammarFocus: "g-71-1", clozeWord: "napisano",
         wordBank: ["Scenariusz", "napisano", "szybko", "ale", "zdjęcia", "robiono", "przez", "dwa", "lata", "napisali", "robili", "napisane", "zdjęć"] },
       { id: "s-71-3", pl: "Widzowie oglądający ten film długo o nim rozmawiają.", fr: "Les spectateurs qui regardent ce film en parlent longuement.", grammarFocus: "g-71-2",
         wordBank: ["Widzowie", "oglądający", "ten", "film", "długo", "o", "nim", "rozmawiają", "oglądając", "oglądani", "oglądające", "widzowi"] },
-      { id: "s-71-4", pl: "Rosnąca popularność polskiego kina cieszy młodych reżyserów.", fr: "La popularité croissante du cinéma polonais réjouit les jeunes réalisateurs.", grammarFocus: "g-71-2",
+      { id: "s-71-4", pl: "Rosnąca popularność polskiego kina cieszy młodych reżyserów.", fr: "La popularité croissante du cinéma polonais réjouit les jeunes réalisateurs.", grammarFocus: "g-71-2", clozeWord: "Rosnąca",
         wordBank: ["Rosnąca", "popularność", "polskiego", "kina", "cieszy", "młodych", "reżyserów", "rosnący", "rosnąc", "polska", "reżyserzy"] }
     ],
     dialogues: [
@@ -4850,11 +4850,11 @@ export const POLISH_LESSONS = [
         example: { pl: "Aktorstwo w tym przedstawieniu było wybitne.", fr: "Le jeu d'acteur dans ce spectacle était remarquable." } }
     ],
     sentences: [
-      { id: "s-72-1", pl: "Do teatru chodzi się wieczorem, a do muzeum w dzień.", fr: "On va au théâtre le soir, et au musée dans la journée.", grammarFocus: "g-72-1",
+      { id: "s-72-1", pl: "Do teatru chodzi się wieczorem, a do muzeum w dzień.", fr: "On va au théâtre le soir, et au musée dans la journée.", grammarFocus: "g-72-1", clozeWord: "chodzi",
         wordBank: ["Do", "teatru", "chodzi", "się", "wieczorem", "a", "do", "muzeum", "w", "dzień", "chodzimy", "chodzą", "wieczorami", "teatrze"] },
-      { id: "s-72-2", pl: "Mówi się, że Grotowski zmienił europejski teatr na zawsze.", fr: "On dit que Grotowski a changé le théâtre européen pour toujours.", grammarFocus: "g-72-1",
+      { id: "s-72-2", pl: "Mówi się, że Grotowski zmienił europejski teatr na zawsze.", fr: "On dit que Grotowski a changé le théâtre européen pour toujours.", grammarFocus: "g-72-1", clozeWord: "Mówi",
         wordBank: ["Mówi", "się", "że", "Grotowski", "zmienił", "europejski", "teatr", "na", "zawsze", "mówią", "zmieniał", "europejskiego", "teatru"] },
-      { id: "s-72-3", pl: "To przedstawienie jest wystawiane w Krakowie od wielu lat.", fr: "Ce spectacle est joué à Cracovie depuis de nombreuses années.", grammarFocus: "g-72-2",
+      { id: "s-72-3", pl: "To przedstawienie jest wystawiane w Krakowie od wielu lat.", fr: "Ce spectacle est joué à Cracovie depuis de nombreuses années.", grammarFocus: "g-72-2", clozeWord: "wystawiane",
         wordBank: ["To", "przedstawienie", "jest", "wystawiane", "w", "Krakowie", "od", "wielu", "lat", "zostało", "wystawione", "wystawiany", "wiele"] },
       { id: "s-72-4", pl: "Obraz został skradziony w czasie wojny, ale wciąż jest poszukiwany.", fr: "Le tableau a été volé pendant la guerre, mais il est toujours recherché.", grammarFocus: "g-72-2",
         wordBank: ["Obraz", "został", "skradziony", "w", "czasie", "wojny", "ale", "wciąż", "jest", "poszukiwany", "kradziony", "poszukiwano", "wojnie", "zostaje"] }
@@ -4982,13 +4982,13 @@ export const POLISH_LESSONS = [
         example: { pl: "Ustrój zmieniono bez jednego wystrzału.", fr: "Le régime a été changé sans un seul coup de feu." } }
     ],
     sentences: [
-      { id: "s-73-1", pl: "Gdyby nie sierpniowe strajki, ustroju nie zmieniono by tak szybko.", fr: "Sans les grèves d'août, le régime n'aurait pas été changé si vite.", grammarFocus: "g-73-1",
+      { id: "s-73-1", pl: "Gdyby nie sierpniowe strajki, ustroju nie zmieniono by tak szybko.", fr: "Sans les grèves d'août, le régime n'aurait pas été changé si vite.", grammarFocus: "g-73-1", clozeWord: "zmieniono",
         wordBank: ["Gdyby", "nie", "sierpniowe", "strajki", "ustroju", "nie", "zmieniono", "by", "tak", "szybko", "zmieniliby", "ustrój", "sierpniowych", "zmieniano"] },
       { id: "s-73-2", pl: "Powinniśmy byli słuchać wtedy uważniej tych rozmów.", fr: "Nous aurions dû écouter ces discussions plus attentivement à l'époque.", grammarFocus: "g-73-1",
         wordBank: ["Powinniśmy", "byli", "słuchać", "wtedy", "uważniej", "tych", "rozmów", "być", "uważnie", "te", "rozmowy"] },
-      { id: "s-73-3", pl: "Podobno rozmowy przy Okrągłym Stole trwały dłużej, niż zapowiadano.", fr: "Il paraît que les discussions de la Table ronde ont duré plus longtemps qu'annoncé.", grammarFocus: "g-73-2",
+      { id: "s-73-3", pl: "Podobno rozmowy przy Okrągłym Stole trwały dłużej, niż zapowiadano.", fr: "Il paraît que les discussions de la Table ronde ont duré plus longtemps qu'annoncé.", grammarFocus: "g-73-2", clozeWord: "Podobno",
         wordBank: ["Podobno", "rozmowy", "przy", "Okrągłym", "Stole", "trwały", "dłużej", "niż", "zapowiadano", "rzekomo", "Okrągły", "dłuższe", "zapowiadali"] },
-      { id: "s-73-4", pl: "Według historyków cenzura miała być wtedy znacznie ostrzejsza.", fr: "Selon les historiens, la censure aurait été alors bien plus dure.", grammarFocus: "g-73-2",
+      { id: "s-73-4", pl: "Według historyków cenzura miała być wtedy znacznie ostrzejsza.", fr: "Selon les historiens, la censure aurait été alors bien plus dure.", grammarFocus: "g-73-2", clozeWord: "Według",
         wordBank: ["Według", "historyków", "cenzura", "miała", "być", "wtedy", "znacznie", "ostrzejsza", "historycy", "ostrzejszy", "zapewne", "mieli"] }
     ],
     dialogues: [
@@ -5114,13 +5114,13 @@ export const POLISH_LESSONS = [
         example: { pl: "Sąsiedztwo trzech kultur widać tu na każdym kroku.", fr: "Le voisinage de trois cultures se voit ici à chaque pas." } }
     ],
     sentences: [
-      { id: "s-74-1", pl: "W tych dwóch województwach mieszka troje moich kuzynów.", fr: "Dans ces deux voïvodies vivent trois de mes cousins.", grammarFocus: "g-74-1",
+      { id: "s-74-1", pl: "W tych dwóch województwach mieszka troje moich kuzynów.", fr: "Dans ces deux voïvodies vivent trois de mes cousins.", grammarFocus: "g-74-1", clozeWord: "dwóch",
         wordBank: ["W", "tych", "dwóch", "województwach", "mieszka", "troje", "moich", "kuzynów", "dwa", "trzy", "województwa", "kuzyni"] },
-      { id: "s-74-2", pl: "Rozmawiałem o pięciu językach z dwoma nauczycielami z Podlasia.", fr: "J'ai parlé de cinq langues avec deux enseignants de Podlachie.", grammarFocus: "g-74-1",
+      { id: "s-74-2", pl: "Rozmawiałem o pięciu językach z dwoma nauczycielami z Podlasia.", fr: "J'ai parlé de cinq langues avec deux enseignants de Podlachie.", grammarFocus: "g-74-1", clozeWord: "dwoma",
         wordBank: ["Rozmawiałem", "o", "pięciu", "językach", "z", "dwoma", "nauczycielami", "z", "Podlasia", "pięć", "dwóch", "języki", "nauczycielach"] },
-      { id: "s-74-3", pl: "Tożsamość Kaszubów nie zależy tylko od języka, ale też od morza.", fr: "L'identité des Cachoubes ne dépend pas seulement de la langue, mais aussi de la mer.", grammarFocus: "g-74-2",
+      { id: "s-74-3", pl: "Tożsamość Kaszubów nie zależy tylko od języka, ale też od morza.", fr: "L'identité des Cachoubes ne dépend pas seulement de la langue, mais aussi de la mer.", grammarFocus: "g-74-2", clozeWord: "zależy",
         wordBank: ["Tożsamość", "Kaszubów", "nie", "zależy", "tylko", "od", "języka", "ale", "też", "od", "morza", "zależą", "język", "morze", "Kaszubi"] },
-      { id: "s-74-4", pl: "Ta mniejszość walczy o własne szkoły i dba o swoje zwyczaje.", fr: "Cette minorité se bat pour ses propres écoles et prend soin de ses coutumes.", grammarFocus: "g-74-2",
+      { id: "s-74-4", pl: "Ta mniejszość walczy o własne szkoły i dba o swoje zwyczaje.", fr: "Cette minorité se bat pour ses propres écoles et prend soin de ses coutumes.", grammarFocus: "g-74-2", clozeWord: "walczy",
         wordBank: ["Ta", "mniejszość", "walczy", "o", "własne", "szkoły", "i", "dba", "o", "swoje", "zwyczaje", "walczą", "dbają", "własnych", "zwyczajów"] }
     ],
     dialogues: [
@@ -5246,11 +5246,11 @@ export const POLISH_LESSONS = [
         example: { pl: "To zwykłe nieporozumienie, a nie kłótnia.", fr: "C'est un simple malentendu, et non une dispute." } }
     ],
     sentences: [
-      { id: "s-75-1", pl: "Wprawdzie masz rację, jednak nie przekonałeś jeszcze nikogo.", fr: "Certes tu as raison, pourtant tu n'as encore convaincu personne.", grammarFocus: "g-75-1",
+      { id: "s-75-1", pl: "Wprawdzie masz rację, jednak nie przekonałeś jeszcze nikogo.", fr: "Certes tu as raison, pourtant tu n'as encore convaincu personne.", grammarFocus: "g-75-1", clozeWord: "Wprawdzie",
         wordBank: ["Wprawdzie", "masz", "rację", "jednak", "nie", "przekonałeś", "jeszcze", "nikogo", "chociaż", "przekonałaś", "racja", "nikt"] },
-      { id: "s-75-2", pl: "Zgodzę się na to, pod warunkiem że wysłuchasz moich zarzutów.", fr: "J'accepterai cela, à condition que tu écoutes mes objections.", grammarFocus: "g-75-1",
+      { id: "s-75-2", pl: "Zgodzę się na to, pod warunkiem że wysłuchasz moich zarzutów.", fr: "J'accepterai cela, à condition que tu écoutes mes objections.", grammarFocus: "g-75-1", clozeWord: "warunkiem",
         wordBank: ["Zgodzę", "się", "na", "to", "pod", "warunkiem", "że", "wysłuchasz", "moich", "zarzutów", "zgadzam", "warunek", "wysłuchałeś", "zarzuty"] },
-      { id: "s-75-3", pl: "Chodzę tam co tydzień, ale dzisiaj idę tam pierwszy raz sam.", fr: "J'y vais chaque semaine, mais aujourd'hui j'y vais pour la première fois seul.", grammarFocus: "g-75-2",
+      { id: "s-75-3", pl: "Chodzę tam co tydzień, ale dzisiaj idę tam pierwszy raz sam.", fr: "J'y vais chaque semaine, mais aujourd'hui j'y vais pour la première fois seul.", grammarFocus: "g-75-2", clozeWord: "Chodzę",
         wordBank: ["Chodzę", "tam", "co", "tydzień", "ale", "dzisiaj", "idę", "tam", "pierwszy", "raz", "sam", "idziemy", "chodziłem", "tygodnia", "sama"] },
       { id: "s-75-4", pl: "Nie tyle jeździmy po Polsce, ile wracamy w to samo miejsce.", fr: "Nous ne voyageons pas tant à travers la Pologne que nous revenons au même endroit.", grammarFocus: "g-75-2",
         wordBank: ["Nie", "tyle", "jeździmy", "po", "Polsce", "ile", "wracamy", "w", "to", "samo", "miejsce", "jedziemy", "jeździliśmy", "wracaliśmy", "miejsca"] }
@@ -5378,13 +5378,13 @@ export const POLISH_LESSONS = [
         example: { pl: "Powiesiłem lustro w łazience.", fr: "J'ai accroché le miroir dans la salle de bains." } }
     ],
     sentences: [
-      { id: "s-76-1", pl: "Szafa stoi w rogu, a obraz wisi nad łóżkiem.", fr: "L'armoire est dans le coin, et le tableau est accroché au-dessus du lit.", grammarFocus: "g-76-1",
+      { id: "s-76-1", pl: "Szafa stoi w rogu, a obraz wisi nad łóżkiem.", fr: "L'armoire est dans le coin, et le tableau est accroché au-dessus du lit.", grammarFocus: "g-76-1", clozeWord: "stoi",
         wordBank: ["Szafa", "stoi", "w", "rogu", "a", "obraz", "wisi", "nad", "łóżkiem", "stawia", "róg", "powiesił", "łóżko"] },
-      { id: "s-76-2", pl: "Połóż klucze na stole, a płaszcz powieś w szafie.", fr: "Pose les clés sur la table, et accroche le manteau dans l'armoire.", grammarFocus: "g-76-1",
+      { id: "s-76-2", pl: "Połóż klucze na stole, a płaszcz powieś w szafie.", fr: "Pose les clés sur la table, et accroche le manteau dans l'armoire.", grammarFocus: "g-76-1", clozeWord: "Połóż",
         wordBank: ["Połóż", "klucze", "na", "stole", "a", "płaszcz", "powieś", "w", "szafie", "leżą", "stół", "szafę", "wisi"] },
-      { id: "s-76-3", pl: "Każdy najemca płaci za swój prąd i swoją wodę.", fr: "Chaque locataire paie sa propre électricité et sa propre eau.", grammarFocus: "g-76-2",
+      { id: "s-76-3", pl: "Każdy najemca płaci za swój prąd i swoją wodę.", fr: "Chaque locataire paie sa propre électricité et sa propre eau.", grammarFocus: "g-76-2", clozeWord: "swój",
         wordBank: ["Każdy", "najemca", "płaci", "za", "swój", "prąd", "i", "swoją", "wodę", "jego", "swoja", "wody", "płacą"] },
-      { id: "s-76-4", pl: "Tomek rozmawia z Adamem o swojej pracy, a potem o jego planach.", fr: "Tomek parle avec Adam de son travail à lui, puis des projets d'Adam.", grammarFocus: "g-76-2",
+      { id: "s-76-4", pl: "Tomek rozmawia z Adamem o swojej pracy, a potem o jego planach.", fr: "Tomek parle avec Adam de son travail à lui, puis des projets d'Adam.", grammarFocus: "g-76-2", clozeWord: "swojej",
         wordBank: ["Tomek", "rozmawia", "z", "Adamem", "o", "swojej", "pracy", "a", "potem", "o", "jego", "planach", "swoich", "jej", "plany", "swoja"] }
     ],
     dialogues: [
@@ -5509,13 +5509,13 @@ export const POLISH_LESSONS = [
         example: { pl: "W kolejce czekało jeszcze dziesięć osób.", fr: "Dix personnes attendaient encore dans la file." } }
     ],
     sentences: [
-      { id: "s-77-1", pl: "Czy Pani mogłaby podpisać ten wniosek tutaj?", fr: "Pourriez-vous signer cette demande ici, Madame ?", grammarFocus: "g-77-1",
+      { id: "s-77-1", pl: "Czy Pani mogłaby podpisać ten wniosek tutaj?", fr: "Pourriez-vous signer cette demande ici, Madame ?", grammarFocus: "g-77-1", clozeWord: "Pani",
         wordBank: ["Czy", "Pani", "mogłaby", "podpisać", "ten", "wniosek", "tutaj", "mógłby", "Panią", "wniosku", "podpisała"] },
-      { id: "s-77-2", pl: "Proszę wypełnić ten formularz i oddać go w okienku.", fr: "Veuillez remplir ce formulaire et le rendre au guichet.", grammarFocus: "g-77-1",
+      { id: "s-77-2", pl: "Proszę wypełnić ten formularz i oddać go w okienku.", fr: "Veuillez remplir ce formulaire et le rendre au guichet.", grammarFocus: "g-77-1", clozeWord: "wypełnić",
         wordBank: ["Proszę", "wypełnić", "ten", "formularz", "i", "oddać", "go", "w", "okienku", "wypełnij", "formularza", "oddaj", "jego"] },
-      { id: "s-77-3", pl: "Niech Pan usiądzie i chwilę poczeka.", fr: "Asseyez-vous et attendez un instant, Monsieur.", grammarFocus: "g-77-2",
+      { id: "s-77-3", pl: "Niech Pan usiądzie i chwilę poczeka.", fr: "Asseyez-vous et attendez un instant, Monsieur.", grammarFocus: "g-77-2", clozeWord: "Niech",
         wordBank: ["Niech", "Pan", "usiądzie", "i", "chwilę", "poczeka", "usiądź", "poczekaj", "siedzi", "Panu"] },
-      { id: "s-77-4", pl: "Chodźmy najpierw do urzędu, a potem zjedzmy obiad.", fr: "Allons d'abord à l'administration, et ensuite déjeunons.", grammarFocus: "g-77-2",
+      { id: "s-77-4", pl: "Chodźmy najpierw do urzędu, a potem zjedzmy obiad.", fr: "Allons d'abord à l'administration, et ensuite déjeunons.", grammarFocus: "g-77-2", clozeWord: "Chodźmy",
         wordBank: ["Chodźmy", "najpierw", "do", "urzędu", "a", "potem", "zjedzmy", "obiad", "chodź", "urząd", "zjedz", "idziemy"] }
     ],
     dialogues: [
@@ -5641,13 +5641,13 @@ export const POLISH_LESSONS = [
         example: { pl: "Tylko pięć procent klientów narzeka.", fr: "Seulement cinq pour cent des clients se plaignent." } }
     ],
     sentences: [
-      { id: "s-78-1", pl: "Na decyzję banku czekałem półtora miesiąca.", fr: "J'ai attendu un mois et demi la décision de la banque.", grammarFocus: "g-78-1",
+      { id: "s-78-1", pl: "Na decyzję banku czekałem półtora miesiąca.", fr: "J'ai attendu un mois et demi la décision de la banque.", grammarFocus: "g-78-1", clozeWord: "półtora",
         wordBank: ["Na", "decyzję", "banku", "czekałem", "półtora", "miesiąca", "półtorej", "miesiące", "decyzja", "czekam"] },
-      { id: "s-78-2", pl: "Dwadzieścia procent mieszkańców oszczędza na mieszkanie.", fr: "Vingt pour cent des habitants économisent pour un logement.", grammarFocus: "g-78-1",
+      { id: "s-78-2", pl: "Dwadzieścia procent mieszkańców oszczędza na mieszkanie.", fr: "Vingt pour cent des habitants économisent pour un logement.", grammarFocus: "g-78-1", clozeWord: "procent",
         wordBank: ["Dwadzieścia", "procent", "mieszkańców", "oszczędza", "na", "mieszkanie", "procenty", "mieszkańcy", "oszczędzają", "mieszkaniu"] },
       { id: "s-78-3", pl: "Remont kosztował nas około dwudziestu tysięcy złotych.", fr: "Les travaux nous ont coûté environ vingt mille zlotys.", grammarFocus: "g-78-2",
         wordBank: ["Remont", "kosztował", "nas", "około", "dwudziestu", "tysięcy", "złotych", "dwadzieścia", "tysiące", "złote", "kosztowało"] },
-      { id: "s-78-4", pl: "Rachunek za prąd wyniósł aż trzysta złotych, a nie sto jak zwykle.", fr: "La facture d'électricité s'est montée à trois cents zlotys, rien que ça, et non cent comme d'habitude.", grammarFocus: "g-78-2",
+      { id: "s-78-4", pl: "Rachunek za prąd wyniósł aż trzysta złotych, a nie sto jak zwykle.", fr: "La facture d'électricité s'est montée à trois cents zlotys, rien que ça, et non cent comme d'habitude.", grammarFocus: "g-78-2", clozeWord: "aż",
         wordBank: ["Rachunek", "za", "prąd", "wyniósł", "aż", "trzysta", "złotych", "a", "nie", "sto", "jak", "zwykle", "wyniosła", "złote", "tylko", "prądu"] }
     ],
     dialogues: [
@@ -5772,13 +5772,13 @@ export const POLISH_LESSONS = [
         example: { pl: "Żaden dziennikarz nie przyszedł na konferencję.", fr: "Aucun journaliste n'est venu à la conférence." } }
     ],
     sentences: [
-      { id: "s-79-1", pl: "Ktoś coś napisał w internecie, ale nikt tego nie sprawdził.", fr: "Quelqu'un a écrit quelque chose sur internet, mais personne ne l'a vérifié.", grammarFocus: "g-79-1",
+      { id: "s-79-1", pl: "Ktoś coś napisał w internecie, ale nikt tego nie sprawdził.", fr: "Quelqu'un a écrit quelque chose sur internet, mais personne ne l'a vérifié.", grammarFocus: "g-79-1", clozeWord: "Ktoś",
         wordBank: ["Ktoś", "coś", "napisał", "w", "internecie", "ale", "nikt", "tego", "nie", "sprawdził", "kogoś", "nikogo", "czegoś", "sprawdza"] },
-      { id: "s-79-2", pl: "Nie czytam żadnej gazety, która nie podaje źródeł.", fr: "Je ne lis aucun journal qui ne cite pas ses sources.", grammarFocus: "g-79-1",
+      { id: "s-79-2", pl: "Nie czytam żadnej gazety, która nie podaje źródeł.", fr: "Je ne lis aucun journal qui ne cite pas ses sources.", grammarFocus: "g-79-1", clozeWord: "żadnej",
         wordBank: ["Nie", "czytam", "żadnej", "gazety", "która", "nie", "podaje", "źródeł", "żadna", "gazetę", "które", "źródło"] },
-      { id: "s-79-3", pl: "Zanim udostępnisz artykuł, sprawdź, kto go napisał.", fr: "Avant de partager un article, vérifie qui l'a écrit.", grammarFocus: "g-79-2",
+      { id: "s-79-3", pl: "Zanim udostępnisz artykuł, sprawdź, kto go napisał.", fr: "Avant de partager un article, vérifie qui l'a écrit.", grammarFocus: "g-79-2", clozeWord: "Zanim",
         wordBank: ["Zanim", "udostępnisz", "artykuł", "sprawdź", "kto", "go", "napisał", "udostępniasz", "sprawdzasz", "ktoś", "jego"] },
-      { id: "s-79-4", pl: "Nie wyłączę telewizora, dopóki nie skończą się wiadomości.", fr: "Je n'éteindrai pas la télévision avant la fin du journal.", grammarFocus: "g-79-2",
+      { id: "s-79-4", pl: "Nie wyłączę telewizora, dopóki nie skończą się wiadomości.", fr: "Je n'éteindrai pas la télévision avant la fin du journal.", grammarFocus: "g-79-2", clozeWord: "dopóki",
         wordBank: ["Nie", "wyłączę", "telewizora", "dopóki", "nie", "skończą", "się", "wiadomości", "wyłączam", "telewizor", "odkąd", "skończyły"] }
     ],
     dialogues: [
@@ -5904,11 +5904,11 @@ export const POLISH_LESSONS = [
         example: { pl: "Szanujemy się nawzajem.", fr: "Nous nous respectons mutuellement." } }
     ],
     sentences: [
-      { id: "s-80-1", pl: "Sąsiedzi pomagają sobie nawzajem od wielu lat.", fr: "Les voisins s'entraident depuis de nombreuses années.", grammarFocus: "g-80-1",
+      { id: "s-80-1", pl: "Sąsiedzi pomagają sobie nawzajem od wielu lat.", fr: "Les voisins s'entraident depuis de nombreuses années.", grammarFocus: "g-80-1", clozeWord: "sobie",
         wordBank: ["Sąsiedzi", "pomagają", "sobie", "nawzajem", "od", "wielu", "lat", "siebie", "się", "sobą", "pomagamy"] },
-      { id: "s-80-2", pl: "Po kłótni długo ze sobą nie rozmawiali.", fr: "Après la dispute, ils ne se sont pas parlé pendant longtemps.", grammarFocus: "g-80-1",
+      { id: "s-80-2", pl: "Po kłótni długo ze sobą nie rozmawiali.", fr: "Après la dispute, ils ne se sont pas parlé pendant longtemps.", grammarFocus: "g-80-1", clozeWord: "sobą",
         wordBank: ["Po", "kłótni", "długo", "ze", "sobą", "nie", "rozmawiali", "kłótnię", "siebie", "sobie", "rozmawiać"] },
-      { id: "s-80-3", pl: "Pokłócili się w piątek, ale w niedzielę już się pogodzili.", fr: "Ils se sont disputés vendredi, mais dimanche ils s'étaient déjà réconciliés.", grammarFocus: "g-80-2",
+      { id: "s-80-3", pl: "Pokłócili się w piątek, ale w niedzielę już się pogodzili.", fr: "Ils se sont disputés vendredi, mais dimanche ils s'étaient déjà réconciliés.", grammarFocus: "g-80-2", clozeWord: "pogodzili",
         wordBank: ["Pokłócili", "się", "w", "piątek", "ale", "w", "niedzielę", "już", "się", "pogodzili", "pogodzą", "godzili", "piątku", "niedziela"] },
       { id: "s-80-4", pl: "Po rozstaniu wyprowadził się z mieszkania i zamieszkał u brata.", fr: "Après la séparation, il a quitté l'appartement et s'est installé chez son frère.", grammarFocus: "g-80-2",
         wordBank: ["Po", "rozstaniu", "wyprowadził", "się", "z", "mieszkania", "i", "zamieszkał", "u", "brata", "wprowadził", "rozstał", "mieszkanie", "brat"] }

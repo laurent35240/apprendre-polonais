@@ -58,7 +58,17 @@ describe("distracteurs", () => {
 });
 
 describe("cloze", () => {
-  it("masque le mot le plus long et pose un seul trou", () => {
+  it("masque clozeWord quand la phrase le donne, présent une seule fois", () => {
+    const avec = sentences.filter((s) => s.clozeWord);
+    expect(avec.length).toBeGreaterThan(0);
+    for (const s of avec) {
+      const mots = s.pl.split(/\s+/).map((w) => w.replace(/[.,!?]/g, ""));
+      expect(mots.filter((w) => w === s.clozeWord), s.id).toHaveLength(1);
+      expect(Exercises.makeCloze(entree(s.id)).answer, s.id).toBe(s.clozeWord);
+    }
+  });
+
+  it("sans clozeWord, masque le mot le plus long et pose un seul trou", () => {
     const ex = Exercises.makeCloze(entree("s-01-1"));
     const attendu = entree("s-01-1")
       .pl.split(/\s+/)

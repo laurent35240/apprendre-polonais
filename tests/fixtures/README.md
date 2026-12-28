@@ -7,9 +7,9 @@ serait abandonnée par `State.validate()` (qui copie par liste blanche) tout en
 faisant échouer le test d'égalité octet. Ce fichier est donc le seul endroit où
 documenter les fixtures.
 
-## `item-ids.json` — 1313 ids
+## `item-ids.json` — 1322 ids
 
-Instantané des ids de `data/lessons.js` (928 vocabulaire + 340 phrases + 45
+Instantané des ids de `data/lessons.js` (928 vocabulaire + 340 phrases + 54
 dialogues), dans l'ordre de déclaration et groupés par leçon. **Ce sont les clés
 de progression en localStorage** : renommer un id efface silencieusement
 l'historique SRS de ce mot chez l'utilisateur. Le test

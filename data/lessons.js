@@ -3613,26 +3613,86 @@ export const POLISH_LESSONS = [
       }
     ],
     vocabulary: [
-      { id: "v-56-opoznienie", pl: "opóźnienie", fr: "le retard", category: "transport" },
-      { id: "v-56-awaria", pl: "awaria", fr: "la panne", category: "transport" },
-      { id: "v-56-przesiadka", pl: "przesiadka", fr: "la correspondance", category: "transport" },
-      { id: "v-56-zgubic-bagaz", pl: "zgubić bagaż", fr: "perdre ses bagages", category: "voyage" },
-      { id: "v-56-odwolac", pl: "odwołać", fr: "annuler", category: "verbe" },
-      { id: "v-56-tory", pl: "tory", fr: "les voies ferrées", category: "transport" },
-      { id: "v-56-peron", pl: "peron", fr: "le quai", category: "transport" },
-      { id: "v-56-dworzec", pl: "dworzec", fr: "la gare", category: "voyage" },
-      { id: "v-56-wagon", pl: "wagon", fr: "le wagon", category: "transport" },
-      { id: "v-56-taksowka", pl: "taksówka", fr: "le taxi", category: "transport" }
+      { id: "v-56-opoznienie", pl: "opóźnienie", fr: "le retard", category: "transport",
+        example: { pl: "Przepraszamy za opóźnienie.", fr: "Nous nous excusons pour le retard. (za + accusatif)" } },
+      { id: "v-56-awaria", pl: "awaria", fr: "la panne", category: "transport",
+        example: { pl: "Mamy awarię prądu.", fr: "Nous avons une panne de courant." } },
+      { id: "v-56-przesiadka", pl: "przesiadka", fr: "la correspondance", category: "transport",
+        example: { pl: "Mam tylko dziesięć minut na przesiadkę.", fr: "Je n'ai que dix minutes pour ma correspondance." } },
+      { id: "v-56-zgubic-bagaz", pl: "zgubić bagaż", fr: "perdre ses bagages", category: "voyage",
+        example: { pl: "Boję się zgubić bagaż.", fr: "J'ai peur de perdre mes bagages." } },
+      { id: "v-56-odwolac", pl: "odwołać", fr: "annuler", category: "verbe",
+        example: { pl: "Musieli odwołać nasz lot.", fr: "Ils ont dû annuler notre vol. (imperfectif : odwoływać)" } },
+      { id: "v-56-tory", pl: "tory", fr: "les voies ferrées", category: "transport",
+        example: { pl: "Nie wolno chodzić po torach.", fr: "Il est interdit de marcher sur les voies." } },
+      { id: "v-56-peron", pl: "peron", fr: "le quai", category: "transport",
+        example: { pl: "Pociąg stoi na drugim peronie.", fr: "Le train est au quai numéro deux." } },
+      { id: "v-56-dworzec", pl: "dworzec", fr: "la gare", category: "voyage",
+        example: { pl: "Czekam na ciebie na dworcu.", fr: "Je t'attends à la gare." } },
+      { id: "v-56-wagon", pl: "wagon", fr: "le wagon", category: "transport",
+        example: { pl: "Nasze miejsca są w ostatnim wagonie.", fr: "Nos places sont dans le dernier wagon." } },
+      { id: "v-56-taksowka", pl: "taksówka", fr: "le taxi", category: "transport",
+        example: { pl: "Weźmy taksówkę, bo już późno.", fr: "Prenons un taxi, il est déjà tard." } }
     ],
     sentences: [
       { id: "s-56-1", pl: "Pociąg przyjechał z dwugodzinnym opóźnieniem.", fr: "Le train est arrivé avec deux heures de retard.", grammarFocus: "g-56-1", clozeWord: "przyjechał",
-        wordBank: ["Pociąg", "przyjechał", "z", "dwugodzinnym", "opóźnieniem"] },
+        wordBank: ["Pociąg", "przyjechał", "z", "dwugodzinnym", "opóźnieniem", "odjechał", "opóźnienie", "przyjechała"] },
       { id: "s-56-2", pl: "Musieliśmy wejść do innego wagonu po awarii.", fr: "Nous avons dû monter dans un autre wagon après une panne.", grammarFocus: "g-56-2", clozeWord: "wejść",
-        wordBank: ["Musieliśmy", "wejść", "do", "innego", "wagonu", "po", "awarii"] },
+        wordBank: ["Musieliśmy", "wejść", "do", "innego", "wagonu", "po", "awarii", "wyjść", "wagon", "innym"] },
       { id: "s-56-3", pl: "Autobus odjechał, zanim zdążyliśmy na przesiadkę.", fr: "Le bus est parti avant que nous n'ayons eu le temps pour la correspondance.", grammarFocus: "g-56-1", clozeWord: "odjechał",
-        wordBank: ["Autobus", "odjechał", "zanim", "zdążyliśmy", "na", "przesiadkę"] },
+        wordBank: ["Autobus", "odjechał", "zanim", "zdążyliśmy", "na", "przesiadkę", "przyjechał", "przesiadka", "zdążyć"] },
       { id: "s-56-4", pl: "Wyszliśmy z dworca i poszliśmy szukać taksówki.", fr: "Nous sommes sortis de la gare et sommes allés chercher un taxi.", grammarFocus: "g-56-2",
-        wordBank: ["Wyszliśmy", "z", "dworca", "i", "poszliśmy", "szukać", "taksówki"] }
+        wordBank: ["Wyszliśmy", "z", "dworca", "i", "poszliśmy", "szukać", "taksówki", "weszliśmy", "dworzec", "taksówkę"] }
+    ],
+    dialogues: [
+      {
+        id: "d-56-1",
+        title: "Une correspondance ratée",
+        lines: [
+          { who: "A", pl: "Przepraszam, czy pociąg do Gdańska już odjechał?", fr: "Excusez-moi, le train pour Gdańsk est-il déjà parti ?" },
+          { who: "B", pl: "Niestety tak, pięć minut temu.", fr: "Malheureusement oui, il y a cinq minutes." },
+          { who: "A", pl: "To przez awarię! Mój pociąg przyjechał z opóźnieniem.", fr: "C'est à cause de la panne ! Mon train est arrivé en retard." },
+          { who: "B", pl: "Następny odjeżdża za godzinę z trzeciego peronu.", fr: "Le prochain part dans une heure du quai numéro trois.",
+            target: true, wordBank: ["Następny", "odjeżdża", "za", "godzinę", "z", "trzeciego", "peronu", "odjechał", "trzecim", "peron", "godzina"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-56-1",
+        title: "Podróż z przygodami",
+        questionLang: "pl",
+        paragraphs: [
+          "W zeszły piątek Marta chciała pojechać z Krakowa do Gdańska. Kupiła bilet przez internet, spakowała małą walizkę i wyszła z domu godzinę wcześniej. Myślała, że wszystko będzie proste. Niestety, tym razem bardzo się myliła.",
+          "Pociąg wyjechał z Krakowa punktualnie, ale po godzinie nagle stanął w polu. Konduktor powiedział, że to awaria i że trzeba poczekać. Pasażerowie rozmawiali, jedli kanapki i patrzyli przez okno na krowy. Po czterdziestu minutach pociąg w końcu ruszył.",
+          "Kiedy Marta dojechała do Warszawy, pociąg do Gdańska już odjechał. Podeszła do kasy i zapytała, co może zrobić. Pani w kasie była bardzo miła: zmieniła jej bilet za darmo i powiedziała, że następny pociąg odjeżdża za dwie godziny z czwartego peronu.",
+          "Marta przeszła przez ulicę i weszła do małej kawiarni. Przy stoliku obok siedział starszy pan, który też czekał na ten sam pociąg. Zaczęli rozmawiać. Okazało się, że pan Jan był kiedyś maszynistą i znał setki historii o pociągach.",
+          "Do Gdańska dojechali dopiero wieczorem, ale podróż minęła bardzo szybko. Marta nie zgubiła bagażu, nie zmarzła i poznała kogoś ciekawego. Teraz mówi, że najlepsze podróże to te z małym opóźnieniem."
+        ],
+        questions: [
+          { id: "rq-56-1-1", question: "Dlaczego pociąg stanął w polu?",
+            options: ["Z powodu awarii", "Z powodu śniegu", "Bo krowa stała na torach"], answer: "Z powodu awarii" },
+          { id: "rq-56-1-2", question: "Co się stało w Warszawie?",
+            options: ["Marta spóźniła się na pociąg do Gdańska", "Marta zgubiła walizkę", "Marta wróciła do Krakowa"], answer: "Marta spóźniła się na pociąg do Gdańska" },
+          { id: "rq-56-1-3", question: "Ile Marta zapłaciła za zmianę biletu?",
+            options: ["Nic", "Czterdzieści złotych", "Tyle, ile za nowy bilet"], answer: "Nic" },
+          { id: "rq-56-1-4", question: "Kim był kiedyś pan Jan?",
+            options: ["Maszynistą", "Konduktorem", "Właścicielem kawiarni"], answer: "Maszynistą" },
+          { id: "rq-56-1-5", question: "Co Marta myśli teraz o tej podróży?",
+            options: ["Że była dobra mimo opóźnienia", "Że była nudna", "Że już nigdy nie pojedzie pociągiem"], answer: "Że była dobra mimo opóźnienia" }
+        ]
+      }
+    ],
+    productions: [
+      { id: "p-56-1", prompt: "Traduis : « Le train est arrivé en retard. »",
+        answers: ["Pociąg przyjechał z opóźnieniem.", "Pociąg przyjechał spóźniony.", "Pociąg się spóźnił.", "Pociąg spóźnił się."],
+        grammarFocus: "g-56-1", hint: "przy- + jechać ; z + instrumental" },
+      { id: "p-56-2", prompt: "Traduis (un homme parle) : « Je suis sorti de la gare. »",
+        answers: ["Wyszedłem z dworca.", "Ja wyszedłem z dworca."],
+        grammarFocus: "g-56-2", hint: "wy- + iść au passé : wyszedłem" },
+      { id: "p-56-3", prompt: "Traduis : « Le bus est déjà parti. »",
+        answers: ["Autobus już odjechał.", "Autobus odjechał już."],
+        grammarFocus: "g-56-1", hint: "od- + jechać" }
     ]
   },
 
@@ -3667,24 +3727,82 @@ export const POLISH_LESSONS = [
       }
     ],
     vocabulary: [
-      { id: "v-57-doswiadczenie", pl: "doświadczenie zawodowe", fr: "l'expérience professionnelle", category: "travail" },
-      { id: "v-57-umiejetnosci", pl: "umiejętności", fr: "les compétences", category: "travail" },
-      { id: "v-57-wyzwanie", pl: "wyzwanie", fr: "le défi", category: "travail" },
-      { id: "v-57-wynagrodzenie", pl: "wynagrodzenie", fr: "le salaire", category: "travail" },
-      { id: "v-57-stanowisko", pl: "stanowisko", fr: "le poste", category: "travail" },
-      { id: "v-57-rozwijac-sie", pl: "rozwijać się", fr: "se développer", category: "verbe" },
-      { id: "v-57-rozmowa-o-prace", pl: "rozmowa o pracę", fr: "l'entretien d'embauche", category: "travail" },
-      { id: "v-57-pracodawca", pl: "pracodawca", fr: "l'employeur", category: "travail" }
+      { id: "v-57-doswiadczenie", pl: "doświadczenie zawodowe", fr: "l'expérience professionnelle", category: "travail",
+        example: { pl: "Mam pięć lat doświadczenia zawodowego.", fr: "J'ai cinq ans d'expérience professionnelle." } },
+      { id: "v-57-umiejetnosci", pl: "umiejętności", fr: "les compétences", category: "travail",
+        example: { pl: "Jakie są pana najważniejsze umiejętności?", fr: "Quelles sont vos principales compétences ?" } },
+      { id: "v-57-wyzwanie", pl: "wyzwanie", fr: "le défi", category: "travail",
+        example: { pl: "Nowa praca to dla mnie wyzwanie.", fr: "Ce nouveau travail est un défi pour moi." } },
+      { id: "v-57-wynagrodzenie", pl: "wynagrodzenie", fr: "le salaire", category: "travail",
+        example: { pl: "Wynagrodzenie zależy od doświadczenia.", fr: "Le salaire dépend de l'expérience." } },
+      { id: "v-57-stanowisko", pl: "stanowisko", fr: "le poste", category: "travail",
+        example: { pl: "Szukam stanowiska w dużej firmie.", fr: "Je cherche un poste dans une grande entreprise." } },
+      { id: "v-57-rozwijac-sie", pl: "rozwijać się", fr: "se développer", category: "verbe",
+        example: { pl: "Chcę się dalej rozwijać.", fr: "Je veux continuer à progresser. (perfectif : rozwinąć się)" } },
+      { id: "v-57-rozmowa-o-prace", pl: "rozmowa o pracę", fr: "l'entretien d'embauche", category: "travail",
+        example: { pl: "Jutro mam rozmowę o pracę.", fr: "Demain, j'ai un entretien d'embauche." } },
+      { id: "v-57-pracodawca", pl: "pracodawca", fr: "l'employeur", category: "travail",
+        example: { pl: "Mój pracodawca jest wymagający.", fr: "Mon employeur est exigeant." } }
     ],
     sentences: [
       { id: "s-57-1", pl: "Gdybym miał więcej doświadczenia, dostałbym to stanowisko.", fr: "Si j'avais plus d'expérience, j'obtiendrais ce poste.", grammarFocus: "g-57-1", clozeWord: "Gdybym",
-        wordBank: ["Gdybym", "miał", "więcej", "doświadczenia", "dostałbym", "to", "stanowisko"] },
+        wordBank: ["Gdybym", "miał", "więcej", "doświadczenia", "dostałbym", "to", "stanowisko", "mam", "dostanę", "gdyby", "doświadczenie"] },
       { id: "s-57-2", pl: "Gdyby zaproponowali lepsze wynagrodzenie, zostałabym dłużej.", fr: "S'ils proposaient un meilleur salaire, je resterais plus longtemps.", grammarFocus: "g-57-1", clozeWord: "Gdyby",
-        wordBank: ["Gdyby", "zaproponowali", "lepsze", "wynagrodzenie", "zostałabym", "dłużej"] },
+        wordBank: ["Gdyby", "zaproponowali", "lepsze", "wynagrodzenie", "zostałabym", "dłużej", "zaproponują", "zostanę", "lepszego"] },
       { id: "s-57-3", pl: "Chciałbym opowiedzieć o moich umiejętnościach i wyzwaniach.", fr: "Je voudrais parler de mes compétences et de mes défis.", grammarFocus: "g-57-2", clozeWord: "Chciałbym",
-        wordBank: ["Chciałbym", "opowiedzieć", "o", "moich", "umiejętnościach", "i", "wyzwaniach"] },
+        wordBank: ["Chciałbym", "opowiedzieć", "o", "moich", "umiejętnościach", "i", "wyzwaniach", "chcę", "umiejętności", "wyzwania"] },
       { id: "s-57-4", pl: "Czy mógłbym zadać pytanie o rozwój w tej firmie?", fr: "Pourrais-je poser une question sur l'évolution dans cette entreprise ?", grammarFocus: "g-57-2",
-        wordBank: ["Czy", "mógłbym", "zadać", "pytanie", "o", "rozwój", "w", "tej", "firmie"] }
+        wordBank: ["Czy", "mógłbym", "zadać", "pytanie", "o", "rozwój", "w", "tej", "firmie", "mogę", "pytania", "tę", "firma"] }
+    ],
+    dialogues: [
+      {
+        id: "d-57-1",
+        title: "L'entretien",
+        lines: [
+          { who: "A", pl: "Dlaczego chciałaby pani u nas pracować?", fr: "Pourquoi voudriez-vous travailler chez nous ?" },
+          { who: "B", pl: "Chciałabym się rozwijać, a państwa firma daje duże możliwości.", fr: "Je voudrais progresser, et votre entreprise offre de grandes possibilités." },
+          { who: "A", pl: "A co by pani zrobiła, gdyby klient był niezadowolony?", fr: "Et que feriez-vous si un client était mécontent ?" },
+          { who: "B", pl: "Gdyby klient był niezadowolony, spokojnie bym go wysłuchała.", fr: "Si un client était mécontent, je l'écouterais calmement.",
+            target: true, wordBank: ["Gdyby", "klient", "był", "niezadowolony", "spokojnie", "bym", "go", "wysłuchała", "jest", "gdybym", "jego", "wysłucham"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-57-1",
+        title: "Pierwsza rozmowa o pracę",
+        questionLang: "pl",
+        paragraphs: [
+          "Tomek skończył studia w czerwcu i od razu zaczął szukać pracy. Wysłał ponad dwadzieścia listów, ale przez miesiąc nikt nie odpowiedział. Już myślał, że nie ma szans, kiedy zadzwoniła do niego pani z małej firmy komputerowej w Poznaniu.",
+          "Przed rozmową Tomek był bardzo zdenerwowany. Jego siostra, która pracuje w dziale kadr, dała mu trzy rady. Po pierwsze, trzeba przeczytać wszystko o firmie. Po drugie, warto przygotować własne pytania. Po trzecie, nie należy kłamać na temat swojego doświadczenia.",
+          "Rozmowa trwała czterdzieści minut. Dyrektorka zapytała, co by zrobił, gdyby nie umiał rozwiązać jakiegoś problemu. Tomek odpowiedział szczerze, że najpierw poszukałby odpowiedzi sam, a potem poprosiłby o pomoc kolegów. Dyrektorka uśmiechnęła się i coś zapisała.",
+          "Na końcu Tomek zapytał, czy mógłby pracować dwa dni w tygodniu z domu. Trochę się bał tego pytania, ale dyrektorka powiedziała, że to żaden problem. Wynagrodzenie nie było wysokie, za to firma płaciła za kursy angielskiego.",
+          "Po tygodniu Tomek dostał to stanowisko. Później dowiedział się, że inni kandydaci mieli większe doświadczenie. Dlaczego więc wybrano jego? Dyrektorka wyjaśniła, że tylko on jeden powiedział: nie wiem, ale chciałbym się nauczyć."
+        ],
+        questions: [
+          { id: "rq-57-1-1", question: "Jak długo Tomek czekał na pierwszą odpowiedź?",
+            options: ["Około miesiąca", "Tydzień", "Pół roku"], answer: "Około miesiąca" },
+          { id: "rq-57-1-2", question: "Jaką radę dała mu siostra?",
+            options: ["Przygotować własne pytania", "Mówić jak najmniej", "Prosić o wysokie wynagrodzenie"], answer: "Przygotować własne pytania" },
+          { id: "rq-57-1-3", question: "Co by zrobił Tomek, gdyby nie umiał rozwiązać problemu?",
+            options: ["Najpierw szukałby odpowiedzi sam", "Od razu zadzwoniłby do dyrektorki", "Zmieniłby pracę"], answer: "Najpierw szukałby odpowiedzi sam" },
+          { id: "rq-57-1-4", question: "O co zapytał na końcu rozmowy?",
+            options: ["O pracę z domu", "O wakacje", "O samochód służbowy"], answer: "O pracę z domu" },
+          { id: "rq-57-1-5", question: "Dlaczego Tomek dostał tę pracę?",
+            options: ["Bo był szczery i chciał się uczyć", "Bo miał największe doświadczenie", "Bo znał dyrektorkę"], answer: "Bo był szczery i chciał się uczyć" }
+        ]
+      }
+    ],
+    productions: [
+      { id: "p-57-1", prompt: "Traduis (un homme parle) : « Si j'avais le temps, j'apprendrais le polonais. »",
+        answers: ["Gdybym miał czas, uczyłbym się polskiego.", "Gdybym miał czas, to uczyłbym się polskiego.", "Gdybym miał czas, uczyłbym się języka polskiego.", "Uczyłbym się polskiego, gdybym miał czas."],
+        grammarFocus: "g-57-1", hint: "gdybym + passé ; uczyć się + génitif" },
+      { id: "p-57-2", prompt: "Demande poliment (un homme parle) : « Pourrais-je poser une question ? »",
+        answers: ["Czy mógłbym zadać pytanie?", "Mógłbym zadać pytanie?", "Czy mógłbym o coś zapytać?", "Czy mógłbym zadać jedno pytanie?"],
+        grammarFocus: "g-57-2", hint: "mógłbym + infinitif" },
+      { id: "p-57-3", prompt: "Traduis (une femme parle) : « Je voudrais travailler dans cette entreprise. »",
+        answers: ["Chciałabym pracować w tej firmie.", "Ja chciałabym pracować w tej firmie."],
+        grammarFocus: "g-57-2", hint: "chciałabym + infinitif ; w + locatif" }
     ]
   },
 
@@ -3719,24 +3837,82 @@ export const POLISH_LESSONS = [
       }
     ],
     vocabulary: [
-      { id: "v-58-odzywianie", pl: "odżywianie", fr: "l'alimentation", category: "zdrowie" },
-      { id: "v-58-stres", pl: "stres", fr: "le stress", category: "zdrowie" },
-      { id: "v-58-badania", pl: "badania", fr: "les examens médicaux", category: "zdrowie" },
-      { id: "v-58-nawyk", pl: "nawyk", fr: "l'habitude", category: "zdrowie" },
-      { id: "v-58-samopoczucie", pl: "samopoczucie", fr: "l'état de bien-être", category: "zdrowie" },
-      { id: "v-58-zapobiegac", pl: "zapobiegać", fr: "prévenir", category: "verbe" },
-      { id: "v-58-sen", pl: "sen", fr: "le sommeil", category: "zdrowie" },
-      { id: "v-58-cel", pl: "cel", fr: "le but / l'objectif", category: "zdrowie" }
+      { id: "v-58-odzywianie", pl: "odżywianie", fr: "l'alimentation", category: "zdrowie",
+        example: { pl: "Zdrowe odżywianie nie musi być drogie.", fr: "Une alimentation saine n'est pas forcément chère." } },
+      { id: "v-58-stres", pl: "stres", fr: "le stress", category: "zdrowie",
+        example: { pl: "Sport pomaga na stres.", fr: "Le sport aide contre le stress." } },
+      { id: "v-58-badania", pl: "badania", fr: "les examens médicaux", category: "zdrowie",
+        example: { pl: "Raz w roku robię badania.", fr: "Je fais des examens médicaux une fois par an." } },
+      { id: "v-58-nawyk", pl: "nawyk", fr: "l'habitude", category: "zdrowie",
+        example: { pl: "To zły nawyk.", fr: "C'est une mauvaise habitude." } },
+      { id: "v-58-samopoczucie", pl: "samopoczucie", fr: "l'état de bien-être", category: "zdrowie",
+        example: { pl: "Spacer poprawia samopoczucie.", fr: "La marche améliore le bien-être." } },
+      { id: "v-58-zapobiegac", pl: "zapobiegać", fr: "prévenir", category: "verbe",
+        example: { pl: "Ruch zapobiega chorobom.", fr: "L'exercice prévient les maladies. (+ datif)" } },
+      { id: "v-58-sen", pl: "sen", fr: "le sommeil", category: "zdrowie",
+        example: { pl: "Sen jest ważniejszy niż telefon.", fr: "Le sommeil est plus important que le téléphone." } },
+      { id: "v-58-cel", pl: "cel", fr: "le but / l'objectif", category: "zdrowie",
+        example: { pl: "Mój cel to biegać dwa razy w tygodniu.", fr: "Mon objectif est de courir deux fois par semaine." } }
     ],
     sentences: [
       { id: "s-58-1", pl: "Trener motywuje mnie, żebym ćwiczył codziennie.", fr: "L'entraîneur me motive pour que je fasse de l'exercice tous les jours.", grammarFocus: "g-58-1", clozeWord: "żebym",
-        wordBank: ["Trener", "motywuje", "mnie", "żebym", "ćwiczył", "codziennie"] },
+        wordBank: ["Trener", "motywuje", "mnie", "żebym", "ćwiczył", "codziennie", "żebyś", "ćwiczę", "mną"] },
       { id: "s-58-2", pl: "Rodzice gotują zdrowo, żebyśmy mieli lepsze nawyki.", fr: "Les parents cuisinent sain pour que nous ayons de meilleures habitudes.", grammarFocus: "g-58-1", clozeWord: "żebyśmy",
-        wordBank: ["Rodzice", "gotują", "zdrowo", "żebyśmy", "mieli", "lepsze", "nawyki"] },
+        wordBank: ["Rodzice", "gotują", "zdrowo", "żebyśmy", "mieli", "lepsze", "nawyki", "żebym", "mamy", "lepszych"] },
       { id: "s-58-3", pl: "Warto spać osiem godzin, żeby zapobiegać stresowi.", fr: "Ça vaut la peine de dormir huit heures pour prévenir le stress.", grammarFocus: "g-58-2", clozeWord: "Warto",
-        wordBank: ["Warto", "spać", "osiem", "godzin", "żeby", "zapobiegać", "stresowi"] },
+        wordBank: ["Warto", "spać", "osiem", "godzin", "żeby", "zapobiegać", "stresowi", "stres", "śpię", "żebym"] },
       { id: "s-58-4", pl: "Powinieneś zrobić badania, jeśli źle się czujesz.", fr: "Tu devrais faire des examens médicaux si tu te sens mal.", grammarFocus: "g-58-2",
-        wordBank: ["Powinieneś", "zrobić", "badania", "jeśli", "źle", "się", "czujesz"] }
+        wordBank: ["Powinieneś", "zrobić", "badania", "jeśli", "źle", "się", "czujesz", "powinnaś", "robić", "czuje"] }
+    ],
+    dialogues: [
+      {
+        id: "d-58-1",
+        title: "Chez le médecin",
+        lines: [
+          { who: "A", pl: "Dzień dobry. Jestem ciągle zmęczony i źle śpię.", fr: "Bonjour. Je suis tout le temps fatigué et je dors mal." },
+          { who: "B", pl: "Ile godzin pan śpi?", fr: "Combien d'heures dormez-vous ?" },
+          { who: "A", pl: "Pięć, czasami sześć. Dużo pracuję.", fr: "Cinq, parfois six. Je travaille beaucoup." },
+          { who: "B", pl: "Powinien pan więcej spać i zrobić badania.", fr: "Vous devriez dormir davantage et faire des examens.",
+            target: true, wordBank: ["Powinien", "pan", "więcej", "spać", "i", "zrobić", "badania", "powinna", "śpi", "dużo", "robi"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-58-1",
+        title: "Małe kroki, duże zmiany",
+        questionLang: "pl",
+        paragraphs: [
+          "Co roku pierwszego stycznia miliony ludzi obiecują sobie, że zmienią swoje życie. Chcą schudnąć, biegać i zdrowo jeść. Niestety, w lutym większość z nich wraca do starych nawyków. Dlaczego tak się dzieje?",
+          "Lekarze mówią, że najczęstszy błąd to zbyt wielki cel. Jeżeli ktoś nigdy nie biegał, nie powinien od razu planować maratonu. Lepiej zacząć od piętnastu minut spaceru dziennie. Mały cel jest nudny, ale możliwy.",
+          "Druga ważna sprawa to sen. Dorosły człowiek powinien spać od siedmiu do dziewięciu godzin. Kiedy śpimy za krótko, jesteśmy głodni, źli i łatwo chorujemy. Warto więc wyłączyć telefon godzinę przed snem, żeby głowa mogła odpocząć.",
+          "Trzecia rada dotyczy jedzenia. Nie trzeba kupować drogich produktów. Wystarczy jeść więcej warzyw, pić wodę zamiast słodkich napojów i gotować w domu przynajmniej trzy razy w tygodniu. Dobrze jest też jeść powoli i bez telewizora.",
+          "Na koniec coś, o czym często zapominamy: inni ludzie. Badania pokazują, że osoby, które ćwiczą z przyjaciółmi, rzadziej rezygnują. Poproś więc sąsiada, żeby poszedł z tobą na spacer. Zrobicie coś dobrego dla zdrowia i przy okazji porozmawiacie."
+        ],
+        questions: [
+          { id: "rq-58-1-1", question: "Co się dzieje w lutym?",
+            options: ["Większość ludzi wraca do starych nawyków", "Ludzie zaczynają biegać", "Wszyscy są zdrowi"], answer: "Większość ludzi wraca do starych nawyków" },
+          { id: "rq-58-1-2", question: "Jaki jest najczęstszy błąd według lekarzy?",
+            options: ["Zbyt wielki cel", "Zbyt długi sen", "Zbyt mało pieniędzy"], answer: "Zbyt wielki cel" },
+          { id: "rq-58-1-3", question: "Co warto zrobić godzinę przed snem?",
+            options: ["Wyłączyć telefon", "Zjeść kolację", "Pójść pobiegać"], answer: "Wyłączyć telefon" },
+          { id: "rq-58-1-4", question: "Co tekst mówi o zdrowym jedzeniu?",
+            options: ["Nie musi być drogie", "Jest bardzo skomplikowane", "Trzeba jeść przed telewizorem"], answer: "Nie musi być drogie" },
+          { id: "rq-58-1-5", question: "Dlaczego dobrze jest ćwiczyć z przyjaciółmi?",
+            options: ["Bo rzadziej rezygnujemy", "Bo wtedy mniej śpimy", "Bo to nic nie kosztuje"], answer: "Bo rzadziej rezygnujemy" }
+        ]
+      }
+    ],
+    productions: [
+      { id: "p-58-1", prompt: "Traduis (à un homme, tutoiement) : « Tu devrais dormir plus. »",
+        answers: ["Powinieneś więcej spać.", "Powinieneś spać więcej.", "Powinieneś dłużej spać.", "Powinieneś spać dłużej."],
+        grammarFocus: "g-58-2", hint: "powinieneś + infinitif" },
+      { id: "p-58-2", prompt: "Traduis : « Ça vaut la peine de boire de l'eau. »",
+        answers: ["Warto pić wodę."],
+        grammarFocus: "g-58-2", hint: "warto + infinitif" },
+      { id: "p-58-3", prompt: "Traduis : « Maman veut que je mange des légumes. » (un homme parle)",
+        answers: ["Mama chce, żebym jadł warzywa.", "Mama chce, żebym ja jadł warzywa.", "Moja mama chce, żebym jadł warzywa."],
+        grammarFocus: "g-58-1", hint: "deux sujets différents : żebym + forme du passé" }
     ]
   },
 
@@ -3771,24 +3947,82 @@ export const POLISH_LESSONS = [
       }
     ],
     vocabulary: [
-      { id: "v-59-rezyser", pl: "reżyser", fr: "le réalisateur", category: "kultura" },
-      { id: "v-59-fabula", pl: "fabuła", fr: "l'intrigue", category: "kultura" },
-      { id: "v-59-gra-aktorska", pl: "gra aktorska", fr: "le jeu d'acteur", category: "kultura" },
-      { id: "v-59-scenariusz", pl: "scenariusz", fr: "le scénario", category: "kultura" },
-      { id: "v-59-warto-zobaczyc", pl: "warto zobaczyć", fr: "ça vaut la peine de voir", category: "kultura" },
-      { id: "v-59-wzruszajacy", pl: "wzruszający", fr: "émouvant", category: "description" },
-      { id: "v-59-recenzja", pl: "recenzja", fr: "la critique (de film)", category: "kultura" },
-      { id: "v-59-nagrodzony", pl: "nagrodzony", fr: "récompensé", category: "description" }
+      { id: "v-59-rezyser", pl: "reżyser", fr: "le réalisateur", category: "kultura",
+        example: { pl: "Ten reżyser jest znany na całym świecie.", fr: "Ce réalisateur est connu dans le monde entier." } },
+      { id: "v-59-fabula", pl: "fabuła", fr: "l'intrigue", category: "kultura",
+        example: { pl: "Fabuła jest prosta, ale ciekawa.", fr: "L'intrigue est simple mais intéressante." } },
+      { id: "v-59-gra-aktorska", pl: "gra aktorska", fr: "le jeu d'acteur", category: "kultura",
+        example: { pl: "Gra aktorska była świetna.", fr: "Le jeu d'acteur était excellent." } },
+      { id: "v-59-scenariusz", pl: "scenariusz", fr: "le scénario", category: "kultura",
+        example: { pl: "Kto napisał scenariusz?", fr: "Qui a écrit le scénario ?" } },
+      { id: "v-59-warto-zobaczyc", pl: "warto zobaczyć", fr: "ça vaut la peine de voir", category: "kultura",
+        example: { pl: "Ten film naprawdę warto zobaczyć.", fr: "Ce film vaut vraiment la peine d'être vu." } },
+      { id: "v-59-wzruszajacy", pl: "wzruszający", fr: "émouvant", category: "description",
+        example: { pl: "To był bardzo wzruszający moment.", fr: "C'était un moment très émouvant." } },
+      { id: "v-59-recenzja", pl: "recenzja", fr: "la critique (de film)", category: "kultura",
+        example: { pl: "Czytam recenzję, zanim kupię bilet.", fr: "Je lis la critique avant d'acheter un billet." } },
+      { id: "v-59-nagrodzony", pl: "nagrodzony", fr: "récompensé", category: "description",
+        example: { pl: "Film został nagrodzony Oscarem.", fr: "Le film a été récompensé par un Oscar. (+ instrumental)" } }
     ],
     sentences: [
       { id: "s-59-1", pl: "Reżyser opowiadał historię miłości, a widzowie zapłakali na koniec.", fr: "Le réalisateur racontait une histoire d'amour, et les spectateurs ont fondu en larmes à la fin.", grammarFocus: "g-59-1",
-        wordBank: ["Reżyser", "opowiadał", "historię", "miłości", "a", "widzowie", "zapłakali", "na", "koniec"] },
+        wordBank: ["Reżyser", "opowiadał", "historię", "miłości", "a", "widzowie", "zapłakali", "na", "koniec", "opowiedział", "miłość", "widzów"] },
       { id: "s-59-2", pl: "Główna aktorka grała świetnie, ale scenarzysta popełnił jeden błąd.", fr: "L'actrice principale jouait très bien, mais le scénariste a fait une erreur.", grammarFocus: "g-59-1", clozeWord: "popełnił",
-        wordBank: ["Główna", "aktorka", "grała", "świetnie", "ale", "scenarzysta", "popełnił", "jeden", "błąd"] },
+        wordBank: ["Główna", "aktorka", "grała", "świetnie", "ale", "scenarzysta", "popełnił", "jeden", "błąd", "grał", "popełniał", "główny"] },
       { id: "s-59-3", pl: "Z jednej strony fabuła była ciekawa, z drugiej strony zakończenie mnie zawiodło.", fr: "D'un côté l'intrigue était intéressante, de l'autre la fin m'a déçu.", grammarFocus: "g-59-2", clozeWord: "drugiej",
-        wordBank: ["Z", "jednej", "strony", "fabuła", "była", "ciekawa", "z", "drugiej", "strony", "zakończenie", "mnie", "zawiodło"] },
+        wordBank: ["Z", "jednej", "strony", "fabuła", "była", "ciekawa", "z", "drugiej", "strony", "zakończenie", "mnie", "zawiodło", "drugą", "byłą", "mi"] },
       { id: "s-59-4", pl: "Według mnie warto zobaczyć ten film, mimo że jest długi.", fr: "Selon moi, ça vaut la peine de voir ce film, bien qu'il soit long.", grammarFocus: "g-59-2", clozeWord: "Według",
-        wordBank: ["Według", "mnie", "warto", "zobaczyć", "ten", "film", "mimo", "że", "jest", "długi"] }
+        wordBank: ["Według", "mnie", "warto", "zobaczyć", "ten", "film", "mimo", "że", "jest", "długi", "mną", "zobaczy", "długo"] }
+    ],
+    dialogues: [
+      {
+        id: "d-59-1",
+        title: "En sortant du cinéma",
+        lines: [
+          { who: "A", pl: "I co, podobał ci się film?", fr: "Alors, le film t'a plu ?" },
+          { who: "B", pl: "Z jednej strony tak, bo aktorzy grali świetnie.", fr: "D'un côté oui, parce que les acteurs jouaient très bien." },
+          { who: "A", pl: "A z drugiej strony?", fr: "Et de l'autre ?" },
+          { who: "B", pl: "Z drugiej strony fabuła była za długa i trochę nudna.", fr: "De l'autre, l'intrigue était trop longue et un peu ennuyeuse.",
+            target: true, wordBank: ["Z", "drugiej", "strony", "fabuła", "była", "za", "długa", "i", "trochę", "nudna", "jednej", "długi", "nudny", "był"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-59-1",
+        title: "Zimna wojna — recenzja",
+        questionLang: "pl",
+        paragraphs: [
+          "„Zimna wojna” to czarno-biały film z dwa tysiące osiemnastego roku. Wyreżyserował go Paweł Pawlikowski, ten sam reżyser, który kilka lat wcześniej dostał Oscara za „Idę”. Film opowiada historię trudnej miłości, która trwa piętnaście lat.",
+          "Akcja zaczyna się po wojnie. Wiktor, pianista, szuka na wsi młodych ludzi do zespołu ludowego. Tam poznaje Zulę, dziewczynę z pięknym głosem i ciemną przeszłością. Zakochują się w sobie, ale żyją w kraju, w którym nie wszystko wolno.",
+          "Wiktor ucieka na Zachód, a Zula zostaje. Później spotykają się jeszcze wiele razy: w Berlinie, w Paryżu, w Jugosławii. Razem nie potrafią żyć, ale osobno też nie. Według mnie właśnie to jest w tym filmie najbardziej wzruszające.",
+          "Z jednej strony film jest krótki, bo trwa tylko półtorej godziny. Z drugiej strony każda scena jest ważna i nic nie jest przypadkowe. Joanna Kulig gra i śpiewa wspaniale. Jedna piosenka ludowa wraca w filmie kilka razy, za każdym razem w innym stylu.",
+          "Czy film ma wady? Niektórzy widzowie mówią, że historia skacze zbyt szybko z roku na rok. Mimo że częściowo się z nimi zgadzam, uważam, że naprawdę warto go zobaczyć. Najlepiej z napisami, żeby posłuchać polskiego języka."
+        ],
+        questions: [
+          { id: "rq-59-1-1", question: "Jaki jest ten film?",
+            options: ["Czarno-biały", "Kolorowy i bardzo długi", "Animowany"], answer: "Czarno-biały" },
+          { id: "rq-59-1-2", question: "Gdzie Wiktor poznaje Zulę?",
+            options: ["Na wsi, kiedy szuka ludzi do zespołu", "W Paryżu, na koncercie", "W Berlinie, w pracy"], answer: "Na wsi, kiedy szuka ludzi do zespołu" },
+          { id: "rq-59-1-3", question: "Co jest najbardziej wzruszające według autora?",
+            options: ["To, że nie umieją żyć ani razem, ani osobno", "Śmierć rodziców Zuli", "Powrót Wiktora do pracy"], answer: "To, że nie umieją żyć ani razem, ani osobno" },
+          { id: "rq-59-1-4", question: "Co wraca w filmie kilka razy?",
+            options: ["Piosenka ludowa", "List od matki", "Stary samochód"], answer: "Piosenka ludowa" },
+          { id: "rq-59-1-5", question: "Co autor myśli o filmie?",
+            options: ["Warto go zobaczyć mimo małych wad", "Jest za długi i nudny", "Lepiej przeczytać książkę"], answer: "Warto go zobaczyć mimo małych wad" }
+        ]
+      }
+    ],
+    productions: [
+      { id: "p-59-1", prompt: "Traduis : « Selon moi, le film était trop long. »",
+        answers: ["Według mnie film był za długi.", "Według mnie ten film był za długi.", "Według mnie film był zbyt długi.", "Według mnie ten film był zbyt długi."],
+        grammarFocus: "g-59-2", hint: "według + génitif du pronom : mnie" },
+      { id: "p-59-2", prompt: "Traduis : « L'actrice jouait très bien. »",
+        answers: ["Aktorka grała bardzo dobrze.", "Aktorka bardzo dobrze grała.", "Aktorka grała świetnie.", "Aktorka świetnie grała."],
+        grammarFocus: "g-59-1", hint: "la trame : l'imperfectif grać" },
+      { id: "p-59-3", prompt: "Traduis : « Ça vaut la peine de voir ce film, bien qu'il soit long. »",
+        answers: ["Warto zobaczyć ten film, mimo że jest długi.", "Warto zobaczyć ten film, chociaż jest długi.", "Ten film warto zobaczyć, mimo że jest długi.", "Ten film warto zobaczyć, chociaż jest długi.", "Warto obejrzeć ten film, mimo że jest długi."],
+        grammarFocus: "g-59-2", hint: "warto + infinitif, puis mimo że" }
     ]
   },
 
@@ -3823,25 +4057,84 @@ export const POLISH_LESSONS = [
       }
     ],
     vocabulary: [
-      { id: "v-62-granica", pl: "granica", fr: "la frontière", category: "géographie" },
-      { id: "v-62-rzeka", pl: "rzeka", fr: "le fleuve, la rivière", category: "géographie" },
-      { id: "v-62-gora", pl: "góra", fr: "la montagne", category: "géographie" },
-      { id: "v-62-wybrzeze", pl: "wybrzeże", fr: "le littoral, la côte", category: "géographie" },
-      { id: "v-62-stolica", pl: "stolica", fr: "la capitale", category: "géographie" },
-      { id: "v-62-region", pl: "region", fr: "la région", category: "géographie" },
-      { id: "v-62-nizina", pl: "nizina", fr: "la plaine", category: "géographie" },
-      { id: "v-62-pojezierze", pl: "pojezierze", fr: "la région des lacs", category: "géographie" },
-      { id: "v-62-gesto-zaludniony", pl: "gęsto zaludniony", fr: "densément peuplé", category: "description" }
+      { id: "v-62-granica", pl: "granica", fr: "la frontière", category: "géographie",
+        example: { pl: "Mieszkamy blisko granicy.", fr: "Nous habitons près de la frontière." } },
+      { id: "v-62-rzeka", pl: "rzeka", fr: "le fleuve, la rivière", category: "géographie",
+        example: { pl: "Ta rzeka płynie przez Kraków.", fr: "Cette rivière traverse Cracovie." } },
+      { id: "v-62-gora", pl: "góra", fr: "la montagne", category: "géographie",
+        example: { pl: "Rysy to najwyższa góra w Polsce.", fr: "Le Rysy est la plus haute montagne de Pologne." } },
+      { id: "v-62-wybrzeze", pl: "wybrzeże", fr: "le littoral, la côte", category: "géographie",
+        example: { pl: "Latem na wybrzeżu jest dużo turystów.", fr: "En été, il y a beaucoup de touristes sur le littoral." } },
+      { id: "v-62-stolica", pl: "stolica", fr: "la capitale", category: "géographie",
+        example: { pl: "Stolicą Polski jest Warszawa.", fr: "La capitale de la Pologne est Varsovie." } },
+      { id: "v-62-region", pl: "region", fr: "la région", category: "géographie",
+        example: { pl: "Każdy region ma swoją kuchnię.", fr: "Chaque région a sa cuisine." } },
+      { id: "v-62-nizina", pl: "nizina", fr: "la plaine", category: "géographie",
+        example: { pl: "Mazowsze to wielka nizina.", fr: "La Mazovie est une grande plaine." } },
+      { id: "v-62-pojezierze", pl: "pojezierze", fr: "la région des lacs", category: "géographie",
+        example: { pl: "Pojezierze Mazurskie jest idealne na żagle.", fr: "La région des lacs de Mazurie est idéale pour la voile." } },
+      { id: "v-62-gesto-zaludniony", pl: "gęsto zaludniony", fr: "densément peuplé", category: "description",
+        example: { pl: "Śląsk jest gęsto zaludniony.", fr: "La Silésie est densément peuplée." } }
     ],
     sentences: [
       { id: "s-62-1", pl: "Wisła jest najdłuższą rzeką w Polsce.", fr: "La Vistule est le plus long fleuve de Pologne.", grammarFocus: "g-62-2",
-        wordBank: ["Wisła", "jest", "najdłuższą", "rzeką", "w", "Polsce"] },
+        wordBank: ["Wisła", "jest", "najdłuższą", "rzeką", "w", "Polsce", "najdłuższa", "rzeka", "dłuższą"] },
       { id: "s-62-2", pl: "Polska graniczy z Niemcami na zachodzie.", fr: "La Pologne est frontalière de l'Allemagne à l'ouest.", grammarFocus: "g-62-1", clozeWord: "Niemcami",
-        wordBank: ["Polska", "graniczy", "z", "Niemcami", "na", "zachodzie"] },
+        wordBank: ["Polska", "graniczy", "z", "Niemcami", "na", "zachodzie", "Niemcy", "Niemiec", "zachód"] },
       { id: "s-62-3", pl: "Tatry są najwyższymi górami w Polsce.", fr: "Les Tatras sont les montagnes les plus hautes de Pologne.", grammarFocus: "g-62-2",
-        wordBank: ["Tatry", "są", "najwyższymi", "górami", "w", "Polsce"] },
+        wordBank: ["Tatry", "są", "najwyższymi", "górami", "w", "Polsce", "najwyższe", "góry", "wysokimi"] },
       { id: "s-62-4", pl: "Na północy kraju leży wybrzeże Bałtyku.", fr: "Dans le nord du pays se trouve le littoral de la Baltique.", grammarFocus: "g-62-1", clozeWord: "północy",
-        wordBank: ["Na", "północy", "kraju", "leży", "wybrzeże", "Bałtyku"] }
+        wordBank: ["Na", "północy", "kraju", "leży", "wybrzeże", "Bałtyku", "północ", "kraj", "Bałtyk"] }
+    ],
+    dialogues: [
+      {
+        id: "d-62-1",
+        title: "Où partir en vacances ?",
+        lines: [
+          { who: "A", pl: "Gdzie jedziesz na wakacje: w góry czy nad morze?", fr: "Où pars-tu en vacances : à la montagne ou à la mer ?" },
+          { who: "B", pl: "Jadę w Tatry, na południe Polski.", fr: "Je vais dans les Tatras, dans le sud de la Pologne." },
+          { who: "A", pl: "Czy to najwyższe góry w Polsce?", fr: "Ce sont les plus hautes montagnes de Pologne ?" },
+          { who: "B", pl: "Tak, i leżą na granicy ze Słowacją.", fr: "Oui, et elles se trouvent à la frontière avec la Slovaquie.",
+            target: true, wordBank: ["Tak", "i", "leżą", "na", "granicy", "ze", "Słowacją", "Słowacja", "granica", "leży", "do"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-62-1",
+        title: "Od gór do morza",
+        questionLang: "pl",
+        paragraphs: [
+          "Polska leży w środkowej Europie i ma siedmiu sąsiadów. Na zachodzie graniczy z Niemcami, na południu z Czechami i Słowacją, na wschodzie z Ukrainą i Białorusią, a na północnym wschodzie z Litwą i Rosją. Na północy kraj kończy się nad Bałtykiem.",
+          "Większość kraju to niziny. Może właśnie dlatego sama nazwa Polski pochodzi od słowa pole. Góry są tylko na południu. Najwyższe z nich to Tatry, a ich najwyższy polski szczyt, Rysy, ma prawie dwa i pół tysiąca metrów.",
+          "Najdłuższa rzeka, Wisła, płynie z południa na północ. Zaczyna się w górach, mija Kraków, Warszawę i Toruń, a potem wpada do morza niedaleko Gdańska. Ma ponad tysiąc kilometrów i często mówi się o niej: królowa polskich rzek.",
+          "Na północnym wschodzie znajdują się Mazury, czyli kraina tysiąca jezior. W rzeczywistości jest ich ponad dwa tysiące. Latem ludzie pływają tam na żaglówkach, łowią ryby i śpią pod namiotem. Zimą jeziora często zamarzają.",
+          "Warto też pojechać na wschód, do Białowieży. To jeden z ostatnich pierwotnych lasów w Europie i dom żubrów. Te wielkie zwierzęta prawie zniknęły sto lat temu, ale dzięki ludziom wróciły do lasu. Dzisiaj są jednym z symboli Polski."
+        ],
+        questions: [
+          { id: "rq-62-1-1", question: "Ilu sąsiadów ma Polska?",
+            options: ["Siedmiu", "Pięciu", "Dziewięciu"], answer: "Siedmiu" },
+          { id: "rq-62-1-2", question: "Od jakiego słowa pochodzi nazwa Polski?",
+            options: ["Od słowa pole", "Od słowa góra", "Od słowa morze"], answer: "Od słowa pole" },
+          { id: "rq-62-1-3", question: "W którym kierunku płynie Wisła?",
+            options: ["Z południa na północ", "Z północy na południe", "Ze wschodu na zachód"], answer: "Z południa na północ" },
+          { id: "rq-62-1-4", question: "Co ludzie robią latem na Mazurach?",
+            options: ["Pływają na żaglówkach", "Jeżdżą na nartach", "Szukają żubrów"], answer: "Pływają na żaglówkach" },
+          { id: "rq-62-1-5", question: "Co się stało z żubrami?",
+            options: ["Prawie zniknęły, ale wróciły", "Zniknęły na zawsze", "Przeniosły się w góry"], answer: "Prawie zniknęły, ale wróciły" }
+        ]
+      }
+    ],
+    productions: [
+      { id: "p-62-1", prompt: "Traduis : « Varsovie est la plus grande ville de Pologne. »",
+        answers: ["Warszawa jest największym miastem w Polsce.", "Warszawa to największe miasto w Polsce.", "Warszawa jest największym miastem Polski.", "Warszawa to największe miasto Polski."],
+        grammarFocus: "g-62-2", hint: "jest + instrumental, ou to + nominatif" },
+      { id: "p-62-2", prompt: "Traduis : « Gdańsk se trouve dans le nord de la Pologne. »",
+        answers: ["Gdańsk leży na północy Polski.", "Gdańsk jest na północy Polski.", "Gdańsk znajduje się na północy Polski."],
+        grammarFocus: "g-62-1", hint: "na + locatif : północ → północy" },
+      { id: "p-62-3", prompt: "Traduis : « La Pologne est frontalière de l'Ukraine. »",
+        answers: ["Polska graniczy z Ukrainą."],
+        grammarFocus: "g-62-1", hint: "graniczyć z + instrumental" }
     ]
   },
 
@@ -3876,25 +4169,84 @@ export const POLISH_LESSONS = [
       }
     ],
     vocabulary: [
-      { id: "v-63-wiek", pl: "wiek", fr: "le siècle", category: "histoire" },
-      { id: "v-63-powstanie", pl: "powstanie", fr: "le soulèvement, l'insurrection", category: "histoire" },
-      { id: "v-63-niepodleglosc", pl: "niepodległość", fr: "l'indépendance", category: "histoire" },
-      { id: "v-63-wojna", pl: "wojna", fr: "la guerre", category: "histoire" },
-      { id: "v-63-mocarstwo", pl: "mocarstwo", fr: "la puissance (état)", category: "histoire" },
-      { id: "v-63-podzielony", pl: "podzielony", fr: "partagé, divisé", category: "description" },
-      { id: "v-63-odzyskac", pl: "odzyskać", fr: "recouvrer, récupérer", category: "histoire" },
-      { id: "v-63-upadek", pl: "upadek", fr: "la chute", category: "histoire" },
-      { id: "v-63-wstapic-do", pl: "wstąpić do", fr: "adhérer à", category: "histoire" }
+      { id: "v-63-wiek", pl: "wiek", fr: "le siècle", category: "histoire",
+        example: { pl: "To było w dziewiętnastym wieku.", fr: "C'était au dix-neuvième siècle." } },
+      { id: "v-63-powstanie", pl: "powstanie", fr: "le soulèvement, l'insurrection", category: "histoire",
+        example: { pl: "Powstanie trwało sześćdziesiąt trzy dni.", fr: "L'insurrection a duré soixante-trois jours." } },
+      { id: "v-63-niepodleglosc", pl: "niepodległość", fr: "l'indépendance", category: "histoire",
+        example: { pl: "Polska odzyskała niepodległość w listopadzie.", fr: "La Pologne a recouvré son indépendance en novembre." } },
+      { id: "v-63-wojna", pl: "wojna", fr: "la guerre", category: "histoire",
+        example: { pl: "Dziadek nie lubi mówić o wojnie.", fr: "Grand-père n'aime pas parler de la guerre." } },
+      { id: "v-63-mocarstwo", pl: "mocarstwo", fr: "la puissance (état)", category: "histoire",
+        example: { pl: "Rosja była wtedy mocarstwem.", fr: "La Russie était alors une puissance." } },
+      { id: "v-63-podzielony", pl: "podzielony", fr: "partagé, divisé", category: "description",
+        example: { pl: "Kraj był podzielony na trzy części.", fr: "Le pays était divisé en trois parties." } },
+      { id: "v-63-odzyskac", pl: "odzyskać", fr: "recouvrer, récupérer", category: "histoire",
+        example: { pl: "Chcę odzyskać moje pieniądze.", fr: "Je veux récupérer mon argent. (+ accusatif)" } },
+      { id: "v-63-upadek", pl: "upadek", fr: "la chute", category: "histoire",
+        example: { pl: "Pamiętam upadek muru w Berlinie.", fr: "Je me souviens de la chute du mur de Berlin." } },
+      { id: "v-63-wstapic-do", pl: "wstąpić do", fr: "adhérer à", category: "histoire",
+        example: { pl: "Mój brat chce wstąpić do wojska.", fr: "Mon frère veut entrer dans l'armée. (+ génitif)" } }
     ],
     sentences: [
       { id: "s-63-1", pl: "Najpierw Polska była podzielona między trzy mocarstwa.", fr: "D'abord, la Pologne a été partagée entre trois puissances.", grammarFocus: "g-63-1", clozeWord: "Najpierw",
-        wordBank: ["Najpierw", "Polska", "była", "podzielona", "między", "trzy", "mocarstwa"] },
+        wordBank: ["Najpierw", "Polska", "była", "podzielona", "między", "trzy", "mocarstwa", "podzielony", "mocarstw", "potem"] },
       { id: "s-63-2", pl: "Potem, po pierwszej wojnie światowej, kraj odzyskał niepodległość.", fr: "Ensuite, après la Première Guerre mondiale, le pays a recouvré son indépendance.", grammarFocus: "g-63-1", clozeWord: "Potem",
-        wordBank: ["Potem", "po", "pierwszej", "wojnie", "światowej", "kraj", "odzyskał", "niepodległość"] },
+        wordBank: ["Potem", "po", "pierwszej", "wojnie", "światowej", "kraj", "odzyskał", "niepodległość", "wojna", "pierwszą", "odzyskała"] },
       { id: "s-63-3", pl: "Podczas drugiej wojny światowej Polska bardzo ucierpiała.", fr: "Pendant la Seconde Guerre mondiale, la Pologne a beaucoup souffert.", grammarFocus: "g-63-2", clozeWord: "Podczas",
-        wordBank: ["Podczas", "drugiej", "wojny", "światowej", "Polska", "bardzo", "ucierpiała"] },
+        wordBank: ["Podczas", "drugiej", "wojny", "światowej", "Polska", "bardzo", "ucierpiała", "druga", "wojna", "ucierpiał"] },
       { id: "s-63-4", pl: "W końcu, po upadku komunizmu, kraj wstąpił do Unii Europejskiej.", fr: "Finalement, après la chute du communisme, le pays a rejoint l'Union européenne.", grammarFocus: "g-63-2", clozeWord: "upadku",
-        wordBank: ["W", "końcu", "po", "upadku", "komunizmu", "kraj", "wstąpił", "do", "Unii", "Europejskiej"] }
+        wordBank: ["W", "końcu", "po", "upadku", "komunizmu", "kraj", "wstąpił", "do", "Unii", "Europejskiej", "upadek", "komunizm", "Unia", "wstąpiła"] }
+    ],
+    dialogues: [
+      {
+        id: "d-63-1",
+        title: "Au musée",
+        lines: [
+          { who: "A", pl: "Od kiedy Polska jest niepodległa?", fr: "Depuis quand la Pologne est-elle indépendante ?" },
+          { who: "B", pl: "Od tysiąc dziewięćset osiemnastego roku.", fr: "Depuis 1918." },
+          { who: "A", pl: "A co było wcześniej?", fr: "Et qu'y avait-il avant ?" },
+          { who: "B", pl: "Przez ponad sto lat Polski nie było na mapie.", fr: "Pendant plus de cent ans, la Pologne n'était pas sur la carte.",
+            target: true, wordBank: ["Przez", "ponad", "sto", "lat", "Polski", "nie", "było", "na", "mapie", "Polska", "była", "mapa", "rok"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-63-1",
+        title: "Tysiąc lat w pięciu minutach",
+        questionLang: "pl",
+        paragraphs: [
+          "Historia Polski zaczyna się w dziesiątym wieku. W dziewięćset sześćdziesiątym szóstym roku książę Mieszko przyjął chrzest i jego kraj wszedł do chrześcijańskiej Europy. Jego syn, Bolesław Chrobry, został pierwszym królem Polski.",
+          "W szesnastym wieku Polska razem z Litwą była jednym z największych państw w Europie. Żyli tam obok siebie Polacy, Litwini, Żydzi, Niemcy i Ukraińcy. Ten okres nazywa się złotym wiekiem. Potem jednak przyszły wojny i kraj był coraz słabszy.",
+          "Pod koniec osiemnastego wieku trzy mocarstwa, czyli Rosja, Prusy i Austria, podzieliły Polskę między siebie. Państwo zniknęło z mapy na sto dwadzieścia trzy lata. Polacy organizowali powstania, ale przede wszystkim dalej mówili, pisali i śpiewali po polsku.",
+          "Po pierwszej wojnie światowej, jedenastego listopada tysiąc dziewięćset osiemnastego roku, kraj odzyskał niepodległość. Wolność trwała tylko dwadzieścia lat. Podczas drugiej wojny światowej zginęło prawie sześć milionów obywateli Polski, a Warszawa została zniszczona.",
+          "Po wojnie w Polsce rządzili komuniści. W latach osiemdziesiątych powstała Solidarność, wielki ruch robotników. W osiemdziesiątym dziewiątym roku odbyły się częściowo wolne wybory i komunizm upadł. Piętnaście lat później Polska wstąpiła do Unii Europejskiej."
+        ],
+        questions: [
+          { id: "rq-63-1-1", question: "Kto był pierwszym królem Polski?",
+            options: ["Bolesław Chrobry", "Mieszko", "Książę Litwy"], answer: "Bolesław Chrobry" },
+          { id: "rq-63-1-2", question: "Który wiek nazywa się złotym?",
+            options: ["Szesnasty", "Dziesiąty", "Osiemnasty"], answer: "Szesnasty" },
+          { id: "rq-63-1-3", question: "Jak długo Polski nie było na mapie?",
+            options: ["Sto dwadzieścia trzy lata", "Dwadzieścia lat", "Trzysta lat"], answer: "Sto dwadzieścia trzy lata" },
+          { id: "rq-63-1-4", question: "Kiedy Polska odzyskała niepodległość?",
+            options: ["Po pierwszej wojnie światowej", "Podczas drugiej wojny światowej", "W osiemnastym wieku"], answer: "Po pierwszej wojnie światowej" },
+          { id: "rq-63-1-5", question: "Czym była Solidarność?",
+            options: ["Wielkim ruchem robotników", "Partią komunistyczną", "Umową z Litwą"], answer: "Wielkim ruchem robotników" }
+        ]
+      }
+    ],
+    productions: [
+      { id: "p-63-1", prompt: "Traduis : « Pendant la guerre, ils habitaient à Varsovie. »",
+        answers: ["Podczas wojny mieszkali w Warszawie.", "Podczas wojny oni mieszkali w Warszawie.", "W czasie wojny mieszkali w Warszawie.", "Mieszkali w Warszawie podczas wojny."],
+        grammarFocus: "g-63-2", hint: "podczas + génitif" },
+      { id: "p-63-2", prompt: "Traduis : « Après la guerre, le pays était pauvre. » (pauvre = biedny)",
+        answers: ["Po wojnie kraj był biedny.", "Kraj był biedny po wojnie."],
+        grammarFocus: "g-63-2", hint: "po + locatif : wojna → wojnie" },
+      { id: "p-63-3", prompt: "Traduis : « Finalement, la Pologne a recouvré son indépendance. »",
+        answers: ["W końcu Polska odzyskała niepodległość.", "Polska w końcu odzyskała niepodległość.", "Wreszcie Polska odzyskała niepodległość."],
+        grammarFocus: "g-63-1", hint: "w końcu, puis odzyskać au féminin" }
     ]
   },
 
@@ -3929,25 +4281,84 @@ export const POLISH_LESSONS = [
       }
     ],
     vocabulary: [
-      { id: "v-64-prezydent", pl: "prezydent", fr: "le président", category: "politique" },
-      { id: "v-64-premier", pl: "premier", fr: "le premier ministre", category: "politique" },
-      { id: "v-64-sejm", pl: "Sejm", fr: "la chambre basse du parlement polonais", category: "politique" },
-      { id: "v-64-wybory", pl: "wybory", fr: "les élections", category: "politique" },
-      { id: "v-64-glosowac", pl: "głosować", fr: "voter", category: "politique" },
-      { id: "v-64-obywatel", pl: "obywatel", fr: "le citoyen", category: "politique" },
-      { id: "v-64-partia", pl: "partia", fr: "le parti (politique)", category: "politique" },
-      { id: "v-64-demokracja", pl: "demokracja", fr: "la démocratie", category: "politique" },
-      { id: "v-64-rzad", pl: "rząd", fr: "le gouvernement", category: "politique" }
+      { id: "v-64-prezydent", pl: "prezydent", fr: "le président", category: "politique",
+        example: { pl: "Prezydent mieszka w Warszawie.", fr: "Le président habite à Varsovie." } },
+      { id: "v-64-premier", pl: "premier", fr: "le premier ministre", category: "politique",
+        example: { pl: "Premier odpowiada na pytania.", fr: "Le premier ministre répond aux questions." } },
+      { id: "v-64-sejm", pl: "Sejm", fr: "la chambre basse du parlement polonais", category: "politique",
+        example: { pl: "Sejm ma czterystu sześćdziesięciu posłów.", fr: "La Diète compte 460 députés." } },
+      { id: "v-64-wybory", pl: "wybory", fr: "les élections", category: "politique",
+        example: { pl: "Wybory są w niedzielę.", fr: "Les élections ont lieu dimanche." } },
+      { id: "v-64-glosowac", pl: "głosować", fr: "voter", category: "politique",
+        example: { pl: "Głosuję na tę partię.", fr: "Je vote pour ce parti. (głosować na + accusatif)" } },
+      { id: "v-64-obywatel", pl: "obywatel", fr: "le citoyen", category: "politique",
+        example: { pl: "Jestem obywatelem Francji.", fr: "Je suis citoyen français." } },
+      { id: "v-64-partia", pl: "partia", fr: "le parti (politique)", category: "politique",
+        example: { pl: "Ta partia ma wielu młodych członków.", fr: "Ce parti a beaucoup de jeunes membres." } },
+      { id: "v-64-demokracja", pl: "demokracja", fr: "la démocratie", category: "politique",
+        example: { pl: "Demokracja wymaga cierpliwości.", fr: "La démocratie demande de la patience." } },
+      { id: "v-64-rzad", pl: "rząd", fr: "le gouvernement", category: "politique",
+        example: { pl: "Rząd zmienił prawo.", fr: "Le gouvernement a modifié la loi." } }
     ],
     sentences: [
       { id: "s-64-1", pl: "Uważam, że każdy obywatel powinien głosować.", fr: "Je pense que chaque citoyen devrait voter.", grammarFocus: "g-64-1", clozeWord: "Uważam",
-        wordBank: ["Uważam", "że", "każdy", "obywatel", "powinien", "głosować"] },
+        wordBank: ["Uważam", "że", "każdy", "obywatel", "powinien", "głosować", "każdego", "powinni", "głosuje"] },
       { id: "s-64-2", pl: "Moim zdaniem wybory są bardzo ważne dla demokracji.", fr: "Selon moi, les élections sont très importantes pour la démocratie.", grammarFocus: "g-64-1", clozeWord: "zdaniem",
-        wordBank: ["Moim", "zdaniem", "wybory", "są", "bardzo", "ważne", "dla", "demokracji"] },
+        wordBank: ["Moim", "zdaniem", "wybory", "są", "bardzo", "ważne", "dla", "demokracji", "zdanie", "ważny", "demokracja"] },
       { id: "s-64-3", pl: "Wielu ludzi głosuje, ponieważ chce mieć wpływ na przyszłość kraju.", fr: "Beaucoup de gens votent parce qu'ils veulent avoir une influence sur l'avenir du pays.", grammarFocus: "g-64-2", clozeWord: "ponieważ",
-        wordBank: ["Wielu", "ludzi", "głosuje", "ponieważ", "chce", "mieć", "wpływ", "na", "przyszłość", "kraju"] },
+        wordBank: ["Wielu", "ludzi", "głosuje", "ponieważ", "chce", "mieć", "wpływ", "na", "przyszłość", "kraju", "głosują", "chcą", "przyszłości"] },
       { id: "s-64-4", pl: "Rząd wprowadza nowe prawo, żeby pomóc obywatelom.", fr: "Le gouvernement introduit une nouvelle loi pour aider les citoyens.", grammarFocus: "g-64-2", clozeWord: "żeby",
-        wordBank: ["Rząd", "wprowadza", "nowe", "prawo", "żeby", "pomóc", "obywatelom"] }
+        wordBank: ["Rząd", "wprowadza", "nowe", "prawo", "żeby", "pomóc", "obywatelom", "nowy", "pomoże", "obywatele"] }
+    ],
+    dialogues: [
+      {
+        id: "d-64-1",
+        title: "Dimanche d'élections",
+        lines: [
+          { who: "A", pl: "Idziesz dzisiaj głosować?", fr: "Tu vas voter aujourd'hui ?" },
+          { who: "B", pl: "Jeszcze nie wiem. Mój głos nic nie zmieni.", fr: "Je ne sais pas encore. Ma voix ne changera rien." },
+          { who: "A", pl: "Moim zdaniem każdy głos jest ważny.", fr: "À mon avis, chaque voix compte." },
+          { who: "B", pl: "Może masz rację. Pójdę, żeby nie żałować.", fr: "Tu as peut-être raison. J'irai, pour ne pas regretter.",
+            target: true, wordBank: ["Może", "masz", "rację", "Pójdę", "żeby", "nie", "żałować", "racja", "żebym", "idę", "mam"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-64-1",
+        title: "Jak działa polska demokracja",
+        questionLang: "pl",
+        paragraphs: [
+          "Polska jest republiką. Na czele państwa stoi prezydent, którego obywatele wybierają co pięć lat. Jedna osoba może być prezydentem najwyżej dwa razy. Prezydent reprezentuje kraj za granicą i podpisuje ustawy, ale na co dzień krajem rządzi ktoś inny.",
+          "Tym kimś jest premier, czyli szef rządu. Razem z ministrami decyduje o szkołach, szpitalach, drogach i podatkach. Zazwyczaj premierem zostaje polityk z partii, która wygrała wybory do parlamentu, albo ktoś, kogo popiera kilka partii razem.",
+          "Parlament ma dwie części: Sejm i Senat. W Sejmie zasiada czterystu sześćdziesięciu posłów, a w Senacie stu senatorów. Posłowie dyskutują, kłócą się i głosują nad nowymi ustawami. Obrady można oglądać w internecie i czasami są ciekawsze niż serial.",
+          "Głosować może każdy obywatel, który skończył osiemnaście lat. Wybory zawsze odbywają się w dzień wolny od pracy, najczęściej w niedzielę. W wielu małych miejscowościach lokal wyborczy jest w szkole, więc dzieci często wiedzą lepiej niż dorośli, gdzie trzeba iść.",
+          "Od północy z piątku na sobotę aż do końca głosowania obowiązuje cisza wyborcza. W tym czasie nie wolno publikować sondaży ani namawiać innych do głosowania na konkretną osobę. Niektórzy mówią żartem, że to najspokojniejsze godziny w całym roku."
+        ],
+        questions: [
+          { id: "rq-64-1-1", question: "Co ile lat Polacy wybierają prezydenta?",
+            options: ["Co pięć lat", "Co cztery lata", "Co siedem lat"], answer: "Co pięć lat" },
+          { id: "rq-64-1-2", question: "Kto rządzi krajem na co dzień?",
+            options: ["Premier i ministrowie", "Prezydent", "Senat"], answer: "Premier i ministrowie" },
+          { id: "rq-64-1-3", question: "Ilu posłów jest w Sejmie?",
+            options: ["Czterystu sześćdziesięciu", "Stu", "Pięciuset"], answer: "Czterystu sześćdziesięciu" },
+          { id: "rq-64-1-4", question: "Kto może głosować?",
+            options: ["Obywatel, który skończył osiemnaście lat", "Każdy, kto mieszka w Polsce", "Tylko członkowie partii"], answer: "Obywatel, który skończył osiemnaście lat" },
+          { id: "rq-64-1-5", question: "Czego nie wolno robić podczas ciszy wyborczej?",
+            options: ["Publikować sondaży", "Rozmawiać w domu", "Oglądać telewizji"], answer: "Publikować sondaży" }
+        ]
+      }
+    ],
+    productions: [
+      { id: "p-64-1", prompt: "Traduis : « Je pense que les élections sont importantes. »",
+        answers: ["Uważam, że wybory są ważne.", "Myślę, że wybory są ważne.", "Sądzę, że wybory są ważne."],
+        grammarFocus: "g-64-1", hint: "uważam, że…" },
+      { id: "p-64-2", prompt: "Traduis : « Je vote parce que je veux aider le pays. »",
+        answers: ["Głosuję, ponieważ chcę pomóc krajowi.", "Głosuję, bo chcę pomóc krajowi.", "Głosuję, ponieważ chcę pomagać krajowi.", "Głosuję, bo chcę pomagać krajowi."],
+        grammarFocus: "g-64-2", hint: "ponieważ ; pomóc + datif : krajowi" },
+      { id: "p-64-3", prompt: "Traduis : « Selon moi, le président a raison. »",
+        answers: ["Moim zdaniem prezydent ma rację.", "Według mnie prezydent ma rację."],
+        grammarFocus: "g-64-1", hint: "moim zdaniem ; mieć rację" }
     ]
   },
 
@@ -3982,24 +4393,82 @@ export const POLISH_LESSONS = [
       }
     ],
     vocabulary: [
-      { id: "v-65-wigilia", pl: "Wigilia", fr: "le réveillon de Noël", category: "religion" },
-      { id: "v-65-wielkanoc", pl: "Wielkanoc", fr: "Pâques", category: "religion" },
-      { id: "v-65-boze-narodzenie", pl: "Boże Narodzenie", fr: "Noël", category: "religion" },
-      { id: "v-65-kosciol", pl: "kościół", fr: "l'église", category: "religion" },
-      { id: "v-65-tradycja", pl: "tradycja", fr: "la tradition", category: "religion" },
-      { id: "v-65-oplatek", pl: "opłatek", fr: "le pain azyme partagé à Noël", category: "religion" },
-      { id: "v-65-wierzacy", pl: "wierzący", fr: "croyant", category: "description" },
-      { id: "v-65-obchodzic", pl: "obchodzić", fr: "célébrer (une fête)", category: "religion" }
+      { id: "v-65-wigilia", pl: "Wigilia", fr: "le réveillon de Noël", category: "religion",
+        example: { pl: "W Wigilię jemy barszcz i karpia.", fr: "Au réveillon, nous mangeons du bortsch et de la carpe." } },
+      { id: "v-65-wielkanoc", pl: "Wielkanoc", fr: "Pâques", category: "religion",
+        example: { pl: "Na Wielkanoc malujemy jajka.", fr: "À Pâques, nous peignons des œufs." } },
+      { id: "v-65-boze-narodzenie", pl: "Boże Narodzenie", fr: "Noël", category: "religion",
+        example: { pl: "Boże Narodzenie spędzamy u rodziców.", fr: "Nous passons Noël chez mes parents." } },
+      { id: "v-65-kosciol", pl: "kościół", fr: "l'église", category: "religion",
+        example: { pl: "Ten kościół ma pięćset lat.", fr: "Cette église a cinq cents ans." } },
+      { id: "v-65-tradycja", pl: "tradycja", fr: "la tradition", category: "religion",
+        example: { pl: "To stara rodzinna tradycja.", fr: "C'est une vieille tradition familiale." } },
+      { id: "v-65-oplatek", pl: "opłatek", fr: "le pain azyme partagé à Noël", category: "religion",
+        example: { pl: "Dzielimy się opłatkiem.", fr: "Nous partageons le pain azyme. (dzielić się + instrumental)" } },
+      { id: "v-65-wierzacy", pl: "wierzący", fr: "croyant", category: "description",
+        example: { pl: "Moja babcia jest bardzo wierząca.", fr: "Ma grand-mère est très croyante." } },
+      { id: "v-65-obchodzic", pl: "obchodzić", fr: "célébrer (une fête)", category: "religion",
+        example: { pl: "Obchodzimy dzisiaj urodziny mamy.", fr: "Nous fêtons aujourd'hui l'anniversaire de maman." } }
     ],
     sentences: [
       { id: "s-65-1", pl: "Polacy obchodzą Wigilię dwudziestego czwartego grudnia.", fr: "Les Polonais célèbrent le réveillon de Noël le 24 décembre.", grammarFocus: "g-65-1", clozeWord: "Wigilię",
-        wordBank: ["Polacy", "obchodzą", "Wigilię", "dwudziestego", "czwartego", "grudnia"] },
+        wordBank: ["Polacy", "obchodzą", "Wigilię", "dwudziestego", "czwartego", "grudnia", "Wigilia", "dwudziesty", "czwarty", "grudzień"] },
       { id: "s-65-2", pl: "Życzymy sobie wesołych świąt i zdrowia.", fr: "Nous nous souhaitons un joyeux Noël et la santé.", grammarFocus: "g-65-1",
-        wordBank: ["Życzymy", "sobie", "wesołych", "świąt", "i", "zdrowia"] },
+        wordBank: ["Życzymy", "sobie", "wesołych", "świąt", "i", "zdrowia", "wesołe", "święta", "zdrowie"] },
       { id: "s-65-3", pl: "Mimo że nie wszyscy są wierzący, wielu obchodzi te święta jako tradycję rodzinną.", fr: "Bien que tout le monde ne soit pas croyant, beaucoup célèbrent ces fêtes comme une tradition familiale.", grammarFocus: "g-65-2", clozeWord: "Mimo",
-        wordBank: ["Mimo", "że", "nie", "wszyscy", "są", "wierzący", "wielu", "obchodzi", "te", "święta", "jako", "tradycję", "rodzinną"] },
+        wordBank: ["Mimo", "że", "nie", "wszyscy", "są", "wierzący", "wielu", "obchodzi", "te", "święta", "jako", "tradycję", "rodzinną", "obchodzą", "rodzinna", "wierzących"] },
       { id: "s-65-4", pl: "Niezależnie od wiary, Wigilia jest ważna dla wielu polskich rodzin.", fr: "Indépendamment de la croyance, le réveillon de Noël est important pour de nombreuses familles polonaises.", grammarFocus: "g-65-2", clozeWord: "wiary",
-        wordBank: ["Niezależnie", "od", "wiary", "Wigilia", "jest", "ważna", "dla", "wielu", "polskich", "rodzin"] }
+        wordBank: ["Niezależnie", "od", "wiary", "Wigilia", "jest", "ważna", "dla", "wielu", "polskich", "rodzin", "wiara", "rodziny", "ważny"] }
+    ],
+    dialogues: [
+      {
+        id: "d-65-1",
+        title: "Une assiette en plus",
+        lines: [
+          { who: "A", pl: "Dlaczego na stole jest jeden talerz więcej?", fr: "Pourquoi y a-t-il une assiette de plus sur la table ?" },
+          { who: "B", pl: "To dla niespodziewanego gościa. Taka tradycja.", fr: "C'est pour l'invité inattendu. C'est la tradition." },
+          { who: "A", pl: "A co robimy najpierw?", fr: "Et que fait-on en premier ?" },
+          { who: "B", pl: "Najpierw dzielimy się opłatkiem i składamy sobie życzenia.", fr: "D'abord, on partage le pain azyme et on échange des vœux.",
+            target: true, wordBank: ["Najpierw", "dzielimy", "się", "opłatkiem", "i", "składamy", "sobie", "życzenia", "opłatek", "dzielę", "życzeń", "siebie"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-65-1",
+        title: "Wigilia u państwa Kowalskich",
+        questionLang: "pl",
+        paragraphs: [
+          "Dwudziestego czwartego grudnia w domu państwa Kowalskich nikt nie siedzi bezczynnie. Pani Ewa gotuje barszcz, jej mąż Piotr smaży karpia, a dzieci ubierają choinkę. Cały dom pachnie grzybami, piernikiem i lasem.",
+          "Kolacja zaczyna się dopiero wtedy, gdy na niebie pojawi się pierwsza gwiazda. Dzieci stoją przy oknie i pilnują, żeby jej nie przegapić. Na stole leży biały obrus, a pod nim trochę siana. Zawsze jest też jeden talerz więcej, dla niespodziewanego gościa.",
+          "Najpierw wszyscy dzielą się opłatkiem i składają sobie życzenia. To najbardziej wzruszająca chwila wieczoru, bo trzeba powiedzieć coś miłego każdemu, nawet bratu, z którym człowiek się wczoraj pokłócił. Dopiero potem można usiąść do stołu.",
+          "Według tradycji powinno być dwanaście potraw i żadna nie może być z mięsa. Są więc pierogi z kapustą, ryby, zupa grzybowa i kompot z suszonych owoców. Dziadek co roku mówi, że trzeba spróbować wszystkiego, żeby mieć szczęście.",
+          "W tym roku przy pustym talerzu naprawdę ktoś usiadł. Był to Amir, kolega Piotra z pracy, który nie jest chrześcijaninem i nie miał z kim spędzić wieczoru. Nie znał kolęd, ale nauczył dzieci piosenki ze swojego kraju. Wszyscy zgodzili się, że to była najlepsza Wigilia od lat."
+        ],
+        questions: [
+          { id: "rq-65-1-1", question: "Kiedy zaczyna się kolacja?",
+            options: ["Kiedy pojawi się pierwsza gwiazda", "Dokładnie o osiemnastej", "Kiedy przyjdzie dziadek"], answer: "Kiedy pojawi się pierwsza gwiazda" },
+          { id: "rq-65-1-2", question: "Dla kogo jest dodatkowy talerz?",
+            options: ["Dla niespodziewanego gościa", "Dla psa", "Dla najmłodszego dziecka"], answer: "Dla niespodziewanego gościa" },
+          { id: "rq-65-1-3", question: "Co robi się przed kolacją?",
+            options: ["Dzieli się opłatkiem", "Otwiera się prezenty", "Idzie się na spacer"], answer: "Dzieli się opłatkiem" },
+          { id: "rq-65-1-4", question: "Czego nie ma na wigilijnym stole?",
+            options: ["Mięsa", "Ryb", "Pierogów"], answer: "Mięsa" },
+          { id: "rq-65-1-5", question: "Kim jest Amir?",
+            options: ["Kolegą Piotra z pracy", "Bratem Ewy", "Sąsiadem dziadka"], answer: "Kolegą Piotra z pracy" }
+        ]
+      }
+    ],
+    productions: [
+      { id: "p-65-1", prompt: "Traduis : « Nous célébrons Noël en famille. » (en famille = z rodziną)",
+        answers: ["Obchodzimy Boże Narodzenie z rodziną.", "My obchodzimy Boże Narodzenie z rodziną.", "Boże Narodzenie obchodzimy z rodziną.", "Z rodziną obchodzimy Boże Narodzenie."],
+        grammarFocus: "g-65-1", hint: "obchodzić + accusatif" },
+      { id: "p-65-2", prompt: "Traduis (à un ami) : « Je te souhaite la santé. »",
+        answers: ["Życzę ci zdrowia.", "Zdrowia ci życzę."],
+        grammarFocus: "g-65-1", hint: "życzyć + datif + génitif" },
+      { id: "p-65-3", prompt: "Traduis (un homme parle) : « Bien que je ne sois pas croyant, j'aime le réveillon. »",
+        answers: ["Mimo że nie jestem wierzący, lubię Wigilię.", "Chociaż nie jestem wierzący, lubię Wigilię.", "Lubię Wigilię, mimo że nie jestem wierzący.", "Lubię Wigilię, chociaż nie jestem wierzący."],
+        grammarFocus: "g-65-2", hint: "mimo że + indicatif" }
     ]
   },
 
@@ -4034,25 +4503,84 @@ export const POLISH_LESSONS = [
       }
     ],
     vocabulary: [
-      { id: "v-60-zanieczyszczenie", pl: "zanieczyszczenie", fr: "la pollution", category: "ekologia" },
-      { id: "v-60-srodowisko", pl: "środowisko", fr: "l'environnement", category: "ekologia" },
-      { id: "v-60-ochrona", pl: "ochrona", fr: "la protection", category: "ekologia" },
-      { id: "v-60-odpady", pl: "odpady", fr: "les déchets", category: "ekologia" },
-      { id: "v-60-odnawialny", pl: "odnawialny", fr: "renouvelable", category: "description" },
-      { id: "v-60-smog", pl: "smog", fr: "le smog", category: "ekologia" },
-      { id: "v-60-recykling", pl: "recykling", fr: "le recyclage", category: "ekologia" },
-      { id: "v-60-fabryka", pl: "fabryka", fr: "l'usine", category: "ekologia" },
-      { id: "v-60-mieszkaniec", pl: "mieszkaniec", fr: "l'habitant", category: "ekologia" }
+      { id: "v-60-zanieczyszczenie", pl: "zanieczyszczenie", fr: "la pollution", category: "ekologia",
+        example: { pl: "Zanieczyszczenie powietrza jest największe zimą.", fr: "La pollution de l'air est la plus forte en hiver." } },
+      { id: "v-60-srodowisko", pl: "środowisko", fr: "l'environnement", category: "ekologia",
+        example: { pl: "Dbamy o środowisko.", fr: "Nous prenons soin de l'environnement. (dbać o + accusatif)" } },
+      { id: "v-60-ochrona", pl: "ochrona", fr: "la protection", category: "ekologia",
+        example: { pl: "Ochrona lasów jest konieczna.", fr: "La protection des forêts est nécessaire." } },
+      { id: "v-60-odpady", pl: "odpady", fr: "les déchets", category: "ekologia",
+        example: { pl: "Segregujemy odpady.", fr: "Nous trions les déchets." } },
+      { id: "v-60-odnawialny", pl: "odnawialny", fr: "renouvelable", category: "description",
+        example: { pl: "Wiatr to odnawialne źródło energii.", fr: "Le vent est une source d'énergie renouvelable." } },
+      { id: "v-60-smog", pl: "smog", fr: "le smog", category: "ekologia",
+        example: { pl: "Dzisiaj jest duży smog, zostańmy w domu.", fr: "Il y a beaucoup de smog aujourd'hui, restons à la maison." } },
+      { id: "v-60-recykling", pl: "recykling", fr: "le recyclage", category: "ekologia",
+        example: { pl: "Szkło nadaje się do recyklingu.", fr: "Le verre est recyclable." } },
+      { id: "v-60-fabryka", pl: "fabryka", fr: "l'usine", category: "ekologia",
+        example: { pl: "Mój dziadek pracował w fabryce.", fr: "Mon grand-père travaillait à l'usine." } },
+      { id: "v-60-mieszkaniec", pl: "mieszkaniec", fr: "l'habitant", category: "ekologia",
+        example: { pl: "Każdy mieszkaniec może przyjść na zebranie.", fr: "Chaque habitant peut venir à la réunion." } }
     ],
     sentences: [
       { id: "s-60-1", pl: "W naszym mieście jest coraz mniej problemów ze smogiem.", fr: "Dans notre ville, il y a de moins en moins de problèmes de smog.", grammarFocus: "g-60-1",
-        wordBank: ["W", "naszym", "mieście", "jest", "coraz", "mniej", "problemów", "ze", "smogiem"] },
+        wordBank: ["W", "naszym", "mieście", "jest", "coraz", "mniej", "problemów", "ze", "smogiem", "problemy", "nasze", "mniejszy"] },
       { id: "s-60-2", pl: "Miasto zamknęło kilka starych fabryk.", fr: "La ville a fermé plusieurs vieilles usines.", grammarFocus: "g-60-1", clozeWord: "fabryk",
-        wordBank: ["Miasto", "zamknęło", "kilka", "starych", "fabryk"] },
+        wordBank: ["Miasto", "zamknęło", "kilka", "starych", "fabryk", "fabryki", "stare", "zamknął"] },
       { id: "s-60-3", pl: "Brak recyklingu szkodzi środowisku.", fr: "L'absence de recyclage nuit à l'environnement.", grammarFocus: "g-60-2",
-        wordBank: ["Brak", "recyklingu", "szkodzi", "środowisku"] },
+        wordBank: ["Brak", "recyklingu", "szkodzi", "środowisku", "recykling", "środowisko", "szkodzą"] },
       { id: "s-60-4", pl: "Większość mieszkańców popiera ochronę środowiska.", fr: "La majorité des habitants soutient la protection de l'environnement.", grammarFocus: "g-60-2",
-        wordBank: ["Większość", "mieszkańców", "popiera", "ochronę", "środowiska"] }
+        wordBank: ["Większość", "mieszkańców", "popiera", "ochronę", "środowiska", "mieszkańcy", "popierają", "ochrona"] }
+    ],
+    dialogues: [
+      {
+        id: "d-60-1",
+        title: "Trier ses déchets",
+        lines: [
+          { who: "A", pl: "Gdzie mam wyrzucić te butelki?", fr: "Où dois-je jeter ces bouteilles ?" },
+          { who: "B", pl: "Plastikowe do żółtego pojemnika, a szklane do zielonego.", fr: "Celles en plastique dans le bac jaune, celles en verre dans le vert." },
+          { who: "A", pl: "Tyle pojemników! Czy to coś daje?", fr: "Tous ces bacs ! Est-ce que ça sert à quelque chose ?" },
+          { who: "B", pl: "Tak, dzięki temu mamy dużo mniej odpadów.", fr: "Oui, grâce à cela nous avons beaucoup moins de déchets.",
+            target: true, wordBank: ["Tak", "dzięki", "temu", "mamy", "dużo", "mniej", "odpadów", "odpady", "mały", "tego", "ma"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-60-1",
+        title: "Miasto, które zaczęło oddychać",
+        questionLang: "pl",
+        paragraphs: [
+          "Jeszcze niedawno zimowe wieczory w Krakowie miały szary kolor i zapach dymu. Tysiące mieszkańców ogrzewało domy węglem albo drewnem, a góry wokół miasta zatrzymywały zanieczyszczone powietrze. Były dni, kiedy lekarze radzili, żeby dzieci nie wychodziły na dwór.",
+          "Grupa mieszkańców postanowiła to zmienić. Organizowali spotkania, pisali listy do polityków i zakładali maski pomnikom, żeby zwrócić uwagę na problem. Na początku niewielu ludzi wierzyło, że to coś da. Z czasem jednak popierało ich coraz więcej osób.",
+          "W dwa tysiące dziewiętnastym roku Kraków jako pierwsze miasto w Polsce zakazał palenia węglem i drewnem. Miasto pomogło mieszkańcom kupić nowe, czystsze piece. Kosztowało to dużo pieniędzy, ale liczba dni ze smogiem wyraźnie spadła.",
+          "Problem nie zniknął jednak całkowicie. Wiatr przynosi dym z sąsiednich miejscowości, w których nadal są stare piece. Do tego dochodzą samochody. Dlatego kolejne plany dotyczą nowych linii tramwajowych, ścieżek rowerowych i większej liczby drzew w centrum.",
+          "Co z tego wynika? Większość wielkich zmian zaczyna się od kilku osób, które mają dość. Brak pieniędzy, czasu czy odwagi to częsta wymówka, ale mieszkańcy Krakowa pokazali, że warto próbować. Dzisiaj coraz więcej miast korzysta z ich doświadczeń."
+        ],
+        questions: [
+          { id: "rq-60-1-1", question: "Dlaczego w Krakowie był duży smog?",
+            options: ["Ludzie palili węglem, a góry zatrzymywały dym", "Było tam za dużo fabryk samochodów", "Bo zimą padał śnieg"], answer: "Ludzie palili węglem, a góry zatrzymywały dym" },
+          { id: "rq-60-1-2", question: "Co zrobili mieszkańcy, żeby zwrócić uwagę na problem?",
+            options: ["Zakładali maski pomnikom", "Zamknęli szkoły", "Wyjechali z miasta"], answer: "Zakładali maski pomnikom" },
+          { id: "rq-60-1-3", question: "Co zmieniło się w dwa tysiące dziewiętnastym roku?",
+            options: ["Zakazano palenia węglem i drewnem", "Zakazano samochodów", "Zbudowano nową fabrykę"], answer: "Zakazano palenia węglem i drewnem" },
+          { id: "rq-60-1-4", question: "Skąd nadal przychodzi dym?",
+            options: ["Z sąsiednich miejscowości", "Z portu", "Z lasu"], answer: "Z sąsiednich miejscowości" },
+          { id: "rq-60-1-5", question: "Jaka jest główna myśl tekstu?",
+            options: ["Kilka osób może zacząć wielką zmianę", "Smogu nie da się pokonać", "Tylko politycy mogą coś zmienić"], answer: "Kilka osób może zacząć wielką zmianę" }
+        ]
+      }
+    ],
+    productions: [
+      { id: "p-60-1", prompt: "Traduis : « Il y a peu d'usines ici. »",
+        answers: ["Tutaj jest mało fabryk.", "Tu jest mało fabryk.", "Jest tu mało fabryk.", "Jest tutaj mało fabryk.", "Mało jest tu fabryk."],
+        grammarFocus: "g-60-1", hint: "mało + génitif pluriel : désinence zéro" },
+      { id: "p-60-2", prompt: "Traduis : « Nous avons beaucoup de problèmes. »",
+        answers: ["Mamy dużo problemów.", "My mamy dużo problemów.", "Mamy wiele problemów."],
+        grammarFocus: "g-60-1", hint: "dużo + génitif pluriel : -ów" },
+      { id: "p-60-3", prompt: "Traduis : « La majorité des habitants trie les déchets. » (trier = segregować)",
+        answers: ["Większość mieszkańców segreguje odpady.", "Większość mieszkańców segreguje śmieci."],
+        grammarFocus: "g-60-2", hint: "większość + génitif pluriel, verbe au singulier" }
     ]
   },
 

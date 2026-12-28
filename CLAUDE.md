@@ -78,18 +78,15 @@ vert d'anti-aliasing, encore visible sur `zubr-head.png`).
 `State.todayStr()` utilise l'heure locale et la CI tourne en UTC.
 
 `tests/data-invariants.test.js` vérifie ce que TypeScript ne peut pas exprimer
-(unicité des 1313 ids, « exactement une ligne `target` » par dialogue,
+(unicité des 1322 ids, « exactement une ligne `target` » par dialogue,
 `wordBank ⊇ mots(pl)`, clés étrangères `grammarFocus`, `answer ∈ options` des
 lectures…). Il n'y a **aucun `it.skip`** : tout ce qui est écrit doit passer.
 
-Un seul de ses invariants est **volontairement borné à `order >= 71`** — « au
-moins 3 distracteurs par exercice à tuiles » et « dialogue + lecture longue +
-3 productions par leçon ». Les 36 phrases des orders 62 à 70 n'ont aucun
-distracteur, et les corriger rétroactivement changerait un contenu déjà appris :
-la borne fixe le standard pour la suite sans réécrire le passé. La descendre est
-la bonne manœuvre le jour où ce bloc est enrichi.
+Un de ses invariants est **borné à `order >= 62`** : « au moins 3 distracteurs
+par exercice à tuiles » et « dialogue + lecture longue + 3 productions par
+leçon ». C'est le début des leçons B1/B2 (sentier du monde).
 
-`tests/fixtures/item-ids.json` fige les 1313 ids. Ce sont les **clés SRS en
+`tests/fixtures/item-ids.json` fige les 1322 ids. Ce sont les **clés SRS en
 localStorage** : renommer un id efface la progression de l'utilisateur sur ce
 mot, et ce fichier rend l'accident visible en revue.
 
@@ -352,7 +349,7 @@ existantes l'imposent — ne pas essayer de les contourner :
    (`TRAIL_SIZE`) : une leçon insérée décale tous les sentiers suivants et
    désynchronise les libellés du tableau `TRAILS`.
 2. `tests/data-invariants.test.js` verrouille « 85 leçons », « `order` est
-   exactement [1..85] » et « 1313 item-ids, aucun renommé ».
+   exactement [1..85] » et « 1322 item-ids, aucun renommé ».
 3. `State.ensureLessonStatuses()` est une chaîne de déverrouillage **linéaire** :
    une histoire dedans bloquerait le sentier suivant.
 
@@ -425,7 +422,7 @@ d'écran annonce ainsi « qui parle » avant « ce qu'il dit ».
 
 Invariants de contenu dans `tests/stories.test.js` : `answers ⊆ options`,
 `wordBank ⊇ mots(pl)`, `answer ∈ options` + marqueur `_____`, ids **disjoints**
-des 1313 item-ids (ils cohabitent dans la même map `localStorage`), et un test de
+des 1322 item-ids (ils cohabitent dans la même map `localStorage`), et un test de
 bout en bout qui vérifie que la bonne réponse de chaque épreuve est bien acceptée
 par `Exercises.check`.
 
@@ -442,7 +439,7 @@ dès que le mot visé par `grammarFocus` n'est pas le plus long ; il doit appara
 **exactement une fois** dans `pl`, casse et diacritiques compris (testé).
 
 Les distracteurs sont le seul levier de difficulté de cet exercice : sans eux, le
-`build` n'est qu'une remise en ordre. Depuis l'`order` 71 le standard est de **3
+`build` n'est qu'une remise en ordre. Depuis l'`order` 62 le standard est de **3
 à 4 pièges grammaticaux** par phrase (mauvais cas, mauvais aspect, accord de
 genre ou de nombre, forme verbale concurrente, préposition concurrente), et un
 test le vérifie. Quatre contraintes à respecter, toutes verrouillées :
@@ -472,7 +469,7 @@ strictement l'une des `options` (verrouillé par `data-invariants`).
 
 - `questionLang` gouverne la langue de la **question et des options** (le passage
   est toujours en polonais). Absent = `"fr"`, la forme des 3 lectures
-  historiques ; `"pl"` est le régime B1/B2 du sentier 14, où la question fait
+  historiques ; `"pl"` est le régime B1/B2, où la question fait
   elle aussi partie de l'épreuve. Il alimente `promptLang`/`answerLang` dans
   `makeReading`, donc les classes CSS `.prompt-text.pl` / `.option.pl`.
 - ⚠️ L'**auto-lecture** est réservée aux passages courts
@@ -530,18 +527,20 @@ fin de tableau).
 **Le cas facile, à préférer quand la pédagogie le permet** : ajouter **5 leçons
 en fin de parcours** avec des `order` neufs. Rien à renuméroter, aucune leçon
 reverrouillée, et le total reste un multiple de 5 — c'est ainsi que les
-sentiers 14 (orders 66-70), 15 (orders 71-75) et 16 (orders 76-80) ont été
-ajoutés. Les étapes 2 et 4 ci-dessous tombent alors, et l'étape 5 se limite à
+trois derniers sentiers (orders 71-85) ont été ajoutés. Insérer un **sentier
+entier** au milieu est la deuxième option : c'est ainsi que « Les fondations »
+occupe les orders 11-15 (+5 sur les `order` suivants, une entrée dans `TRAILS`,
++1 sur le `trailIndex` des histoires situées après). Les étapes 2 et 4 ci-dessous tombent alors, et l'étape 5 se limite à
 ajouter les nouvelles clés.
 
 1. **Écrire le bloc** : `order` cible, **exactement 4** `sentences` et **2**
    `grammarNotes` (les deux référencées par un `grammarFocus`), vocabulaire avec
    `category` non vide. Vérifier que le point de grammaire employé est **déjà
    enseigné** à cet `order` — c'est la seule chose qu'aucun test ne détecte.
-   Au-delà de l'`order` 70, la leçon doit en plus porter `example` sur chaque
+   À partir de l'`order` 62, la leçon doit en plus porter `example` sur chaque
    entrée de vocabulaire, **1 `dialogues`**, **1 `readings`** (texte long,
    ≥ 180 mots, 5 questions, `questionLang: "pl"`), **3 `productions`** et
-   **3 à 4 distracteurs** par `wordBank` : c'est le standard testé du sentier 14,
+   **3 à 4 distracteurs** par `wordBank` : c'est le standard testé des leçons B1/B2,
    et ce qui distingue une leçon B1/B2 d'une leçon A2 rallongée.
 2. **Renuméroter** l'`order` des leçons suivantes (+1 par leçon insérée avant
    elles). Ne pas toucher aux `id`.

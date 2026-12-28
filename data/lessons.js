@@ -543,9 +543,9 @@ export const POLISH_LESSONS = [
     grammarNotes: [
       {
         id: "g-06-1",
-        title: "Conjuguer au présent : le modèle -ę / -isz",
+        title: "Conjuguer (3) : le modèle -ę / -isz",
         explanationFr:
-          "Beaucoup de verbes suivent : ja robię, ty robisz, on/ona robi, my robimy, wy robicie, oni robią. (robić = faire)",
+          "Troisième et dernier grand modèle : ja robię, ty robisz, on/ona robi, my robimy, wy robicie, oni robią. « Je » et « ils » ressemblent au modèle de piszę, mais les autres personnes ont un i (ou un y). Lubić (lubię, lubisz), mówić (mówię, mówisz) et płacić (płacę, płacisz) suivent ce modèle. Les autres verbes de la leçon suivent les deux premiers : czytać → czytam, pracować → pracuję, pić → piję, pijesz.",
         examples: [
           { pl: "Co robisz?", fr: "Qu'est-ce que tu fais ?" },
           { pl: "Nic nie robię.", fr: "Je ne fais rien.", note: "double négation obligatoire !" }
@@ -774,12 +774,13 @@ export const POLISH_LESSONS = [
     grammarNotes: [
       {
         id: "g-09-1",
-        title: "Le génitif après « nie ma » (il n'y a pas)",
+        title: "La négation entraîne le génitif : nie ma, nie mam",
         explanationFr:
-          "Après une négation d'existence, le nom passe au génitif. Masculin → souvent -a/-u, féminin -a → -y/-i. « Nie ma chleba » (il n'y a pas de pain).",
+          "Deux situations, une seule règle. L'absence : « nie ma » (il n'y a pas) + génitif. L'objet d'un verbe nié : ce qui serait à l'accusatif passe au génitif. Mam czas → Nie mam czasu ; Lubię kawę → Nie lubię kawy. Les désinences au singulier : féminin -a → -y, ou -i après k et g (woda → wody, matka → matki) ; masculin -a ou -u, à apprendre avec le mot (chleb → chleba, cukier → cukru) ; neutre -a (mleko → mleka).",
         examples: [
           { pl: "Nie ma chleba.", fr: "Il n'y a pas de pain.", note: "chleb → chleba" },
-          { pl: "Nie ma wody.", fr: "Il n'y a pas d'eau.", note: "woda → wody" }
+          { pl: "Nie mam czasu.", fr: "Je n'ai pas le temps.", note: "mam czas, mais nie mam czasu" },
+          { pl: "Nie lubię kawy.", fr: "Je n'aime pas le café.", note: "lubię kawę, mais nie lubię kawy" }
         ]
       },
       {
@@ -940,7 +941,7 @@ export const POLISH_LESSONS = [
         id: "g-13-1",
         title: "Le passé se marque au genre",
         explanationFr:
-          "On part du radical + -ł- + terminaison, et la forme change selon le genre du sujet. Homme : byłem, robiłem. Femme : byłam, robiłam. Il/elle : był / była.",
+          "On remplace le -ć de l'infinitif par -ł-, puis on ajoute la terminaison. Elle change selon le genre du sujet. Je : robiłem (homme), robiłam (femme). Tu : robiłeś, robiłaś. Il, elle : robił, robiła, et robiło au neutre. Pareil pour być : byłem / byłam, byłeś / byłaś, był / była / było.",
         examples: [
           { pl: "Byłem w pracy.", fr: "J'étais au travail.", note: "homme → -łem" },
           { pl: "Byłam w domu.", fr: "J'étais à la maison.", note: "femme → -łam" }
@@ -948,12 +949,13 @@ export const POLISH_LESSONS = [
       },
       {
         id: "g-13-2",
-        title: "Situer dans le passé",
+        title: "Le pluriel au passé : -li ou -ły ?",
         explanationFr:
-          "Le passé se combine avec des marqueurs : wczoraj (hier), … temu (il y a …), potem (ensuite). Au pluriel « nous » : byliśmy. « Rok temu byłem w Polsce. »",
+          "Dès qu'il y a UN HOMME dans le groupe, on emploie -li : my byliśmy, wy byliście, oni byli. Sans aucun homme (des femmes, des animaux, des objets), on emploie -ły : byłyśmy, byłyście, one były. Attention à mieć : miałem, mais mieli. Pour situer dans le passé : wczoraj (hier), rok temu (il y a un an), potem (ensuite).",
         examples: [
-          { pl: "Rok temu byłem w Polsce.", fr: "Il y a un an j'étais en Pologne." },
-          { pl: "Potem byliśmy w domu.", fr: "Ensuite nous étions à la maison." }
+          { pl: "Potem byliśmy w domu.", fr: "Ensuite nous étions à la maison.", note: "au moins un homme : -li-" },
+          { pl: "Moje siostry były w Polsce.", fr: "Mes sœurs étaient en Pologne.", note: "que des femmes : -ły" },
+          { pl: "Rok temu byłem w Polsce.", fr: "Il y a un an j'étais en Pologne." }
         ]
       }
     ],
@@ -1104,22 +1106,24 @@ export const POLISH_LESSONS = [
     grammarNotes: [
       {
         id: "g-16-1",
-        title: "Aller à pied ou en véhicule : iść vs jechać",
+        title: "Aller : iść ou jechać ? idę ou chodzę ?",
         explanationFr:
-          "« iść » = aller à pied (idę, idziesz…). « jechać » = aller en véhicule (jadę, jedziesz…). On choisit selon le moyen ! Destination : « do » + génitif.",
+          "Première question, le moyen. « iść » = aller à pied (idę, idziesz…), « jechać » = aller en véhicule (jadę, jedziesz…). Deuxième question, l'habitude. Idę et jadę décrivent UN trajet, maintenant ou bientôt. Pour ce qu'on fait régulièrement, on change de verbe : chodzę (à pied), jeżdżę (en véhicule). Teraz idę do pracy, mais Codziennie chodzę do pracy.",
         examples: [
           { pl: "Idę do sklepu.", fr: "Je vais au magasin (à pied).", note: "iść → idę" },
-          { pl: "Jadę do Warszawy.", fr: "Je vais à Varsovie (en véhicule).", note: "jechać → jadę" }
+          { pl: "Jadę do Warszawy.", fr: "Je vais à Varsovie (en véhicule).", note: "jechać → jadę" },
+          { pl: "Codziennie chodzę do szkoły.", fr: "Je vais à l'école tous les jours.", note: "habitude : chodzę" }
         ]
       },
       {
         id: "g-16-2",
-        title: "Indiquer la direction",
+        title: "La destination : do ou na ? Et la direction",
         explanationFr:
-          "« prosto » = tout droit, « w prawo » = à droite, « w lewo » = à gauche, « skręcić » = tourner. « blisko » = près, « daleko » = loin.",
+          "« do » + génitif pour les villes, la plupart des pays et l'intérieur des bâtiments : do Warszawy, do Polski, do sklepu, do szkoły. « na » + accusatif pour les gares et les aéroports, les lieux ouverts et les événements : na dworzec, na lotnisko, na plażę, na koncert. Le bon réflexe est d'apprendre la préposition avec le lieu. Pour la direction : prosto (tout droit), w prawo (à droite), w lewo (à gauche).",
         examples: [
-          { pl: "Skręć w prawo.", fr: "Tourne à droite." },
-          { pl: "Idź prosto.", fr: "Va tout droit." }
+          { pl: "Idę na dworzec.", fr: "Je vais à la gare.", note: "na + accusatif" },
+          { pl: "Idę do apteki.", fr: "Je vais à la pharmacie.", note: "do + génitif" },
+          { pl: "Skręć w prawo.", fr: "Tourne à droite." }
         ]
       }
     ],
@@ -1138,9 +1142,9 @@ export const POLISH_LESSONS = [
       { id: "v-16-mapa", pl: "mapa", fr: "la carte", category: "ville" }
     ],
     sentences: [
-      { id: "s-16-1", pl: "Idę na dworzec.", fr: "Je vais à la gare.", grammarFocus: "g-16-1", clozeWord: "na",
+      { id: "s-16-1", pl: "Idę na dworzec.", fr: "Je vais à la gare.", grammarFocus: "g-16-2", clozeWord: "na",
         wordBank: ["Idę", "na", "dworzec", "do", "dworcu"] },
-      { id: "s-16-2", pl: "Jadę do Warszawy.", fr: "Je vais à Varsovie.", grammarFocus: "g-16-1",
+      { id: "s-16-2", pl: "Jadę do Warszawy.", fr: "Je vais à Varsovie (en train).", grammarFocus: "g-16-1", clozeWord: "Jadę",
         wordBank: ["Jadę", "do", "Warszawy"] },
       { id: "s-16-3", pl: "Skręć w prawo.", fr: "Tourne à droite.", grammarFocus: "g-16-2", clozeWord: "prawo",
         wordBank: ["Skręć", "w", "prawo"] },
@@ -1226,11 +1230,12 @@ export const POLISH_LESSONS = [
       },
       {
         id: "g-18-2",
-        title: "Donner / aider à quelqu'un",
+        title: "Donner, aider : les désinences du datif",
         explanationFr:
-          "Les verbes dawać (donner), pomagać (aider), dziękować (remercier) demandent le datif. Le nom change : mama → mamie, kolega → koledze.",
+          "Dawać (donner), pomagać (aider) et dziękować (remercier) demandent le datif. Masculin : -owi (syn → synowi, sąsiad → sąsiadowi), sauf quelques mots courts en -u (brat → bratu, pan → panu, pies → psu). Féminin : -e, avec une consonne qui change (mama → mamie, siostra → siostrze), ou -i / -y après une consonne molle (babcia → babci). Neutre : -u (dziecko → dziecku). Kolega se termine par -a : il suit donc le féminin (koledze). Au pluriel, c'est toujours -om : dzieciom.",
         examples: [
           { pl: "Daję prezent mamie.", fr: "Je donne un cadeau à maman.", note: "mama → mamie" },
+          { pl: "Pomagam synowi.", fr: "J'aide mon fils.", note: "syn → synowi" },
           { pl: "Pomagam koledze.", fr: "J'aide un copain.", note: "kolega → koledze" }
         ]
       }
@@ -1655,17 +1660,17 @@ export const POLISH_LESSONS = [
         id: "g-27-1",
         title: "L'heure : pełna, wpół do, po, za",
         explanationFr:
-          "Heure pleine : « Jest piąta » (5h). Et demie : « wpół do szóstej » = 5h30 (littéralement « moitié vers la 6e »). Minutes passées : « pięć po piątej » (5h05). Presque : « za pięć szósta » (5h55).",
+          "L'heure est un ORDINAL au féminin, car on sous-entend godzina : pierwsza (1 h), druga, trzecia, czwarta, piąta, szósta, siódma, ósma, dziewiąta, dziesiąta, jedenasta (11 h), dwunasta (12 h). Heure pleine : « Jest piąta » (5 h). Et demie : « wpół do szóstej » = 5 h 30 (littéralement « moitié vers la 6e »). Minutes passées : « pięć po piątej » (5 h 05). Presque : « za pięć szósta » (5 h 55).",
         examples: [
-          { pl: "Jest wpół do ósmej.", fr: "Il est sept heures et demie." },
-          { pl: "Za kwadrans będzie południe.", fr: "Dans un quart d'heure il sera midi." }
+          { pl: "Jest wpół do ósmej.", fr: "Il est sept heures et demie.", note: "la moitié du chemin VERS huit heures" },
+          { pl: "Jest już jedenasta.", fr: "Il est déjà onze heures.", note: "jedenaście (11) → jedenasta (11e)" }
         ]
       },
       {
         id: "g-27-2",
         title: "À quelle heure ? o + locatif",
         explanationFr:
-          "« O której godzinie? » = à quelle heure ? On répond avec « o » + l'ordinal au locatif : o piątej (à 5h), o wpół do ósmej (à 7h30).",
+          "« O której godzinie? » = à quelle heure ? On répond avec « o » + l'ordinal au locatif, qui se termine toujours par -ej : o pierwszej, o piątej (à 5 h), o jedenastej (à 11 h), o dwunastej (à midi), o wpół do ósmej (à 7 h 30).",
         examples: [
           { pl: "Spotkajmy się o piątej.", fr: "Retrouvons-nous à cinq heures." },
           { pl: "Pociąg jest o wpół do dziewiątej.", fr: "Le train est à huit heures et demie." }
@@ -1722,9 +1727,9 @@ export const POLISH_LESSONS = [
     grammarNotes: [
       {
         id: "g-28-1",
-        title: "Les nombres ordinaux (1er à 10e)",
+        title: "Les nombres ordinaux (1er à 12e, puis les dizaines)",
         explanationFr:
-          "Ils s'accordent comme des adjectifs : pierwszy, drugi, trzeci, czwarty, piąty, szósty, siódmy, ósmy, dziewiąty, dziesiąty. « pierwszy dzień », « trzecie piętro ».",
+          "Ils s'accordent comme des adjectifs : pierwszy, drugi, trzeci, czwarty, piąty, szósty, siódmy, ósmy, dziewiąty, dziesiąty. De 11 à 19, on remplace -naście par -nasty : jedenasty, dwunasty, trzynasty. Puis dwudziesty (20e) et trzydziesty (30e). Dans un nombre composé, les DEUX parties sont ordinales : dwudziesty pierwszy (21e). « pierwszy dzień », « trzecie piętro ».",
         examples: [
           { pl: "To mój pierwszy dzień.", fr: "C'est mon premier jour." },
           { pl: "Ona mieszka na trzecim piętrze.", fr: "Elle habite au troisième étage.", note: "locatif" }
@@ -3387,12 +3392,13 @@ export const POLISH_LESSONS = [
       },
       {
         id: "g-53-2",
-        title: "Compter les animaux : dwa konie, pięć krów",
+        title: "Compter : dwa konie, dwie krowy, pięć krów",
         explanationFr:
-          "Après 2, 3 et 4, le nom reste au nominatif pluriel : dwa konie, trzy kozy. À partir de 5, il passe au génitif pluriel : pięć krów, sześć kur, dziesięć kóz. C'est la règle la plus surprenante du polonais — et la plus utile au marché.",
+          "« Deux » a deux formes : dwa au masculin et au neutre (dwa konie), dwie au féminin (dwie krowy). Après 2, 3 et 4, le nom reste au nominatif pluriel : trzy kozy. À partir de 5, il passe au génitif pluriel, et le verbe au singulier : jest pięć krów. Ce génitif pluriel se forme ainsi : les féminins et les neutres perdent leur voyelle finale (krowa → krów, kura → kur, koza → kóz) ; la plupart des masculins prennent -ów (kot → kotów, pies → psów) ; les masculins à consonne molle prennent -i ou -y (koń → koni).",
         examples: [
           { pl: "Mamy dwa konie i pięć krów.", fr: "Nous avons deux chevaux et cinq vaches.", note: "konie (nominatif) mais krów (génitif)" },
-          { pl: "W stodole jest sześć kur.", fr: "Il y a six poules dans la grange." }
+          { pl: "Widzę dwie kozy.", fr: "Je vois deux chèvres.", note: "koza est féminin : dwie" },
+          { pl: "W stodole jest sześć kur.", fr: "Il y a six poules dans la grange.", note: "jest, au singulier" }
         ]
       }
     ],
@@ -5208,7 +5214,7 @@ export const POLISH_LESSONS = [
         id: "g-75-2",
         title: "Déterminés et indéterminés : iść / chodzić, jechać / jeździć",
         explanationFr:
-          "La leçon sur la ville opposait iść (à pied) à jechać (en véhicule) : c'était le MOYEN. Voici l'autre axe, celui de la FRÉQUENCE, et il double chaque verbe de mouvement. Le déterminé décrit un trajet unique, en cours, dans une direction : idę do pracy (j'y vais, là, maintenant). L'indéterminé décrit l'habitude, la répétition ou le mouvement en tous sens : chodzę do pracy (j'y vais tous les jours), chodzę po mieście (je me promène en ville). Les cinq couples à connaître : iść / chodzić, jechać / jeździć, nieść / nosić, wieźć / wozić, lecieć / latać. Attention, l'indéterminé sert aussi à dire « savoir faire » : ona już chodzi (elle marche déjà), nie latam samolotem (je ne prends pas l'avion, jamais).",
+          "La leçon sur la ville t'a montré les deux questions à se poser : le MOYEN (iść ou jechać) et la FRÉQUENCE (idę ou chodzę). Approfondissons la seconde, car elle double chaque verbe de mouvement. Le déterminé décrit un trajet unique, en cours, dans une direction : idę do pracy (j'y vais, là, maintenant). L'indéterminé décrit l'habitude, la répétition ou le mouvement en tous sens : chodzę do pracy (j'y vais tous les jours), chodzę po mieście (je me promène en ville). Les cinq couples à connaître : iść / chodzić, jechać / jeździć, nieść / nosić, wieźć / wozić, lecieć / latać. Attention, l'indéterminé sert aussi à dire « savoir faire » : ona już chodzi (elle marche déjà), nie latam samolotem (je ne prends pas l'avion, jamais).",
         examples: [
           {
             pl: "Chodzę tam co tydzień, ale dzisiaj idę tam pierwszy raz sam.",
@@ -5453,7 +5459,7 @@ export const POLISH_LESSONS = [
         id: "g-77-1",
         title: "Le registre formel : Pan, Pani, Państwo",
         explanationFr:
-          "Tu connais les formules polies (chciałbym, mógłbym). Voici la grammaire qui les porte : le polonais ne vouvoie pas avec une 2e personne du pluriel, il parle à la 3e PERSONNE avec Pan (à un homme), Pani (à une femme) ou Państwo (à plusieurs personnes, ou à un couple, avec un verbe au pluriel). Czy Pan ma dowód? Czy Pani mogłaby podpisać? Czy Państwo już byli? Pan et Pani se déclinent : Pana, Panu, Panem ; Pani, Panią. Pour une consigne polie, proszę + infinitif : proszę wypełnić formularz (veuillez remplir le formulaire). À l'écrit, une lettre ou un e-mail s'ouvre par Szanowny Panie, Szanowna Pani ou Szanowni Państwo, et se ferme par Z poważaniem. La majuscule de Pan et Pani, dans un message, marque le respect.",
+          "Tu connais les formules polies (chciałbym, mógłbym). Tu sais aussi vouvoyer avec pan, pani et państwo suivis de la 3e PERSONNE. Au guichet, on combine les deux : Czy Pani mogłaby podpisać? Czy Państwo już byli? Voici ce qui te manque encore. Pan et Pani se déclinent : Pana, Panu, Panem ; Pani, Panią. Pour une consigne polie, proszę + infinitif : proszę wypełnić formularz (veuillez remplir le formulaire). À l'écrit, une lettre ou un e-mail s'ouvre par Szanowny Panie, Szanowna Pani ou Szanowni Państwo, et se ferme par Z poważaniem. La majuscule de Pan et Pani, dans un message, marque le respect.",
         examples: [
           {
             pl: "Czy Pani mogłaby mi pomóc wypełnić ten wniosek?",

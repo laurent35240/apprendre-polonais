@@ -126,7 +126,7 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ======================= order 3 — Pronoms (nominatif) ============= */
+  /* ======================= Pronoms (nominatif) ============= */
   {
     id: "lesson-61",
     order: 3,
@@ -182,7 +182,7 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ======================= order 4 — Pays et nationalités ============ */
+  /* ======================= Pays et nationalités ============ */
   {
     id: "lesson-51",
     order: 4,
@@ -535,7 +535,7 @@ export const POLISH_LESSONS = [
   /* ================================ 8 ================================ */
   {
     id: "lesson-06",
-    order: 11,
+    order: 16,
     title: "Les verbes du quotidien",
     theme: "verbes",
     mascotIntro:
@@ -590,7 +590,7 @@ export const POLISH_LESSONS = [
   /* ================================ 9 ================================ */
   {
     id: "lesson-07",
-    order: 14,
+    order: 19,
     title: "La maison et le lieu — le locatif",
     theme: "maison",
     mascotIntro:
@@ -646,7 +646,7 @@ export const POLISH_LESSONS = [
   /* ================================ 10 =============================== */
   {
     id: "lesson-08",
-    order: 16,
+    order: 21,
     title: "Le temps et la routine",
     theme: "temps",
     mascotIntro:
@@ -701,7 +701,7 @@ export const POLISH_LESSONS = [
   /* ================================ 11 =============================== */
   {
     id: "lesson-11",
-    order: 18,
+    order: 23,
     title: "Le calendrier — jours et mois",
     theme: "calendrier",
     mascotIntro:
@@ -766,7 +766,7 @@ export const POLISH_LESSONS = [
   /* ================================ 12 =============================== */
   {
     id: "lesson-09",
-    order: 20,
+    order: 25,
     title: "Les courses et les quantités — le génitif",
     theme: "courses",
     mascotIntro:
@@ -820,7 +820,7 @@ export const POLISH_LESSONS = [
   /* ================================ 13 =============================== */
   {
     id: "lesson-10",
-    order: 22,
+    order: 27,
     title: "Projets et futur — l'aspect verbal",
     theme: "futur",
     mascotIntro:
@@ -874,7 +874,7 @@ export const POLISH_LESSONS = [
   /* ================================ 14 =============================== */
   {
     id: "lesson-12",
-    order: 23,
+    order: 28,
     title: "Les couleurs et les descriptions — l'adjectif",
     theme: "adjectifs",
     mascotIntro:
@@ -930,7 +930,7 @@ export const POLISH_LESSONS = [
   /* ================================ 15 =============================== */
   {
     id: "lesson-13",
-    order: 29,
+    order: 34,
     title: "Parler d'hier — le passé",
     theme: "passé",
     mascotIntro:
@@ -985,7 +985,7 @@ export const POLISH_LESSONS = [
   /* ================================ 16 =============================== */
   {
     id: "lesson-14",
-    order: 31,
+    order: 36,
     title: "La routine du matin — les verbes réfléchis (się)",
     theme: "routine",
     mascotIntro:
@@ -1040,7 +1040,7 @@ export const POLISH_LESSONS = [
   /* ================================ 17 =============================== */
   {
     id: "lesson-15",
-    order: 32,
+    order: 37,
     title: "Le corps et la santé — chez le médecin",
     theme: "santé",
     mascotIntro:
@@ -1096,7 +1096,7 @@ export const POLISH_LESSONS = [
   /* ================================ 18 =============================== */
   {
     id: "lesson-16",
-    order: 35,
+    order: 40,
     title: "En ville — trouver son chemin",
     theme: "ville",
     mascotIntro:
@@ -1152,7 +1152,7 @@ export const POLISH_LESSONS = [
   /* ================================ 19 =============================== */
   {
     id: "lesson-17",
-    order: 36,
+    order: 41,
     title: "Les transports — l'instrumental",
     theme: "instrumental",
     mascotIntro:
@@ -1208,7 +1208,7 @@ export const POLISH_LESSONS = [
   /* ================================ 20 =============================== */
   {
     id: "lesson-18",
-    order: 39,
+    order: 44,
     title: "Au marché et à table — le datif",
     theme: "datif",
     mascotIntro:
@@ -1264,7 +1264,7 @@ export const POLISH_LESSONS = [
   /* ================================ 21 =============================== */
   {
     id: "lesson-19",
-    order: 44,
+    order: 49,
     title: "Comparer — le comparatif et le superlatif",
     theme: "comparaisons",
     mascotIntro:
@@ -1320,7 +1320,7 @@ export const POLISH_LESSONS = [
   /* ================================ 22 =============================== */
   {
     id: "lesson-20",
-    order: 46,
+    order: 51,
     title: "La météo et les saisons",
     theme: "météo",
     mascotIntro:
@@ -1376,7 +1376,7 @@ export const POLISH_LESSONS = [
   /* ================================ 23 =============================== */
   {
     id: "lesson-21",
-    order: 49,
+    order: 54,
     title: "Au bureau et projets polis — le conditionnel",
     theme: "conditionnel",
     mascotIntro:
@@ -1435,7 +1435,7 @@ export const POLISH_LESSONS = [
      ⚠️ Contenu à faire relire par une personne polonophone.
      ===================================================================== */
 
-  /* ======================= order 9 — Vêtements ====================== */
+  /* ======================= Vêtements ====================== */
   {
     id: "lesson-24",
     order: 10,
@@ -1504,10 +1504,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ======================= order 11 — Modaux ======================== */
+  /* ======================= Modaux ======================== */
   {
     id: "lesson-25",
-    order: 12,
+    order: 17,
     title: "Devoir, pouvoir, falloir — les modaux",
     theme: "modaux",
     mascotIntro:
@@ -1573,10 +1573,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ======================= order 12 — Loisirs ======================= */
+  /* ======================= Loisirs ======================= */
   {
     id: "lesson-26",
-    order: 13,
+    order: 18,
     title: "Le temps libre et les loisirs — czas wolny",
     theme: "loisirs",
     mascotIntro:
@@ -1642,10 +1642,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ======================= order 15 — Heure ========================= */
+  /* ======================= Heure ========================= */
   {
     id: "lesson-27",
-    order: 17,
+    order: 22,
     title: "L'heure précise — która godzina",
     theme: "heure",
     mascotIntro:
@@ -1711,10 +1711,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ======================= order 17 — Dates ========================= */
+  /* ======================= Dates ========================= */
   {
     id: "lesson-28",
-    order: 19,
+    order: 24,
     title: "Nombres ordinaux et dates — daty",
     theme: "dates",
     mascotIntro:
@@ -1780,10 +1780,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ======================= order 19 — Cuisine ======================= */
+  /* ======================= Cuisine ======================= */
   {
     id: "lesson-29",
-    order: 21,
+    order: 26,
     title: "Cuisiner et manger — w kuchni",
     theme: "cuisine",
     mascotIntro:
@@ -1850,10 +1850,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ======================= order 22 — Pluriel ======================= */
+  /* ======================= Pluriel ======================= */
   {
     id: "lesson-30",
-    order: 24,
+    order: 29,
     title: "Le pluriel des noms — liczba mnoga",
     theme: "pluriel",
     mascotIntro:
@@ -1919,10 +1919,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ================== order 23 — Adjectif décliné =================== */
+  /* ================== Adjectif décliné =================== */
   {
     id: "lesson-31",
-    order: 26,
+    order: 31,
     title: "L'adjectif décliné et au pluriel",
     theme: "adjectifs",
     mascotIntro:
@@ -1988,10 +1988,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ======================= order 24 — Sentiments ==================== */
+  /* ======================= Sentiments ==================== */
   {
     id: "lesson-32",
-    order: 28,
+    order: 33,
     title: "Les sentiments et le caractère — uczucia",
     theme: "sentiments",
     mascotIntro:
@@ -2057,10 +2057,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ======================= order 28 — Apparence ===================== */
+  /* ======================= Apparence ===================== */
   {
     id: "lesson-33",
-    order: 33,
+    order: 38,
     title: "Décrire les gens — l'apparence",
     theme: "apparence",
     mascotIntro:
@@ -2126,10 +2126,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ======================= order 29 — Impératif ===================== */
+  /* ======================= Impératif ===================== */
   {
     id: "lesson-34",
-    order: 34,
+    order: 39,
     title: "Ordres et conseils — l'impératif",
     theme: "impératif",
     mascotIntro:
@@ -2195,10 +2195,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ======================= order 32 — Voyage ======================== */
+  /* ======================= Voyage ======================== */
   {
     id: "lesson-35",
-    order: 37,
+    order: 42,
     title: "Voyage et hébergement — podróże",
     theme: "voyage",
     mascotIntro:
@@ -2264,10 +2264,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ======================= order 33 — Téléphone ===================== */
+  /* ======================= Téléphone ===================== */
   {
     id: "lesson-36",
-    order: 38,
+    order: 43,
     title: "Au téléphone et en ligne — telefon i internet",
     theme: "communication",
     mascotIntro:
@@ -2333,10 +2333,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ======================= order 35 — Fêtes ========================= */
+  /* ======================= Fêtes ========================= */
   {
     id: "lesson-37",
-    order: 40,
+    order: 45,
     title: "Fêtes et traditions — święta",
     theme: "fêtes",
     mascotIntro:
@@ -2402,10 +2402,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ======================= order 36 — Pronoms ======================= */
+  /* ======================= Pronoms ======================= */
   {
     id: "lesson-38",
-    order: 42,
+    order: 47,
     title: "Les pronoms déclinés — mnie, cię, go, ją",
     theme: "pronoms",
     mascotIntro:
@@ -2471,10 +2471,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ======================= order 39 — Nature ======================== */
+  /* ======================= Nature ======================== */
   {
     id: "lesson-39",
-    order: 47,
+    order: 52,
     title: "La nature et les animaux — przyroda",
     theme: "nature",
     mascotIntro:
@@ -2540,10 +2540,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ======================= order 41 — Récit ========================= */
+  /* ======================= Récit ========================= */
   {
     id: "lesson-40",
-    order: 55,
+    order: 60,
     title: "Raconter une histoire — récit au passé",
     theme: "récit",
     mascotIntro:
@@ -2618,10 +2618,10 @@ export const POLISH_LESSONS = [
      2020), niveau annoncé "A2 z elementami B1" — cf. plan.
      ===================================================================== */
 
-  /* ======================= order 24 — Adjectif (cas) ================= */
+  /* ======================= Adjectif (cas) ================= */
   {
     id: "lesson-43",
-    order: 27,
+    order: 32,
     title: "L'adjectif décliné à tous les cas",
     theme: "adjectifs",
     mascotIntro:
@@ -2673,10 +2673,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ==================== order 27 — Aspect approfondi ================== */
+  /* ==================== Aspect approfondi ================== */
   {
     id: "lesson-41",
-    order: 30,
+    order: 35,
     title: "Aspect approfondi : perfectif et imperfectif à l'usage",
     theme: "aspect",
     mascotIntro:
@@ -2736,10 +2736,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ========================= order 38 — Vocatif ======================= */
+  /* ========================= Vocatif ======================= */
   {
     id: "lesson-42",
-    order: 41,
+    order: 46,
     title: "Le vocatif : s'adresser à quelqu'un",
     theme: "vocatif",
     mascotIntro:
@@ -2804,10 +2804,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ================== order 40 — Pronoms déclinés (cas) ================ */
+  /* ================== Pronoms déclinés (cas) ================ */
   {
     id: "lesson-44",
-    order: 43,
+    order: 48,
     title: "Les pronoms déclinés à tous les cas",
     theme: "pronoms",
     mascotIntro:
@@ -2860,10 +2860,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ================== order 45 — Subordonnées relatives ================ */
+  /* ================== Subordonnées relatives ================ */
   {
     id: "lesson-45",
-    order: 50,
+    order: 55,
     title: "Subordonnées relatives : który / która / które",
     theme: "relatives",
     mascotIntro:
@@ -2933,10 +2933,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ==================== order 46 — Complétives et opinion ============== */
+  /* ==================== Complétives et opinion ============== */
   {
     id: "lesson-46",
-    order: 51,
+    order: 56,
     title: "Donner son avis : complétives en « że »",
     theme: "opinion",
     mascotIntro:
@@ -3009,10 +3009,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ======================= order 47 — Cause et but ===================== */
+  /* ======================= Cause et but ===================== */
   {
     id: "lesson-47",
-    order: 52,
+    order: 57,
     title: "Cause et but : ponieważ, bo, żeby",
     theme: "cause",
     mascotIntro:
@@ -3072,10 +3072,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* =================== order 48 — Concession et opposition ============= */
+  /* =================== Concession et opposition ============= */
   {
     id: "lesson-48",
-    order: 53,
+    order: 58,
     title: "Concession et opposition : mimo że, chociaż, jednak",
     theme: "concession",
     mascotIntro:
@@ -3132,10 +3132,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ===================== order 49 — Discours indirect =================== */
+  /* ===================== Discours indirect =================== */
   {
     id: "lesson-49",
-    order: 54,
+    order: 59,
     title: "Discours indirect : rapporter les paroles de quelqu'un",
     theme: "discours indirect",
     mascotIntro:
@@ -3222,10 +3222,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ================ order 51 — Compréhension de texte ================= */
+  /* ================ Compréhension de texte ================= */
   {
     id: "lesson-50",
-    order: 56,
+    order: 61,
     title: "Compréhension d'un texte suivi",
     theme: "récit suivi",
     mascotIntro:
@@ -3295,10 +3295,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ================= order 15 — Animaux de compagnie ================== */
+  /* ================= Animaux de compagnie ================== */
   {
     id: "lesson-52",
-    order: 15,
+    order: 20,
     title: "Zwierzęta domowe — les animaux de compagnie",
     theme: "animaux domestiques",
     mascotIntro:
@@ -3366,10 +3366,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ==================== order 25 — Animaux de la ferme ================= */
+  /* ==================== Animaux de la ferme ================= */
   {
     id: "lesson-53",
-    order: 25,
+    order: 30,
     title: "Na wsi — les animaux de la ferme",
     theme: "ferme",
     mascotIntro:
@@ -3436,10 +3436,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ==================== order 45 — Animaux du monde =================== */
+  /* ==================== Animaux du monde =================== */
   {
     id: "lesson-54",
-    order: 45,
+    order: 50,
     title: "Zwierzęta świata — les animaux du monde",
     theme: "monde animal",
     mascotIntro:
@@ -3506,10 +3506,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* =================== order 48 — Animaux de la forêt ================= */
+  /* =================== Animaux de la forêt ================= */
   {
     id: "lesson-55",
-    order: 48,
+    order: 53,
     title: "W lesie — les animaux de la forêt",
     theme: "forêt",
     mascotIntro:
@@ -3576,10 +3576,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ============= order 57 — Voyages et imprévus (nouveau sentier) ====== */
+  /* ============= Voyages et imprévus (nouveau sentier) ====== */
   {
     id: "lesson-56",
-    order: 57,
+    order: 62,
     title: "Podróże i awarie — Les transports et les imprévus de voyage",
     theme: "voyage avancé",
     mascotIntro:
@@ -3630,10 +3630,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ============================ order 58 — L'entretien d'embauche ====== */
+  /* ============================ L'entretien d'embauche ====== */
   {
     id: "lesson-57",
-    order: 58,
+    order: 63,
     title: "Rozmowa o pracę — L'entretien d'embauche et le projet professionnel",
     theme: "entretien d'embauche",
     mascotIntro:
@@ -3682,10 +3682,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* =================== order 59 — Mode de vie sain et objectifs ======== */
+  /* =================== Mode de vie sain et objectifs ======== */
   {
     id: "lesson-58",
-    order: 59,
+    order: 64,
     title: "Zdrowy styl życia i cele — Mode de vie sain et formulation de buts",
     theme: "bien-être",
     mascotIntro:
@@ -3734,10 +3734,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ==================== order 60 — Culture et critique de film ========= */
+  /* ==================== Culture et critique de film ========= */
   {
     id: "lesson-59",
-    order: 60,
+    order: 65,
     title: "Kultura i recenzja filmu — Critique de film et argumentation",
     theme: "critique de film",
     mascotIntro:
@@ -3786,10 +3786,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ========== order 61 — Géographie de la Pologne ======= */
+  /* ========== Géographie de la Pologne ======= */
   {
     id: "lesson-62",
-    order: 61,
+    order: 66,
     title: "Geografia Polski — Géographie de la Pologne",
     theme: "géographie",
     mascotIntro:
@@ -3839,10 +3839,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ========== order 62 — Histoire de la Pologne ======= */
+  /* ========== Histoire de la Pologne ======= */
   {
     id: "lesson-63",
-    order: 62,
+    order: 67,
     title: "Krótka historia Polski — Petite histoire de la Pologne",
     theme: "histoire",
     mascotIntro:
@@ -3892,10 +3892,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ========== order 63 — Politique et institutions ======= */
+  /* ========== Politique et institutions ======= */
   {
     id: "lesson-64",
-    order: 63,
+    order: 68,
     title: "Polityka i instytucje — Politique et institutions",
     theme: "politique",
     mascotIntro:
@@ -3945,10 +3945,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ========== order 64 — Fêtes et traditions religieuses ======= */
+  /* ========== Fêtes et traditions religieuses ======= */
   {
     id: "lesson-65",
-    order: 64,
+    order: 69,
     title: "Święta i tradycje religijne — Fêtes et traditions religieuses",
     theme: "religion",
     mascotIntro:
@@ -3997,10 +3997,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ========== order 65 — Écologie (capstone du sentier du pays) ======= */
+  /* ========== Écologie (capstone du sentier du pays) ======= */
   {
     id: "lesson-60",
-    order: 65,
+    order: 70,
     title: "Ekologia i wyzwania — L'écologie et les enjeux de société",
     theme: "écologie",
     mascotIntro:
@@ -4050,7 +4050,7 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ================ order 66 — Cuisine polonaise ====================== */
+  /* ================ Cuisine polonaise ====================== */
   /* Sentier 14 « Le sentier de la culture ». Première leçon écrite avec les
      quatre champs que le bloc B1/B2 précédent n'utilisait pas : `example` sur
      le vocabulaire, un `dialogue`, une `reading` longue à questions polonaises,
@@ -4058,7 +4058,7 @@ export const POLISH_LESSONS = [
      grammaticaux (mauvais cas, mauvais aspect, mauvais accord). */
   {
     id: "lesson-66",
-    order: 66,
+    order: 71,
     title: "Kuchnia polska — la cuisine et les recettes",
     theme: "cuisine polonaise",
     mascotIntro:
@@ -4172,10 +4172,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ================ order 67 — Littérature et Nobel =================== */
+  /* ================ Littérature et Nobel =================== */
   {
     id: "lesson-67",
-    order: 67,
+    order: 72,
     title: "Literatura i Nobel — la littérature polonaise",
     theme: "littérature",
     mascotIntro:
@@ -4289,10 +4289,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ================ order 68 — Chopin et la musique =================== */
+  /* ================ Chopin et la musique =================== */
   {
     id: "lesson-68",
-    order: 68,
+    order: 73,
     title: "Chopin i muzyka — dates, siècles et participes",
     theme: "musique",
     mascotIntro:
@@ -4406,10 +4406,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ================ order 69 — Le sport polonais ====================== */
+  /* ================ Le sport polonais ====================== */
   {
     id: "lesson-69",
-    order: 69,
+    order: 74,
     title: "Sport po polsku — compter les gens et comparer",
     theme: "sport",
     mascotIntro:
@@ -4523,10 +4523,10 @@ export const POLISH_LESSONS = [
     ]
   },
 
-  /* ================ order 70 — Idiomes et humour (capstone) ============ */
+  /* ================ Idiomes et humour (capstone) ============ */
   {
     id: "lesson-70",
-    order: 70,
+    order: 75,
     title: "Powiedzenia i humor — diminutifs, idiomes et langue parlée",
     theme: "idiomes",
     mascotIntro:
@@ -4652,7 +4652,7 @@ export const POLISH_LESSONS = [
   /* =============================== 71 ================================ */
   {
     id: "lesson-71",
-    order: 71,
+    order: 76,
     title: "Kino polskie — le cinéma polonais",
     theme: "cinéma",
     mascotIntro:
@@ -4784,7 +4784,7 @@ export const POLISH_LESSONS = [
   /* =============================== 72 ================================ */
   {
     id: "lesson-72",
-    order: 72,
+    order: 77,
     title: "Teatr i sztuka — théâtre et arts",
     theme: "théâtre et arts",
     mascotIntro:
@@ -4916,7 +4916,7 @@ export const POLISH_LESSONS = [
   /* =============================== 73 ================================ */
   {
     id: "lesson-73",
-    order: 73,
+    order: 78,
     title: "Solidarność i rok 1989 — la Pologne récente",
     theme: "histoire récente",
     mascotIntro:
@@ -5048,7 +5048,7 @@ export const POLISH_LESSONS = [
   /* =============================== 74 ================================ */
   {
     id: "lesson-74",
-    order: 74,
+    order: 79,
     title: "Regiony i mniejszości — régions et minorités",
     theme: "régions",
     mascotIntro:
@@ -5180,7 +5180,7 @@ export const POLISH_LESSONS = [
   /* =============================== 75 ================================ */
   {
     id: "lesson-75",
-    order: 75,
+    order: 80,
     title: "Sztuka rozmowy — l'art de la conversation",
     theme: "conversation avancée",
     mascotIntro:
@@ -5312,7 +5312,7 @@ export const POLISH_LESSONS = [
   /* =============================== 76 ================================ */
   {
     id: "lesson-76",
-    order: 76,
+    order: 81,
     title: "Wynajem mieszkania — louer un appartement",
     theme: "logement",
     mascotIntro:
@@ -5443,7 +5443,7 @@ export const POLISH_LESSONS = [
   /* =============================== 77 ================================ */
   {
     id: "lesson-77",
-    order: 77,
+    order: 82,
     title: "W urzędzie — l'administration et le registre formel",
     theme: "administration",
     mascotIntro:
@@ -5575,7 +5575,7 @@ export const POLISH_LESSONS = [
   /* =============================== 78 ================================ */
   {
     id: "lesson-78",
-    order: 78,
+    order: 83,
     title: "Bank i budżet — la banque, l'argent et les pourcentages",
     theme: "argent",
     mascotIntro:
@@ -5706,7 +5706,7 @@ export const POLISH_LESSONS = [
   /* =============================== 79 ================================ */
   {
     id: "lesson-79",
-    order: 79,
+    order: 84,
     title: "Media i wiadomości — la presse et l'actualité",
     theme: "médias",
     mascotIntro:
@@ -5838,7 +5838,7 @@ export const POLISH_LESSONS = [
   /* =============================== 80 ================================ */
   {
     id: "lesson-80",
-    order: 80,
+    order: 85,
     title: "Sąsiedzi i relacje — voisins, couple et réconciliation",
     theme: "relations",
     mascotIntro:
@@ -5964,6 +5964,427 @@ export const POLISH_LESSONS = [
       { id: "p-80-3", prompt: "Traduis : « Ils se sont séparés, mais ils se sont réconciliés au bout d'un mois. »",
         answers: ["Rozstali się, ale po miesiącu się pogodzili.", "Rozstali się, ale pogodzili się po miesiącu.", "Rozstali się, ale po miesiącu pogodzili się."],
         grammarFocus: "g-80-2", hint: "rozstać się, puis pogodzić się" }
+    ]
+  },
+
+  /* ============= Sentier « Les fondations » — Les sons et l'accent ===== */
+  {
+    id: "lesson-81",
+    order: 11,
+    title: "Les sons et l'accent — wymowa",
+    theme: "prononciation",
+    mascotIntro:
+      "Avant d'aller plus loin, Żubr pose les fondations. Et la première, c'est la voix : trois lettres pièges et une règle d'accent, et tout le monde te comprendra ! 🗣️",
+    grammarNotes: [
+      {
+        id: "g-81-1",
+        title: "Trois lettres pièges : ą, ę, ó",
+        explanationFr:
+          "« ó » se prononce exactement comme « u », donc « ou » : mówię, stół. « ą » n'est pas un a : c'est un « on » nasal (są, książka). « ę » est un « è » nasal au milieu d'un mot (język), et presque un simple « è » à la fin (proszę, trochę). Devant p ou b, on entend un m : ząb (la dent) se dit « zomp ». Enfin, « rz » et « ż » sont le même son, le « j » de jour ; mais après k, p ou t, « rz » devient « ch » : krzesło, trzy.",
+        examples: [
+          { pl: "Mówię trochę po polsku.", fr: "Je parle un peu polonais.", note: "ó = « ou », ę final ≈ « è »" },
+          { pl: "To jest książka.", fr: "C'est un livre.", note: "ą = « on »" }
+        ]
+      },
+      {
+        id: "g-81-2",
+        title: "L'accent : l'avant-dernière syllabe",
+        explanationFr:
+          "En français, on appuie sur la fin du mot. En polonais, on appuie sur l'AVANT-DERNIÈRE syllabe : SZKO-ła, KSIĄŻ-ka, CZŁO-wiek. Si le mot s'allonge, l'accent se déplace : CZŁO-wiek, mais czło-WIE-ka. Quelques mots d'origine étrangère font exception, comme MU-zy-ka. Autre habitude à prendre : à la fin d'un mot, b, d, g, w et z durcissent. Chleb se dit « hlèp ».",
+        examples: [
+          { pl: "To jest dobra szkoła.", fr: "C'est une bonne école.", note: "DO-bra SZKO-ła" },
+          { pl: "On jest dobrym człowiekiem.", fr: "C'est un homme bon.", note: "czło-WIE-kiem : l'accent s'est déplacé" }
+        ]
+      }
+    ],
+    vocabulary: [
+      { id: "v-81-ksiazka", pl: "książka", fr: "le livre", category: "objet",
+        example: { pl: "To jest ciekawa książka.", fr: "C'est un livre intéressant." } },
+      { id: "v-81-jezyk", pl: "język", fr: "la langue", category: "concept",
+        example: { pl: "Polski to piękny język.", fr: "Le polonais est une belle langue." } },
+      { id: "v-81-szkola", pl: "szkoła", fr: "l'école", category: "lieu",
+        example: { pl: "Szkoła jest tutaj.", fr: "L'école est ici." } },
+      { id: "v-81-praca", pl: "praca", fr: "le travail", category: "concept",
+        example: { pl: "Moja praca jest ciekawa.", fr: "Mon travail est intéressant." } },
+      { id: "v-81-dzien", pl: "dzień", fr: "le jour / la journée", category: "temps",
+        example: { pl: "To był dobry dzień.", fr: "C'était une bonne journée." } },
+      { id: "v-81-czas", pl: "czas", fr: "le temps (qui passe)", category: "temps",
+        example: { pl: "Mam czas.", fr: "J'ai le temps." } },
+      { id: "v-81-czlowiek", pl: "człowiek", fr: "l'homme / l'être humain", category: "personne",
+        example: { pl: "To mądry człowiek.", fr: "C'est un homme sage." } },
+      { id: "v-81-lozko", pl: "łóżko", fr: "le lit", category: "maison",
+        example: { pl: "To łóżko jest duże.", fr: "Ce lit est grand." } },
+      { id: "v-81-krzeslo", pl: "krzesło", fr: "la chaise", category: "maison",
+        example: { pl: "Krzesło stoi tutaj.", fr: "La chaise est ici." } },
+      { id: "v-81-dobry", pl: "dobry", fr: "bon", category: "adjectif",
+        example: { pl: "To dobry pomysł.", fr: "C'est une bonne idée." } },
+      { id: "v-81-troche", pl: "trochę", fr: "un peu", category: "adverbe",
+        example: { pl: "Mówię trochę po polsku.", fr: "Je parle un peu polonais." } }
+    ],
+    sentences: [
+      { id: "s-81-1", pl: "To jest moja książka.", fr: "C'est mon livre.", grammarFocus: "g-81-1", clozeWord: "książka",
+        wordBank: ["To", "jest", "moja", "książka", "mój", "książkę"] },
+      { id: "s-81-2", pl: "Mówię trochę po polsku.", fr: "Je parle un peu polonais.", grammarFocus: "g-81-1", clozeWord: "trochę",
+        wordBank: ["Mówię", "trochę", "po", "polsku", "mówi", "polski"] },
+      { id: "s-81-3", pl: "To jest dobra szkoła.", fr: "C'est une bonne école.", grammarFocus: "g-81-2", clozeWord: "szkoła",
+        wordBank: ["To", "jest", "dobra", "szkoła", "dobry", "jestem"] },
+      { id: "s-81-4", pl: "Mój brat to dobry człowiek.", fr: "Mon frère est quelqu'un de bien.", grammarFocus: "g-81-2", clozeWord: "człowiek",
+        wordBank: ["Mój", "brat", "to", "dobry", "człowiek", "dobra", "moja"] }
+    ],
+    dialogues: [
+      {
+        id: "d-81-1",
+        title: "Tu parles polonais ?",
+        lines: [
+          { who: "A", pl: "Cześć! Skąd jesteś?", fr: "Salut ! D'où viens-tu ?" },
+          { who: "B", pl: "Jestem z Francji.", fr: "Je viens de France." },
+          { who: "A", pl: "Mówisz po polsku?", fr: "Tu parles polonais ?" },
+          { who: "B", pl: "Tak, ale tylko trochę.", fr: "Oui, mais seulement un peu.",
+            target: true, wordBank: ["Tak", "ale", "tylko", "trochę", "jestem", "polski"] }
+        ]
+      }
+    ]
+  },
+
+  /* ============= Sentier « Les fondations » — Présent -am / -em ======== */
+  {
+    id: "lesson-82",
+    order: 12,
+    title: "Conjuguer (1) : mieszkam, rozumiem",
+    theme: "verbes",
+    mascotIntro:
+      "Le présent polonais n'a que trois grands modèles. Voici le plus facile : il se termine par -m à la première personne : mam, mieszkam, rozumiem ! 💪",
+    grammarNotes: [
+      {
+        id: "g-82-1",
+        title: "Le modèle -am / -asz : mieszkać",
+        explanationFr:
+          "Beaucoup de verbes en -ać suivent ce modèle : ja mieszkam, ty mieszkasz, on/ona mieszka, my mieszkamy, wy mieszkacie, oni mieszkają. Pareil pour czekać, znać, pytać, słuchać, et pour mieć (mam, masz, ma, mamy, macie, mają). La terminaison dit déjà qui parle : le pronom est donc inutile, sauf pour insister.",
+        examples: [
+          { pl: "Mieszkam w Polsce.", fr: "J'habite en Pologne.", note: "-m = « je », sans ja" },
+          { pl: "Oni czekają.", fr: "Ils attendent.", note: "« ils » : -ają" }
+        ]
+      },
+      {
+        id: "g-82-2",
+        title: "Le modèle -em / -esz : rozumieć",
+        explanationFr:
+          "Un petit groupe garde le -m, mais avec un e : ja rozumiem, ty rozumiesz, on/ona rozumie, my rozumiemy, wy rozumiecie, oni rozumieją. Umieć (savoir faire) se conjugue de la même façon. Deux verbes très courants changent seulement à « ils » : wiem, wiesz, wie… oni wiedzą (savoir) et jem, jesz, je… oni jedzą (manger).",
+        examples: [
+          { pl: "Nie rozumiem.", fr: "Je ne comprends pas." },
+          { pl: "Oni dużo jedzą.", fr: "Ils mangent beaucoup.", note: "jem, mais oni jedzą" }
+        ]
+      }
+    ],
+    vocabulary: [
+      { id: "v-82-mieszkac", pl: "mieszkać", fr: "habiter", category: "verbe",
+        example: { pl: "Moja siostra mieszka w Krakowie.", fr: "Ma sœur habite à Cracovie." } },
+      { id: "v-82-czekac", pl: "czekać", fr: "attendre", category: "verbe",
+        example: { pl: "Czekam na brata.", fr: "J'attends mon frère. (czekać na + accusatif)" } },
+      { id: "v-82-znac", pl: "znać", fr: "connaître", category: "verbe",
+        example: { pl: "Znam twoją mamę.", fr: "Je connais ta mère. (+ accusatif)" } },
+      { id: "v-82-pytac", pl: "pytać", fr: "demander / poser une question", category: "verbe",
+        example: { pl: "Pytam o drogę.", fr: "Je demande mon chemin. (pytać o + accusatif)" } },
+      { id: "v-82-sluchac", pl: "słuchać", fr: "écouter", category: "verbe",
+        example: { pl: "Słucham muzyki.", fr: "J'écoute de la musique. (+ génitif)" } },
+      { id: "v-82-rozumiec", pl: "rozumieć", fr: "comprendre", category: "verbe",
+        example: { pl: "Czy mnie rozumiesz?", fr: "Est-ce que tu me comprends ?" } },
+      { id: "v-82-umiec", pl: "umieć", fr: "savoir (faire)", category: "verbe",
+        example: { pl: "Umiem pływać.", fr: "Je sais nager. (+ infinitif)" } },
+      { id: "v-82-bardzo", pl: "bardzo", fr: "très / beaucoup", category: "adverbe",
+        example: { pl: "Bardzo dziękuję!", fr: "Merci beaucoup !" } },
+      { id: "v-82-dobrze", pl: "dobrze", fr: "bien", category: "adverbe",
+        example: { pl: "Dobrze cię rozumiem.", fr: "Je te comprends bien." } },
+      { id: "v-82-czesto", pl: "często", fr: "souvent", category: "adverbe",
+        example: { pl: "Często słucham radia.", fr: "J'écoute souvent la radio." } },
+      { id: "v-82-rzadko", pl: "rzadko", fr: "rarement", category: "adverbe",
+        example: { pl: "Rzadko czekam długo.", fr: "J'attends rarement longtemps." } }
+    ],
+    sentences: [
+      { id: "s-82-1", pl: "Mieszkam w Polsce.", fr: "J'habite en Pologne.", grammarFocus: "g-82-1",
+        wordBank: ["Mieszkam", "w", "Polsce", "mieszkasz", "mieszka"] },
+      { id: "s-82-2", pl: "Czy znasz moją siostrę?", fr: "Est-ce que tu connais ma sœur ?", grammarFocus: "g-82-1", clozeWord: "znasz",
+        wordBank: ["Czy", "znasz", "moją", "siostrę", "zna", "siostra"] },
+      { id: "s-82-3", pl: "Przepraszam, nie rozumiem.", fr: "Pardon, je ne comprends pas.", grammarFocus: "g-82-2", clozeWord: "rozumiem",
+        wordBank: ["Przepraszam", "nie", "rozumiem", "rozumie", "rozumiesz"] },
+      { id: "s-82-4", pl: "Oni dobrze rozumieją po polsku.", fr: "Ils comprennent bien le polonais.", grammarFocus: "g-82-2", clozeWord: "rozumieją",
+        wordBank: ["Oni", "dobrze", "rozumieją", "po", "polsku", "rozumie", "dobry"] }
+    ],
+    dialogues: [
+      {
+        id: "d-82-1",
+        title: "Où habites-tu ?",
+        lines: [
+          { who: "A", pl: "Gdzie mieszkasz?", fr: "Où habites-tu ?" },
+          { who: "B", pl: "Mieszkam w Krakowie. A ty?", fr: "J'habite à Cracovie. Et toi ?" },
+          { who: "A", pl: "Ja też! Znasz tu dużo ludzi?", fr: "Moi aussi ! Tu connais beaucoup de monde ici ?" },
+          { who: "B", pl: "Nie, znam tylko moją rodzinę.", fr: "Non, je connais seulement ma famille.",
+            target: true, wordBank: ["Nie", "znam", "tylko", "moją", "rodzinę", "znasz", "rodzina"] }
+        ]
+      }
+    ],
+    productions: [
+      { id: "p-82-1", prompt: "Traduis : « Nous habitons en Pologne. »",
+        answers: ["Mieszkamy w Polsce.", "My mieszkamy w Polsce."],
+        grammarFocus: "g-82-1", hint: "mieszkać, « nous » : -amy" },
+      { id: "p-82-2", prompt: "Traduis (à un ami) : « Est-ce que tu comprends ? »",
+        answers: ["Czy rozumiesz?", "Rozumiesz?", "Czy ty rozumiesz?"],
+        grammarFocus: "g-82-2", hint: "rozumieć, « tu » : -esz" }
+    ]
+  },
+
+  /* ============= Sentier « Les fondations » — Présent -ę / -esz ======== */
+  {
+    id: "lesson-83",
+    order: 13,
+    title: "Conjuguer (2) : piszę, pracuję",
+    theme: "verbes",
+    mascotIntro:
+      "Deuxième modèle : la première personne se termine par -ę. Et une astuce qui ouvre des centaines de verbes : -ować devient -uję ! ✍️",
+    grammarNotes: [
+      {
+        id: "g-83-1",
+        title: "Le modèle -ę / -esz : pisać",
+        explanationFr:
+          "Ici, « je » finit par -ę et « ils » par -ą : ja piszę, ty piszesz, on/ona pisze, my piszemy, wy piszecie, oni piszą. Le radical change souvent entre l'infinitif et le présent (pisać → piszę), et parfois entre les personnes : brać donne biorę, bierzesz, bierze, bierzemy, bierzecie, biorą ; jechać donne jadę, jedziesz, jedzie, jedziemy, jedziecie, jadą. Apprends donc toujours deux formes, « je » et « tu » : les autres s'en déduisent.",
+        examples: [
+          { pl: "Piszę list.", fr: "J'écris une lettre.", note: "pisać → piszę" },
+          { pl: "Bierzesz kawę czy herbatę?", fr: "Tu prends un café ou un thé ?", note: "brać → biorę, bierzesz" }
+        ]
+      },
+      {
+        id: "g-83-2",
+        title: "Les verbes en -ować : -uję, -ujesz",
+        explanationFr:
+          "Le suffixe -ować disparaît au présent et devient -uj- : pracować → pracuję, pracujesz, pracuje, pracujemy, pracujecie, pracują. C'est le modèle le plus rentable du polonais : kupować (kupuję), dziękować (dziękuję), et presque tous les verbes d'origine étrangère, comme studiować, telefonować ou parkować. L'erreur à éviter : « pracowam » n'existe pas.",
+        examples: [
+          { pl: "Ona pracuje w szkole.", fr: "Elle travaille dans une école.", note: "pracować → pracuje" },
+          { pl: "Dziękuję!", fr: "Merci !", note: "littéralement « je remercie »" }
+        ]
+      }
+    ],
+    vocabulary: [
+      { id: "v-83-pisac", pl: "pisać", fr: "écrire", category: "verbe",
+        example: { pl: "Piszesz bardzo ładnie.", fr: "Tu écris très joliment. (piszę, piszesz)" } },
+      { id: "v-83-brac", pl: "brać", fr: "prendre", category: "verbe",
+        example: { pl: "Zawsze biorę herbatę.", fr: "Je prends toujours un thé. (biorę, bierzesz)" } },
+      { id: "v-83-jechac", pl: "jechać", fr: "aller (en véhicule)", category: "verbe",
+        example: { pl: "Jadę do Polski.", fr: "Je vais en Pologne. (jadę, jedziesz)" } },
+      { id: "v-83-zyc", pl: "żyć", fr: "vivre", category: "verbe",
+        example: { pl: "Żyję spokojnie.", fr: "Je vis tranquillement. (żyję, żyjesz)" } },
+      { id: "v-83-studiowac", pl: "studiować", fr: "faire des études (à l'université)", category: "verbe",
+        example: { pl: "Mój syn studiuje w Warszawie.", fr: "Mon fils fait ses études à Varsovie." } },
+      { id: "v-83-podrozowac", pl: "podróżować", fr: "voyager", category: "verbe",
+        example: { pl: "Lubię podróżować.", fr: "J'aime voyager." } },
+      { id: "v-83-probowac", pl: "próbować", fr: "essayer / goûter", category: "verbe",
+        example: { pl: "Próbuję mówić po polsku.", fr: "J'essaie de parler polonais. (+ infinitif)" } },
+      { id: "v-83-malowac", pl: "malować", fr: "peindre", category: "verbe",
+        example: { pl: "Moja córka maluje dom.", fr: "Ma fille peint une maison." } },
+      { id: "v-83-list", pl: "list", fr: "la lettre (courrier)", category: "objet",
+        example: { pl: "Ten list jest krótki.", fr: "Cette lettre est courte." } },
+      { id: "v-83-tez", pl: "też", fr: "aussi", category: "connecteur",
+        example: { pl: "Ja też pracuję.", fr: "Moi aussi, je travaille." } }
+    ],
+    sentences: [
+      { id: "s-83-1", pl: "Piszę list po polsku.", fr: "J'écris une lettre en polonais.", grammarFocus: "g-83-1", clozeWord: "Piszę",
+        wordBank: ["Piszę", "list", "po", "polsku", "pisze", "polski"] },
+      { id: "s-83-2", pl: "Bierzemy kawę i herbatę.", fr: "Nous prenons un café et un thé.", grammarFocus: "g-83-1", clozeWord: "Bierzemy",
+        wordBank: ["Bierzemy", "kawę", "i", "herbatę", "biorę", "herbata"] },
+      { id: "s-83-3", pl: "Moja siostra też studiuje.", fr: "Ma sœur aussi fait des études.", grammarFocus: "g-83-2", clozeWord: "studiuje",
+        wordBank: ["Moja", "siostra", "też", "studiuje", "studiuję", "siostrę"] },
+      { id: "s-83-4", pl: "Oni często podróżują.", fr: "Ils voyagent souvent.", grammarFocus: "g-83-2", clozeWord: "podróżują",
+        wordBank: ["Oni", "często", "podróżują", "podróżuje", "podróżować"] }
+    ],
+    dialogues: [
+      {
+        id: "d-83-1",
+        title: "Études ou travail ?",
+        lines: [
+          { who: "A", pl: "Pracujesz czy studiujesz?", fr: "Tu travailles ou tu fais des études ?" },
+          { who: "B", pl: "Studiuję. A ty?", fr: "Je fais des études. Et toi ?" },
+          { who: "A", pl: "Ja pracuję i dużo podróżuję.", fr: "Moi, je travaille et je voyage beaucoup." },
+          { who: "B", pl: "Ja też lubię podróżować!", fr: "Moi aussi, j'aime voyager !",
+            target: true, wordBank: ["Ja", "też", "lubię", "podróżować", "podróżuję", "lubisz"] }
+        ]
+      }
+    ],
+    productions: [
+      { id: "p-83-1", prompt: "Traduis : « Je travaille et je fais des études. »",
+        answers: ["Pracuję i studiuję.", "Ja pracuję i studiuję.", "Studiuję i pracuję."],
+        grammarFocus: "g-83-2", hint: "-ować → -uję" },
+      { id: "p-83-2", prompt: "Traduis (à un ami) : « Qu'est-ce que tu écris ? »",
+        answers: ["Co piszesz?", "Co ty piszesz?"],
+        grammarFocus: "g-83-1", hint: "pisać → piszę, piszesz" }
+    ]
+  },
+
+  /* ============= Sentier « Les fondations » — Pan, Pani ================ */
+  {
+    id: "lesson-84",
+    order: 14,
+    title: "Dire « vous » : pan, pani, państwo",
+    theme: "politesse",
+    mascotIntro:
+      "Żubr tutoie toute la forêt, mais à la boulangerie il fait attention. En polonais, « vous » ne se dit pas « wy » : on parle à la troisième personne ! 🎩",
+    grammarNotes: [
+      {
+        id: "g-84-1",
+        title: "Vouvoyer : pan / pani + 3e personne",
+        explanationFr:
+          "À un homme on dit pan, à une femme pani, et le verbe se met à la 3e personne du singulier, comme avec « il » ou « elle » : Czy pan mówi po polsku? Skąd pani jest? C'est comme si l'on demandait « Monsieur parle-t-il polonais ? ». Le verbe à la 2e personne (mówisz, jesteś) est réservé aux amis, à la famille et aux enfants.",
+        examples: [
+          { pl: "Czy pan mówi po francusku?", fr: "Parlez-vous français ? (à un homme)" },
+          { pl: "Jak się pani nazywa?", fr: "Comment vous appelez-vous ? (à une femme)", note: "avec un ami : Jak się nazywasz?" }
+        ]
+      },
+      {
+        id: "g-84-2",
+        title: "À plusieurs : państwo + pluriel ; interpeller : proszę pana",
+        explanationFr:
+          "Pour un couple ou un groupe, on emploie państwo avec le verbe à la 3e personne du PLURIEL : Skąd państwo są? Pour attirer l'attention de quelqu'un, on dit proszę pana (monsieur !) ou proszę pani (madame !). Entre deux amis, « vous » reste wy : Skąd jesteście?",
+        examples: [
+          { pl: "Czy państwo mają czas?", fr: "Avez-vous le temps ? (à plusieurs)", note: "mają : pluriel" },
+          { pl: "Proszę pani, to pani książka!", fr: "Madame, c'est votre livre !" }
+        ]
+      }
+    ],
+    vocabulary: [
+      { id: "v-84-pan", pl: "pan", fr: "monsieur / vous (à un homme)", category: "politesse",
+        example: { pl: "Czy pan tu mieszka?", fr: "Habitez-vous ici ?" } },
+      { id: "v-84-panstwo", pl: "państwo", fr: "mesdames et messieurs / vous (à plusieurs)", category: "politesse",
+        example: { pl: "Czy państwo czekają?", fr: "Est-ce que vous attendez ?" } },
+      { id: "v-84-prosze-pana", pl: "proszę pana", fr: "monsieur ! (pour l'interpeller)", category: "politesse",
+        example: { pl: "Proszę pana, gdzie jest hotel?", fr: "Monsieur, où est l'hôtel ?" } },
+      { id: "v-84-prosze-pani", pl: "proszę pani", fr: "madame ! (pour l'interpeller)", category: "politesse",
+        example: { pl: "Proszę pani, ile to kosztuje?", fr: "Madame, combien ça coûte ?" } },
+      { id: "v-84-nazwisko", pl: "nazwisko", fr: "le nom de famille", category: "identité",
+        example: { pl: "Moje nazwisko to Nowak.", fr: "Mon nom de famille est Nowak." } },
+      { id: "v-84-imie", pl: "imię", fr: "le prénom", category: "identité",
+        example: { pl: "Anna to ładne imię.", fr: "Anna est un joli prénom." } },
+      { id: "v-84-adres", pl: "adres", fr: "l'adresse", category: "identité",
+        example: { pl: "Jaki jest pana adres?", fr: "Quelle est votre adresse ? (à un homme)" } },
+      { id: "v-84-karta", pl: "karta", fr: "la carte", category: "objet",
+        example: { pl: "Czy ma pani kartę?", fr: "Avez-vous une carte ?" } },
+      { id: "v-84-gotowka", pl: "gotówka", fr: "l'argent liquide", category: "argent",
+        example: { pl: "Czy ma pan gotówkę?", fr: "Avez-vous du liquide ?" } },
+      { id: "v-84-placic", pl: "płacić", fr: "payer", category: "verbe",
+        example: { pl: "Płacę kartą.", fr: "Je paie par carte. (płacę, płacisz)" } }
+    ],
+    sentences: [
+      { id: "s-84-1", pl: "Czy pan mówi po francusku?", fr: "Parlez-vous français ? (à un homme)", grammarFocus: "g-84-1", clozeWord: "mówi",
+        wordBank: ["Czy", "pan", "mówi", "po", "francusku", "mówisz", "pani"] },
+      { id: "s-84-2", pl: "Jak się pani nazywa?", fr: "Comment vous appelez-vous ? (à une femme)", grammarFocus: "g-84-1", clozeWord: "nazywa",
+        wordBank: ["Jak", "się", "pani", "nazywa", "nazywasz", "pan"] },
+      { id: "s-84-3", pl: "Skąd państwo są?", fr: "D'où venez-vous ? (à un couple)", grammarFocus: "g-84-2", clozeWord: "są",
+        wordBank: ["Skąd", "państwo", "są", "jest", "jesteś"] },
+      { id: "s-84-4", pl: "Czy państwo płacą kartą?", fr: "Payez-vous par carte ? (à plusieurs)", grammarFocus: "g-84-2", clozeWord: "płacą",
+        wordBank: ["Czy", "państwo", "płacą", "kartą", "płaci", "karta"] }
+    ],
+    dialogues: [
+      {
+        id: "d-84-1",
+        title: "À la réception",
+        lines: [
+          { who: "A", pl: "Dzień dobry pani. Jak się pani nazywa?", fr: "Bonjour madame. Comment vous appelez-vous ?" },
+          { who: "B", pl: "Nazywam się Marie Dubois.", fr: "Je m'appelle Marie Dubois." },
+          { who: "A", pl: "Pani bardzo dobrze mówi po polsku!", fr: "Vous parlez très bien polonais !" },
+          { who: "B", pl: "Dziękuję, pan jest bardzo miły.", fr: "Merci, vous êtes très aimable.",
+            target: true, wordBank: ["Dziękuję", "pan", "jest", "bardzo", "miły", "jesteś", "pani"] }
+        ]
+      }
+    ],
+    productions: [
+      { id: "p-84-1", prompt: "Demande poliment à une femme : « Parlez-vous français ? »",
+        answers: ["Czy pani mówi po francusku?", "Czy mówi pani po francusku?", "Mówi pani po francusku?", "Pani mówi po francusku?"],
+        grammarFocus: "g-84-1", hint: "pani + mówić à la 3e personne" },
+      { id: "p-84-2", prompt: "Demande à un couple : « Habitez-vous en Pologne ? »",
+        answers: ["Czy państwo mieszkają w Polsce?", "Czy mieszkają państwo w Polsce?", "Mieszkają państwo w Polsce?", "Państwo mieszkają w Polsce?"],
+        grammarFocus: "g-84-2", hint: "państwo + 3e personne du pluriel" }
+    ]
+  },
+
+  /* ============= Sentier « Les fondations » — Questions, petits mots === */
+  {
+    id: "lesson-85",
+    order: 15,
+    title: "Les questions et les petits mots",
+    theme: "questions",
+    mascotIntro:
+      "Qui ? Quoi ? Pourquoi ? Żubr est très curieux. Avec quelques petits mots, tu vas pouvoir poser toutes les questions… et relier tes phrases ! ❓",
+    grammarNotes: [
+      {
+        id: "g-85-1",
+        title: "Poser une question : czy, kto, co, gdzie, kiedy, dlaczego",
+        explanationFr:
+          "Pour une question à laquelle on répond par oui ou non, on place czy en tête, sans rien changer d'autre : Pracujesz → Czy pracujesz? Pour les autres, le mot interrogatif ouvre la phrase : kto (qui), co (quoi), gdzie (où), skąd (d'où), kiedy (quand), jak (comment), dlaczego (pourquoi), ile (combien). Jaki (quel, de quelle sorte) s'accorde comme un adjectif : jaki dom, jaka szkoła, jakie imię.",
+        examples: [
+          { pl: "Kto to jest?", fr: "Qui est-ce ?" },
+          { pl: "Kiedy masz czas?", fr: "Quand as-tu le temps ?" }
+        ]
+      },
+      {
+        id: "g-85-2",
+        title: "Relier : i, a, ale, bo",
+        explanationFr:
+          "Le français « et » a deux traductions. « i » ADDITIONNE : kawa i herbata (un café et un thé). « a » COMPARE deux choses différentes : On pije kawę, a ona herbatę (lui boit un café, et elle un thé). « ale » veut dire « mais », et « bo » veut dire « parce que ». Devant a, ale et bo, on met toujours une virgule ; devant i, en général, non.",
+        examples: [
+          { pl: "Ja pracuję, a ty czytasz.", fr: "Moi je travaille, et toi tu lis.", note: "deux sujets qu'on compare : a" },
+          { pl: "Nie rozumiem, bo mówisz za szybko.", fr: "Je ne comprends pas, parce que tu parles trop vite." }
+        ]
+      }
+    ],
+    vocabulary: [
+      { id: "v-85-kto", pl: "kto", fr: "qui ?", category: "question",
+        example: { pl: "Kto tu mieszka?", fr: "Qui habite ici ?" } },
+      { id: "v-85-co", pl: "co", fr: "quoi ? / que ?", category: "question",
+        example: { pl: "Co to jest?", fr: "Qu'est-ce que c'est ?" } },
+      { id: "v-85-jak", pl: "jak", fr: "comment ?", category: "question",
+        example: { pl: "Jak się masz?", fr: "Comment vas-tu ?" } },
+      { id: "v-85-dlaczego", pl: "dlaczego", fr: "pourquoi ?", category: "question",
+        example: { pl: "Dlaczego pytasz?", fr: "Pourquoi demandes-tu ?" } },
+      { id: "v-85-skad", pl: "skąd", fr: "d'où ?", category: "question",
+        example: { pl: "Skąd to wiesz?", fr: "D'où sais-tu cela ?" } },
+      { id: "v-85-jaki", pl: "jaki", fr: "quel ? (de quelle sorte)", category: "question",
+        example: { pl: "Jaki jest twój adres?", fr: "Quelle est ton adresse ?" } },
+      { id: "v-85-i", pl: "i", fr: "et (on ajoute)", category: "connecteur",
+        example: { pl: "Mam brata i siostrę.", fr: "J'ai un frère et une sœur." } },
+      { id: "v-85-a", pl: "a", fr: "et / tandis que (on compare)", category: "connecteur",
+        example: { pl: "Ja jestem z Francji, a ty?", fr: "Moi, je viens de France, et toi ?" } },
+      { id: "v-85-tylko", pl: "tylko", fr: "seulement", category: "adverbe",
+        example: { pl: "Mam tylko jedno pytanie.", fr: "J'ai seulement une question." } },
+      { id: "v-85-szybko", pl: "szybko", fr: "vite", category: "adverbe",
+        example: { pl: "Czytasz bardzo szybko.", fr: "Tu lis très vite." } }
+    ],
+    sentences: [
+      { id: "s-85-1", pl: "Kto to jest?", fr: "Qui est-ce ?", grammarFocus: "g-85-1", clozeWord: "Kto",
+        wordBank: ["Kto", "to", "jest", "co", "gdzie"] },
+      { id: "s-85-2", pl: "Dlaczego nie pracujesz?", fr: "Pourquoi ne travailles-tu pas ?", grammarFocus: "g-85-1", clozeWord: "Dlaczego",
+        wordBank: ["Dlaczego", "nie", "pracujesz", "kiedy", "pracuję"] },
+      { id: "s-85-3", pl: "On pije kawę, a ona herbatę.", fr: "Lui boit un café, et elle un thé.", grammarFocus: "g-85-2", clozeWord: "a",
+        wordBank: ["On", "pije", "kawę", "a", "ona", "herbatę", "i", "bo"] },
+      { id: "s-85-4", pl: "Nie rozumiem, bo mówisz za szybko.", fr: "Je ne comprends pas, parce que tu parles trop vite.", grammarFocus: "g-85-2", clozeWord: "bo",
+        wordBank: ["Nie", "rozumiem", "bo", "mówisz", "za", "szybko", "ale", "szybki"] }
+    ],
+    dialogues: [
+      {
+        id: "d-85-1",
+        title: "Un ami très curieux",
+        lines: [
+          { who: "A", pl: "Kto to jest?", fr: "Qui est-ce ?" },
+          { who: "B", pl: "To moja siostra, Ania.", fr: "C'est ma sœur, Ania." },
+          { who: "A", pl: "Dlaczego ona nic nie mówi?", fr: "Pourquoi ne dit-elle rien ?" },
+          { who: "B", pl: "Bo nie rozumie po francusku.", fr: "Parce qu'elle ne comprend pas le français.",
+            target: true, wordBank: ["Bo", "nie", "rozumie", "po", "francusku", "rozumiem", "ale"] }
+        ]
+      }
+    ],
+    productions: [
+      { id: "p-85-1", prompt: "Traduis : « Moi je travaille, et toi tu lis. »",
+        answers: ["Ja pracuję, a ty czytasz."],
+        grammarFocus: "g-85-2", hint: "on compare deux personnes : i ou a ?" },
+      { id: "p-85-2", prompt: "Traduis (à un ami) : « Pourquoi attends-tu ? »",
+        answers: ["Dlaczego czekasz?", "Czemu czekasz?", "Dlaczego ty czekasz?"],
+        grammarFocus: "g-85-1", hint: "dlaczego + czekać, « tu » : -asz" }
     ]
   }
 ];

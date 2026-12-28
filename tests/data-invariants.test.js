@@ -1,7 +1,7 @@
 /* =====================================================================
    INVARIANTS DE DONNÉES — data/lessons.js et data/badges.js
    ---------------------------------------------------------------------
-   Ces contraintes ne sont PAS exprimables en TypeScript (unicité sur 1236 ids,
+   Ces contraintes ne sont PAS exprimables en TypeScript (unicité sur 1313 ids,
    « exactement une ligne target », wordBank ⊇ mots(pl), clés étrangères…) :
    ce fichier est donc le seul filet possible.
    ===================================================================== */
@@ -46,22 +46,22 @@ const mots = (s) => Speech.normalize(s).split(/\s+/).filter(Boolean);
 
 /* ------------------------------ structure ---------------------------- */
 describe("structure", () => {
-  it("80 leçons, ids uniques", () => {
-    expect(POLISH_LESSONS).toHaveLength(80);
-    expect(new Set(POLISH_LESSONS.map((l) => l.id)).size).toBe(80);
+  it("85 leçons, ids uniques", () => {
+    expect(POLISH_LESSONS).toHaveLength(85);
+    expect(new Set(POLISH_LESSONS.map((l) => l.id)).size).toBe(85);
   });
 
-  it("1236 item-ids au total, tous uniques", () => {
-    expect(vocab).toHaveLength(876);
-    expect(sentences).toHaveLength(320);
-    expect(dialogues).toHaveLength(40);
-    expect(tousLesIds).toHaveLength(1236);
-    expect(new Set(tousLesIds).size).toBe(1236);
+  it("1313 item-ids au total, tous uniques", () => {
+    expect(vocab).toHaveLength(928);
+    expect(sentences).toHaveLength(340);
+    expect(dialogues).toHaveLength(45);
+    expect(tousLesIds).toHaveLength(1313);
+    expect(new Set(tousLesIds).size).toBe(1313);
   });
 
-  it("order est exactement [1..80]", () => {
+  it("order est exactement [1..85]", () => {
     const ordres = POLISH_LESSONS.map((l) => l.order).sort((a, b) => a - b);
-    expect(ordres).toEqual(Array.from({ length: 80 }, (_, i) => i + 1));
+    expect(ordres).toEqual(Array.from({ length: 85 }, (_, i) => i + 1));
   });
 
   it("chaque leçon a 4 phrases et 2 notes de grammaire", () => {
@@ -69,8 +69,8 @@ describe("structure", () => {
       expect(l.sentences, l.id).toHaveLength(4);
       expect(l.grammarNotes, l.id).toHaveLength(2);
     }
-    expect(sentences).toHaveLength(320);
-    expect(grammarNotes).toHaveLength(160);
+    expect(sentences).toHaveLength(340);
+    expect(grammarNotes).toHaveLength(170);
   });
 
   it("les champs obligatoires sont présents partout", () => {
@@ -104,7 +104,7 @@ describe("dialogues", () => {
       expect(cibles[0].wordBank, d.id).toBeTruthy();
     }
     // makeDialogue retourne null sans cible, et session.js l'ignore en silence.
-    expect(dialogues).toHaveLength(40);
+    expect(dialogues).toHaveLength(45);
   });
 
   it("la cible est la dernière ligne, et c'est B qui parle", () => {
@@ -126,7 +126,7 @@ describe("dialogues", () => {
 
 /* ------------------------------- wordBank ---------------------------- */
 describe("wordBank", () => {
-  // 360 exercices « build » : 320 phrases + 40 répliques cibles.
+  // 385 exercices « build » : 340 phrases + 45 répliques cibles.
   const casBuild = [
     ...sentences.map((s) => ({ id: s.id, pl: s.pl, bank: s.wordBank })),
     ...dialogues.map((d) => {
@@ -135,8 +135,8 @@ describe("wordBank", () => {
     })
   ];
 
-  it("couvre tous les mots normalisés de pl (360 cas) — sinon l'exercice est insoluble", () => {
-    expect(casBuild).toHaveLength(360);
+  it("couvre tous les mots normalisés de pl (385 cas) — sinon l'exercice est insoluble", () => {
+    expect(casBuild).toHaveLength(385);
     for (const c of casBuild) {
       const banque = c.bank.map((w) => Speech.normalize(w));
       for (const m of mots(c.pl))
@@ -167,7 +167,7 @@ describe("grammaire", () => {
         n++;
       }
     }
-    expect(n).toBe(320);
+    expect(n).toBe(340);
   });
 
   it("toutes les notes de grammaire sont référencées (réciproque)", () => {
@@ -208,15 +208,15 @@ describe("hygiène textuelle", () => {
   });
 });
 
-/* ------------- le standard de difficulté du sentier 14 --------------- */
-/* Invariant VOLONTAIREMENT limité aux leçons d'order >= 66. Les 36 phrases des
-   orders 57 à 65 n'ont aucun distracteur — leur `build` n'est qu'une remise en
+/* ------------- le standard de difficulté du sentier 15 --------------- */
+/* Invariant VOLONTAIREMENT limité aux leçons d'order >= 71. Les 36 phrases des
+   orders 62 à 70 n'ont aucun distracteur — leur `build` n'est qu'une remise en
    ordre — et les corriger rétroactivement changerait un contenu déjà appris.
    La borne fixe donc le standard pour tout ce qui s'écrit désormais, sans
-   réécrire le passé. Le jour où les orders 57-65 sont enrichis, il suffit de
+   réécrire le passé. Le jour où les orders 62-70 sont enrichis, il suffit de
    descendre la borne. */
-describe("difficulté des leçons B1/B2 (order >= 66)", () => {
-  const DEPUIS = 66;
+describe("difficulté des leçons B1/B2 (order >= 71)", () => {
+  const DEPUIS = 71;
   const casRecents = POLISH_LESSONS.filter((l) => l.order >= DEPUIS).flatMap((l) => [
     ...l.sentences.map((sn) => ({ id: sn.id, pl: sn.pl, bank: sn.wordBank })),
     ...(l.dialogues || []).map((d) => {
@@ -297,8 +297,8 @@ describe("lectures (readings)", () => {
 });
 
 describe("productions libres (write)", () => {
-  it("58 productions, ids uniques", () => {
-    expect(productions).toHaveLength(58);
+  it("66 productions, ids uniques", () => {
+    expect(productions).toHaveLength(66);
     expect(new Set(productions.map((pr) => pr.id)).size).toBe(productions.length);
   });
 

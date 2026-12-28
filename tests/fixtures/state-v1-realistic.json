@@ -3579,6 +3579,26 @@
     "lesson-80": {
       "status": "locked",
       "bestScore": 0
+    },
+    "lesson-81": {
+      "status": "available",
+      "bestScore": 0
+    },
+    "lesson-82": {
+      "status": "locked",
+      "bestScore": 0
+    },
+    "lesson-83": {
+      "status": "locked",
+      "bestScore": 0
+    },
+    "lesson-84": {
+      "status": "locked",
+      "bestScore": 0
+    },
+    "lesson-85": {
+      "status": "locked",
+      "bestScore": 0
     }
   },
   "badges": [

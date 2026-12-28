@@ -134,7 +134,10 @@ describe("chargement de la fixture réaliste", () => {
     // (sentier 15, orders 71-75) sont appendues APRÈS lesson-70 (order 70),
     // `locked` dans cette fixture → elles aussi `locked`, d'où +5. Même chose pour
     // lesson-76..80 (sentier 16, orders 76-80), appendues après lesson-75 : +5.
-    expect(parStatut).toEqual({ completed: 29, available: 8, locked: 43 });
+    // lesson-81..85 (« Les fondations », insérées juste après lesson-24) : la
+    // première suit une leçon `completed` → +1 `available`, les autres → +4
+    // `locked`. Les `order` cités ci-dessus sont ceux d'avant cette insertion.
+    expect(parStatut).toEqual({ completed: 29, available: 9, locked: 47 });
   });
 
   it("rolloverDay est un no-op : todayDate vaut déjà l'ancre", () => {
@@ -175,7 +178,7 @@ describe("ensureLessonStatuses", () => {
   // LE cas discriminant, choisi pour que le tri par `order` soit la seule
   // implémentation qui passe. `lesson-05` a order 9 ; son successeur par ORDER
   // est `lesson-24` (order 10, position physique 23), alors que son successeur
-  // PHYSIQUE est `lesson-06` (order 11). Un déverrouillage fondé sur la position
+  // PHYSIQUE est `lesson-06` (order 16). Un déverrouillage fondé sur la position
   // ouvrirait donc lesson-06 — vérifié par mutation : retirer le `.sort()` de
   // ensureLessonStatuses fait bien rougir ce test.
   it("déverrouille par ORDER et non par position dans le tableau", () => {

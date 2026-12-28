@@ -1,7 +1,7 @@
 /* =====================================================================
    EXERCISES — génération et correction. Le test le plus précieux du fichier
-   sont ceux de « résolubilité du corpus » : ils vérifient que les 360 exercices
-   « build », les 85 questions de lecture et les 58 productions du corpus sont
+   sont ceux de « résolubilité du corpus » : ils vérifient que les 385 exercices
+   « build », les 85 questions de lecture et les 66 productions du corpus sont
    RÉSOLUBLES, à travers le vrai code de correction — donc immunisé contre une
    divergence entre la logique du test et celle de la prod.
    ===================================================================== */
@@ -95,9 +95,9 @@ describe("dialogue", () => {
     ).toBeNull();
   });
 
-  it("sur les 40 dialogues réels : answer = pl de la cible, bank non vide", () => {
+  it("sur les 45 dialogues réels : answer = pl de la cible, bank non vide", () => {
     const dialogues = POLISH_LESSONS.flatMap((l) => l.dialogues || []);
-    expect(dialogues).toHaveLength(40);
+    expect(dialogues).toHaveLength(45);
     for (const d of dialogues) {
       const ex = Exercises.makeDialogue(d);
       const cible = d.lines.find((li) => li.target);
@@ -144,11 +144,11 @@ describe("check", () => {
 
 /* ------------------------------------------------------------------ */
 describe("résolubilité du corpus", () => {
-  // Le test à plus forte valeur : pour CHACUN des 360 exercices build du jeu,
+  // Le test à plus forte valeur : pour CHACUN des 385 exercices build du jeu,
   // reconstituer la phrase dans l'ordre depuis wordBank doit être accepté par
   // le vrai check(). Un wordBank incomplet rendrait l'exercice impossible à
   // valider, sans qu'aucune erreur ne soit levée en production.
-  it("les 360 exercices build/dialogue sont tous résolubles", () => {
+  it("les 385 exercices build/dialogue sont tous résolubles", () => {
     const cas = [
       ...sentences.map((s) => ({ id: s.id, type: "build", pl: s.pl, bank: s.wordBank })),
       ...POLISH_LESSONS.flatMap((l) => l.dialogues || []).map((d) => {
@@ -156,7 +156,7 @@ describe("résolubilité du corpus", () => {
         return { id: d.id, type: "dialogue", pl: t.pl, bank: t.wordBank };
       })
     ];
-    expect(cas).toHaveLength(360);
+    expect(cas).toHaveLength(385);
 
     const insolubles = [];
     for (const c of cas) {
@@ -196,7 +196,7 @@ describe("résolubilité du corpus", () => {
     expect(insolubles).toEqual([]);
   });
 
-  it("les 58 productions libres sont toutes résolubles, sur chaque variante", () => {
+  it("les 66 productions libres sont toutes résolubles, sur chaque variante", () => {
     const insolubles = [];
     let n = 0;
     for (const l of POLISH_LESSONS)
@@ -206,7 +206,7 @@ describe("résolubilité du corpus", () => {
         for (const a of pr.answers)
           if (!Exercises.check(ex, a)) insolubles.push(pr.id + " ← " + a);
       }
-    expect(n).toBe(58);
+    expect(n).toBe(66);
     expect(insolubles).toEqual([]);
   });
 });

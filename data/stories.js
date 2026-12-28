@@ -205,7 +205,7 @@ export const POLISH_STORIES = [
   /* ======================== Sentier 3 — le foyer ======================= */
   {
     id: "story-3-wizyta",
-    trailIndex: 2,
+    trailIndex: 3,
     icon: "🦅",
     title: "Wizyta u Żubra",
     titleFr: "La visite chez Żubr",
@@ -395,7 +395,7 @@ export const POLISH_STORIES = [
   },
 
   /* ==================== Sentier 14 — la culture ======================= */
-  /* Capstone du sentier 14. Elle rejoue volontairement ce que les leçons
+  /* Capstone du sentier 15. Elle rejoue volontairement ce que les leçons
      66-70 viennent d'enseigner : participes adverbiaux (słuchając,
      usłyszawszy), numéraux personnels (trzech krytyków), diminutifs (kawka,
      ciastka), corrélation im… tym…, et deux tournures familières (spoko,
@@ -403,7 +403,7 @@ export const POLISH_STORIES = [
      premières histoires : le niveau visé est B1/B2, pas A2. */
   {
     id: "story-4-filharmonia",
-    trailIndex: 13,
+    trailIndex: 14,
     icon: "🎻",
     title: "Wieczór w filharmonii",
     titleFr: "Une soirée à la philharmonie",
@@ -514,7 +514,7 @@ export const POLISH_STORIES = [
     ]
   },
   /* ================= Sentier 15 — le sentier des voix ================= */
-  /* Révise ce que le sentier 15 vient d'enseigner, dans l'ordre où il l'a
+  /* Révise ce que le sentier 16 vient d'enseigner, dans l'ordre où il l'a
      enseigné : voix impersonnelle en -no/-to (podpisano, odzyskano, pokazywano),
      participe actif en -ący (strajkujący), passif imperfectif (jest pokazywana),
      `się` impersonnel (idzie się, mówi się), irréel du passé (gdyby nie…,
@@ -524,7 +524,7 @@ export const POLISH_STORIES = [
      warunkiem że) et l'opposition déterminé / indéterminé (idzie się / jeżdżę). */
   {
     id: "story-15-gdansk",
-    trailIndex: 14,
+    trailIndex: 15,
     icon: "⚓",
     title: "Brama numer dwa",
     titleFr: "La porte numéro deux",
@@ -635,7 +635,7 @@ export const POLISH_STORIES = [
     ]
   },
   /* ============== Sentier 16 — le sentier de l'installation ============== */
-  /* Révise ce que le sentier 16 vient d'enseigner, dans l'ordre où il l'a
+  /* Révise ce que le sentier 17 vient d'enseigner, dans l'ordre où il l'a
      enseigné : verbes de position (stoi, wisi, postawić, położyć, powiesić),
      swój contre twój, registre formel (Pani, proszę), niech et l'impératif en
      -my (chodźmy), fractions et pourcentages (połowa, półtora, procent),
@@ -644,7 +644,7 @@ export const POLISH_STORIES = [
      przeprowadzić się). */
   {
     id: "story-16-klucze",
-    trailIndex: 15,
+    trailIndex: 16,
     icon: "🔑",
     title: "Nowe klucze",
     titleFr: "Les nouvelles clés",

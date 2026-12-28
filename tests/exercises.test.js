@@ -1,7 +1,7 @@
 /* =====================================================================
    EXERCISES — génération et correction. Le test le plus précieux du fichier
    sont ceux de « résolubilité du corpus » : ils vérifient que les 394 exercices
-   « build », les 130 questions de lecture et les 93 productions du corpus sont
+   « build », les 130 questions de lecture et les 175 productions du corpus sont
    RÉSOLUBLES, à travers le vrai code de correction — donc immunisé contre une
    divergence entre la logique du test et celle de la prod.
    ===================================================================== */
@@ -196,7 +196,7 @@ describe("résolubilité du corpus", () => {
     expect(insolubles).toEqual([]);
   });
 
-  it("les 93 productions libres sont toutes résolubles, sur chaque variante", () => {
+  it("les 175 productions libres sont toutes résolubles, sur chaque variante", () => {
     const insolubles = [];
     let n = 0;
     for (const l of POLISH_LESSONS)
@@ -206,7 +206,7 @@ describe("résolubilité du corpus", () => {
         for (const a of pr.answers)
           if (!Exercises.check(ex, a)) insolubles.push(pr.id + " ← " + a);
       }
-    expect(n).toBe(93);
+    expect(n).toBe(175);
     expect(insolubles).toEqual([]);
   });
 });

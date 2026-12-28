@@ -527,11 +527,12 @@ fin de tableau).
 **Le cas facile, à préférer quand la pédagogie le permet** : ajouter **5 leçons
 en fin de parcours** avec des `order` neufs. Rien à renuméroter, aucune leçon
 reverrouillée, et le total reste un multiple de 5 — c'est ainsi que les
-trois derniers sentiers (orders 71-85) ont été ajoutés. Insérer un **sentier
-entier** au milieu est la deuxième option : c'est ainsi que « Les fondations »
-occupe les orders 11-15 (+5 sur les `order` suivants, une entrée dans `TRAILS`,
-+1 sur le `trailIndex` des histoires situées après). Les étapes 2 et 4 ci-dessous tombent alors, et l'étape 5 se limite à
-ajouter les nouvelles clés.
+trois derniers sentiers (orders 71-85) ont été ajoutés. Les étapes 2 et 4
+ci-dessous tombent alors, et l'étape 5 se limite à ajouter les nouvelles clés.
+
+**L'autre option propre** : insérer un **sentier entier** (5 leçons). C'est ainsi
+que « Les fondations » occupe les orders 11-15 : +5 sur les `order` suivants, une
+entrée dans `TRAILS`, +1 sur le `trailIndex` des histoires situées après.
 
 1. **Écrire le bloc** : `order` cible, **exactement 4** `sentences` et **2**
    `grammarNotes` (les deux référencées par un `grammarFocus`), vocabulaire avec

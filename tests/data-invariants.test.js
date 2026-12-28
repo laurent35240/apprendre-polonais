@@ -294,8 +294,8 @@ describe("lectures (readings)", () => {
 });
 
 describe("productions libres (write)", () => {
-  it("93 productions, ids uniques", () => {
-    expect(productions).toHaveLength(93);
+  it("175 productions, ids uniques", () => {
+    expect(productions).toHaveLength(175);
     expect(new Set(productions.map((pr) => pr.id)).size).toBe(productions.length);
   });
 

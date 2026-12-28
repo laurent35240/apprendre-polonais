@@ -444,10 +444,11 @@ export const POLISH_LESSONS = [
         id: "g-23-2",
         title: "Nombres composés (21, 35, 47…)",
         explanationFr:
-          "On juxtapose la dizaine et le chiffre : dwadzieścia dwa (22), trzydzieści pięć (35). La règle rok/lata/lat s'applique au dernier chiffre : 21 → dwadzieścia jeden rok, 22 → dwadzieścia dwa lata, 25 → dwadzieścia pięć lat.",
+          "On juxtapose la dizaine et le chiffre : dwadzieścia dwa (22), trzydzieści pięć (35). Le dernier chiffre décide entre lata et lat : 22 → dwadzieścia dwa lata, 25 → dwadzieścia pięć lat. Piège : 21, 31, 41… prennent « lat » (dwadzieścia jeden lat). « Rok » ne s'emploie que pour 1 tout seul : jeden rok.",
         examples: [
           { pl: "Mam trzydzieści dwa lata.", fr: "J'ai trente-deux ans." },
-          { pl: "Mam sześćdziesiąt pięć lat.", fr: "J'ai soixante-cinq ans." }
+          { pl: "Mam sześćdziesiąt pięć lat.", fr: "J'ai soixante-cinq ans." },
+          { pl: "Mam dwadzieścia jeden lat.", fr: "J'ai vingt et un ans.", note: "21 → lat, jamais « rok »" }
         ]
       }
     ],
@@ -599,10 +600,12 @@ export const POLISH_LESSONS = [
         id: "g-07-1",
         title: "Le locatif après « w » (dans) et « na » (sur/à)",
         explanationFr:
-          "Pour dire OÙ on est, on utilise « w » ou « na » + le locatif. Féminins : -a → -ie (kuchnia → w kuchni). Souvent terminaison -e/-ie.",
+          "Pour dire OÙ on est, on utilise « w » ou « na » + le locatif. Féminin : le plus souvent -e, et la consonne change (szkoła → szkole, Polska → Polsce) ; -i après une consonne molle (kuchnia → kuchni) ; -y après c, cz, sz, rz, ż (praca → pracy). Masculin et neutre : -e, là aussi avec une consonne qui change (stół → stole, okno → oknie), ou -u après k, g, ch et les consonnes molles (park → parku, pokój → pokoju). « dom → domu » est une exception à retenir.",
         examples: [
           { pl: "w domu", fr: "à la maison", note: "dom → domu" },
-          { pl: "w Polsce", fr: "en Pologne", note: "Polska → Polsce" }
+          { pl: "w Polsce", fr: "en Pologne", note: "Polska → Polsce" },
+          { pl: "w kuchni", fr: "dans la cuisine", note: "kuchnia → kuchni" },
+          { pl: "na stole", fr: "sur la table", note: "stół → stole" }
         ]
       },
       {
@@ -821,7 +824,7 @@ export const POLISH_LESSONS = [
     title: "Projets et futur — l'aspect verbal",
     theme: "futur",
     mascotIntro:
-      "Que fera Żubr demain ? Le polonais a DEUX versions de chaque verbe selon qu'on finit l'action ou pas. Le fameux « aspect ». Courage, tu y es presque ! 🎉",
+      "Que fera Żubr demain ? Le polonais a DEUX versions de chaque verbe selon qu'on finit l'action ou pas. Le fameux « aspect ». Courage, c'est LE point qui change tout ! 💪",
     grammarNotes: [
       {
         id: "g-10-1",
@@ -1135,8 +1138,8 @@ export const POLISH_LESSONS = [
       { id: "v-16-mapa", pl: "mapa", fr: "la carte", category: "ville" }
     ],
     sentences: [
-      { id: "s-16-1", pl: "Idę do dworca.", fr: "Je vais à la gare.", grammarFocus: "g-16-1",
-        wordBank: ["Idę", "do", "dworca"] },
+      { id: "s-16-1", pl: "Idę na dworzec.", fr: "Je vais à la gare.", grammarFocus: "g-16-1",
+        wordBank: ["Idę", "na", "dworzec", "do", "dworcu"] },
       { id: "s-16-2", pl: "Jadę do Warszawy.", fr: "Je vais à Varsovie.", grammarFocus: "g-16-1",
         wordBank: ["Jadę", "do", "Warszawy"] },
       { id: "s-16-3", pl: "Skręć w prawo.", fr: "Tourne à droite.", grammarFocus: "g-16-2",
@@ -1377,7 +1380,7 @@ export const POLISH_LESSONS = [
     title: "Au bureau et projets polis — le conditionnel",
     theme: "conditionnel",
     mascotIntro:
-      "Żubr voudrait un café, pourrait aider, préférerait une sieste… Le conditionnel, c'est la politesse à la polonaise. Dernière ligne droite ! 🎉",
+      "Żubr voudrait un café, pourrait aider, préférerait une sieste… Le conditionnel, c'est la politesse à la polonaise. 🎩",
     grammarNotes: [
       {
         id: "g-21-1",
@@ -1798,12 +1801,13 @@ export const POLISH_LESSONS = [
       },
       {
         id: "g-29-2",
-        title: "gotować dla + génitif",
+        title: "dla et potrzebować + génitif",
         explanationFr:
-          "« pour quelqu'un » = « dla » + génitif. « Gotuję dla rodziny » (rodzina → rodziny), « dla dzieci ».",
+          "« pour quelqu'un » = « dla » + génitif. « Gotuję dla rodziny » (rodzina → rodziny), « dla dzieci ». Même cas après « potrzebować » (avoir besoin de) : nóż → potrzebuję noża, cebula → potrzebuję cebuli, pomidory → potrzebuję pomidorów.",
         examples: [
           { pl: "Gotuję obiad dla rodziny.", fr: "Je cuisine le déjeuner pour la famille." },
-          { pl: "To jest prezent dla mamy.", fr: "C'est un cadeau pour maman." }
+          { pl: "To jest prezent dla mamy.", fr: "C'est un cadeau pour maman." },
+          { pl: "Potrzebuję noża.", fr: "J'ai besoin d'un couteau.", note: "nóż → noża" }
         ]
       }
     ],
@@ -1828,8 +1832,8 @@ export const POLISH_LESSONS = [
         wordBank: ["Gotuję", "obiad", "dla", "rodziny", "rodzina"] },
       { id: "s-29-3", pl: "Ten przepis jest bardzo prosty.", fr: "Cette recette est très simple.", grammarFocus: "g-29-1",
         wordBank: ["Ten", "przepis", "jest", "bardzo", "prosty"] },
-      { id: "s-29-4", pl: "Potrzebuję nóż i widelec.", fr: "J'ai besoin d'un couteau et d'une fourchette.", grammarFocus: "g-29-2",
-        wordBank: ["Potrzebuję", "nóż", "i", "widelec", "łyżkę"] }
+      { id: "s-29-4", pl: "Potrzebuję noża i widelca.", fr: "J'ai besoin d'un couteau et d'une fourchette.", grammarFocus: "g-29-2",
+        wordBank: ["Potrzebuję", "noża", "i", "widelca", "nóż", "widelec"] }
     ],
     dialogues: [
       {
@@ -1839,8 +1843,8 @@ export const POLISH_LESSONS = [
           { who: "A", pl: "Co robisz?", fr: "Qu'est-ce que tu fais ?" },
           { who: "B", pl: "Gotuję zupę pomidorową.", fr: "Je prépare une soupe de tomates." },
           { who: "A", pl: "Jakie składniki są potrzebne?", fr: "Quels ingrédients faut-il ?" },
-          { who: "B", pl: "Potrzebuję pomidory i cebulę.", fr: "J'ai besoin de tomates et d'un oignon.",
-            target: true, wordBank: ["Potrzebuję", "pomidory", "i", "cebulę", "cebula"] }
+          { who: "B", pl: "Potrzebuję pomidorów i cebuli.", fr: "J'ai besoin de tomates et d'un oignon.",
+            target: true, wordBank: ["Potrzebuję", "pomidorów", "i", "cebuli", "pomidory", "cebulę"] }
         ]
       }
     ]
@@ -1869,7 +1873,7 @@ export const POLISH_LESSONS = [
         id: "g-30-2",
         title: "Le pluriel masculin personnel (à part !)",
         explanationFr:
-          "Quand il s'agit d'hommes, le pluriel est spécial : mężczyzna → mężczyźni, student → studenci, Polak → Polacy. Certains sont irréguliers : człowiek → ludzie, dziecko → dzieci.",
+          "Quand il s'agit d'hommes, le pluriel est spécial : mężczyzna → mężczyźni, student → studenci, Polak → Polacy. Człowiek → ludzie (les gens) est irrégulier. Attention, « dzieci » (les enfants, de dziecko) est irrégulier aussi mais n'en fait PAS partie : il s'accorde comme les choses et les femmes (te dzieci, małe dzieci).",
         examples: [
           { pl: "Mężczyźni czytają gazety.", fr: "Les hommes lisent les journaux." },
           { pl: "W parku są ludzie.", fr: "Il y a des gens dans le parc." }
@@ -2414,7 +2418,7 @@ export const POLISH_LESSONS = [
           "me/te/le/la… : mnie (me), cię/ciebie (te), go (le), ją (la), nas (nous), was (vous), ich/je (les). « Znam go », « Widzę ją ».",
         examples: [
           { pl: "Znam go dobrze.", fr: "Je le connais bien." },
-          { pl: "Czy widzisz ją?", fr: "La vois-tu ?" }
+          { pl: "Czy ją widzisz?", fr: "La vois-tu ?" }
         ]
       },
       {
@@ -2445,8 +2449,8 @@ export const POLISH_LESSONS = [
     sentences: [
       { id: "s-38-1", pl: "Znam go dobrze.", fr: "Je le connais bien.", grammarFocus: "g-38-1",
         wordBank: ["Znam", "go", "dobrze", "ją"] },
-      { id: "s-38-2", pl: "Czy widzisz ją?", fr: "La vois-tu ?", grammarFocus: "g-38-1",
-        wordBank: ["Czy", "widzisz", "ją", "go"] },
+      { id: "s-38-2", pl: "Czy ją widzisz?", fr: "La vois-tu ?", grammarFocus: "g-38-1",
+        wordBank: ["Czy", "ją", "widzisz", "go", "jej"] },
       { id: "s-38-3", pl: "Daj mi to.", fr: "Donne-moi ça.", grammarFocus: "g-38-2",
         wordBank: ["Daj", "mi", "to", "ci"] },
       { id: "s-38-4", pl: "Pomogę wam jutro.", fr: "Je vous aiderai demain.", grammarFocus: "g-38-2",
@@ -2478,9 +2482,9 @@ export const POLISH_LESSONS = [
     grammarNotes: [
       {
         id: "g-39-1",
-        title: "Où l'on est : w / nad + locatif",
+        title: "Où l'on est : w + locatif, nad + instrumental",
         explanationFr:
-          "Lieu : « w lesie » (dans la forêt), « nad jeziorem » (au bord du lac, nad + instrumental), « w górach » (à la montagne, pluriel).",
+          "« w » + locatif : « w lesie » (dans la forêt), « w górach » (à la montagne, pluriel). « nad » (au bord de, au-dessus de) + instrumental : « nad jeziorem » (au bord du lac), « nad morzem » (à la mer).",
         examples: [
           { pl: "Nad jeziorem rosną wysokie drzewa.", fr: "De grands arbres poussent au bord du lac." },
           { pl: "W lesie mieszkają dzikie zwierzęta.", fr: "Des animaux sauvages vivent dans la forêt." }
@@ -2637,7 +2641,7 @@ export const POLISH_LESSONS = [
         id: "g-43-2",
         title: "L'adjectif à l'instrumental et au locatif",
         explanationFr:
-          "Instrumental (z, przez) : -ym (masc./neutre), -ą (fém.). Locatif (o, w, na) : -ym (masc./neutre), -ej (fém.). « Rozmawiam z miłym sąsiadem », « Myślę o trudnej decyzji ».",
+          "Instrumental (après z « avec », nad, pod, przed) : -ym/-im (masc./neutre), -ą (fém.). Locatif (après o, w, na) : -ym/-im (masc./neutre), -ej (fém.). « Rozmawiam z miłym sąsiadem », « Myślę o trudnej decyzji ».",
         examples: [
           { pl: "Rozmawiam z zajętym kolegą.", fr: "Je parle avec un collègue occupé.", note: "instrumental" },
           { pl: "Myślę o trudnej decyzji.", fr: "Je pense à une décision difficile.", note: "locatif" }
@@ -2692,9 +2696,9 @@ export const POLISH_LESSONS = [
         id: "g-41-2",
         title: "Paires aspectuelles courantes",
         explanationFr:
-          "Beaucoup de paires changent de radical : iść/pójść (aller à pied), jechać/pojechać (aller en véhicule), widzieć/zobaczyć (voir). Le perfectif marque un résultat ponctuel, pas une habitude.",
+          "Le perfectif se forme souvent avec un préfixe : pisać/napisać (écrire), iść/pójść (aller à pied), jechać/pojechać (aller en véhicule). Quelques paires changent complètement de verbe : widzieć/zobaczyć (voir), mówić/powiedzieć (dire). Le perfectif marque un résultat ponctuel, pas une habitude. Pour une habitude, « aller » a même un verbe à part : chodzić (à pied), jeździć (en véhicule).",
         examples: [
-          { pl: "Codziennie idę do pracy, ale dziś pójdę wcześniej.", fr: "Chaque jour je vais au travail, mais aujourd'hui j'irai plus tôt.", note: "imperfectif puis perfectif" },
+          { pl: "Codziennie chodzę do pracy o ósmej, ale dziś pójdę wcześniej.", fr: "Chaque jour je vais au travail à huit heures, mais aujourd'hui j'irai plus tôt.", note: "l'habitude (chodzę), puis une seule fois (pójdę)" },
           { pl: "Wczoraj zobaczyłem coś dziwnego.", fr: "Hier j'ai vu quelque chose de bizarre.", note: "perfectif, passé ponctuel" }
         ]
       }
@@ -2713,8 +2717,8 @@ export const POLISH_LESSONS = [
       { id: "v-41-wreszcie", pl: "wreszcie", fr: "enfin", category: "adverbe" }
     ],
     sentences: [
-      { id: "s-41-1", pl: "Codziennie idę do pracy, ale dziś pójdę wcześniej.", fr: "Chaque jour je vais au travail, mais aujourd'hui j'irai plus tôt.", grammarFocus: "g-41-2",
-        wordBank: ["Codziennie", "idę", "do", "pracy", "ale", "dziś", "pójdę", "wcześniej"] },
+      { id: "s-41-1", pl: "Codziennie chodzę do pracy o ósmej, ale dziś pójdę wcześniej.", fr: "Chaque jour je vais au travail à huit heures, mais aujourd'hui j'irai plus tôt.", grammarFocus: "g-41-2",
+        wordBank: ["Codziennie", "chodzę", "do", "pracy", "o", "ósmej", "ale", "dziś", "pójdę", "wcześniej", "idę", "chodzić"] },
       { id: "s-41-2", pl: "Przeczytam tę książkę do piątku.", fr: "Je lirai ce livre avant vendredi.", grammarFocus: "g-41-1",
         wordBank: ["Przeczytam", "tę", "książkę", "do", "piątku", "czytam"] },
       { id: "s-41-3", pl: "Wczoraj zobaczyłem coś dziwnego.", fr: "Hier j'ai vu quelque chose de bizarre.", grammarFocus: "g-41-2",
@@ -2725,8 +2729,8 @@ export const POLISH_LESSONS = [
     productions: [
       { id: "p-41-1", prompt: "Transforme au perfectif : tu es en train d'écrire une lettre (« Piszę list. ») → dis que tu l'AURAS TERMINÉE ce soir.",
         answers: ["Napiszę list wieczorem.", "Napiszę ten list wieczorem."], grammarFocus: "g-41-1", hint: "napisać = perfectif de pisać" },
-      { id: "p-41-2", prompt: "Transforme au passé perfectif : « Codziennie idę do szkoły. » → dis qu'hier, pour une fois, tu ES ALLÉ à l'école en retard.",
-        answers: ["Wczoraj poszedłem do szkoły późno.", "Wczoraj poszłam do szkoły późno."], grammarFocus: "g-41-2", hint: "pójść = perfectif de iść" },
+      { id: "p-41-2", prompt: "Transforme au passé perfectif : « Codziennie chodzę do szkoły. » → dis qu'hier tu es allé(e) à l'école TARD (późno).",
+        answers: ["Wczoraj poszedłem do szkoły późno.", "Wczoraj poszłam do szkoły późno.", "Wczoraj późno poszedłem do szkoły.", "Wczoraj późno poszłam do szkoły.", "Wczoraj poszedłem późno do szkoły.", "Wczoraj poszłam późno do szkoły."], grammarFocus: "g-41-2", hint: "pójść = perfectif de iść" },
       { id: "p-41-3", prompt: "Dis, sans « będę » : « Je le finirai demain. »",
         answers: ["Skończę to jutro."], grammarFocus: "g-41-1" }
     ]
@@ -2793,8 +2797,8 @@ export const POLISH_LESSONS = [
           { who: "A", pl: "Panie Piotrze, dzień dobry!", fr: "Monsieur Piotr, bonjour !" },
           { who: "B", pl: "Dzień dobry! Co słychać?", fr: "Bonjour ! Quoi de neuf ?" },
           { who: "A", pl: "Wszystko dobrze, dziękuję. A u Pana?", fr: "Tout va bien, merci. Et vous ?" },
-          { who: "B", pl: "Też dobrze, dziękuję Panie.", fr: "Bien aussi, merci Monsieur.",
-            target: true, wordBank: ["Też", "dobrze", "dziękuję", "Panie", "Pani"] }
+          { who: "B", pl: "Też dobrze, dziękuję Panu.", fr: "Bien aussi, merci Monsieur.",
+            target: true, wordBank: ["Też", "dobrze", "dziękuję", "Panu", "Panie", "Pana"] }
         ]
       }
     ]
@@ -2807,7 +2811,7 @@ export const POLISH_LESSONS = [
     title: "Les pronoms déclinés à tous les cas",
     theme: "pronoms",
     mascotIntro:
-      "« Chez moi, sans toi, avec lui, à propos d'elle » — après une préposition, les pronoms prennent encore d'autres formes. Dernière étape ! 🔗",
+      "« Chez moi, sans toi, avec lui, à propos d'elle » — après une préposition, les pronoms prennent encore d'autres formes. On fait le tour des cas ! 🔗",
     grammarNotes: [
       {
         id: "g-44-1",
@@ -2879,9 +2883,9 @@ export const POLISH_LESSONS = [
         id: "g-45-2",
         title: "Który se décline selon sa fonction dans la relative",
         explanationFr:
-          "« który » prend le cas exigé par son rôle DANS la relative, pas dans la phrase principale : sujet → który/która, complément d'objet → którego/którą, avec préposition → le cas demandé par la préposition.",
+          "« który » prend le cas exigé par son rôle DANS la relative, pas dans la phrase principale : sujet → który/która, complément d'objet → którą (fém.), którego (masculin animé : un homme, un animal) mais który pour une chose masculine (serial, który oglądam), avec préposition → le cas demandé par la préposition.",
         examples: [
-          { pl: "To jest serial, który oglądam.", fr: "C'est la série que je regarde.", note: "accusatif" },
+          { pl: "To jest serial, który oglądam.", fr: "C'est la série que je regarde.", note: "accusatif d'une chose masculine : inchangé" },
           { pl: "To jest dom, w którym mieszkam.", fr: "C'est la maison dans laquelle j'habite.", note: "locatif" }
         ]
       }
@@ -3028,7 +3032,7 @@ export const POLISH_LESSONS = [
         id: "g-47-2",
         title: "Exprimer le but : żeby",
         explanationFr:
-          "« żeby » (pour que / afin de) introduit un but. Même sujet dans les deux propositions : żeby + infinitif. Sujets différents : żeby + forme spéciale (żebyś, żebym…).",
+          "« żeby » (pour que / afin de) introduit un but. Même sujet dans les deux propositions : żeby + infinitif. Sujets différents : żeby prend la terminaison de la personne (żebym, żebyś, żebyśmy…) et le verbe se met à la forme du PASSÉ, même si le sens est futur : żebyś usłyszał.",
         examples: [
           { pl: "Pracuję, żeby zarobić pieniądze.", fr: "Je travaille pour gagner de l'argent.", note: "même sujet : żeby + infinitif" },
           { pl: "Mówię głośno, żebyś mnie usłyszał.", fr: "Je parle fort pour que tu m'entendes.", note: "sujets différents" }
@@ -3212,7 +3216,7 @@ export const POLISH_LESSONS = [
     ],
     productions: [
       { id: "p-49-1", prompt: "Rapporte cette phrase de Tomek : « Jestem chory. » → « Tomek a dit qu'il était malade. »",
-        answers: ["Tomek powiedział, że jest chory.", "Tomek powiedział, że był chory."], grammarFocus: "g-49-1" },
+        answers: ["Tomek powiedział, że jest chory."], grammarFocus: "g-49-1" },
       { id: "p-49-2", prompt: "Rapporte cette question : « Czy masz czas? » → « Il a demandé si j'avais du temps. »",
         answers: ["Zapytał, czy mam czas."], grammarFocus: "g-49-2" }
     ]
@@ -3691,9 +3695,9 @@ export const POLISH_LESSONS = [
         id: "g-58-1",
         title: "Żeby + sujets différents : żebym, żebyś, żeby, żebyśmy, żebyście",
         explanationFr:
-          "żeby (pour que) s'accorde avec la personne de la subordonnée quand le sujet change par rapport à la principale : żebym (je), żebyś (tu), żeby (il/elle), żebyśmy (nous), żebyście (vous). Si le sujet est le même, on garde l'infinitif après żeby.",
+          "żeby (pour que) s'accorde avec la personne de la subordonnée quand le sujet change par rapport à la principale : żebym (je), żebyś (tu), żeby (il/elle), żebyśmy (nous), żebyście (vous). Le verbe qui suit se met à la forme du PASSÉ : żebym miał, żebyśmy mieli. Si le sujet est le même, on garde żeby + infinitif : ćwiczę, żeby mieć więcej energii.",
         examples: [
-          { pl: "Ćwiczę codziennie, żebym miał więcej energii.", fr: "Je fais de l'exercice tous les jours pour avoir plus d'énergie." },
+          { pl: "Trener motywuje mnie, żebym ćwiczył codziennie.", fr: "L'entraîneur me motive pour que je fasse de l'exercice tous les jours." },
           { pl: "Rodzice gotują zdrowo, żebyśmy mieli lepsze nawyki.", fr: "Les parents cuisinent sain pour que nous ayons de meilleures habitudes." }
         ]
       },
@@ -3719,8 +3723,8 @@ export const POLISH_LESSONS = [
       { id: "v-58-cel", pl: "cel", fr: "le but / l'objectif", category: "zdrowie" }
     ],
     sentences: [
-      { id: "s-58-1", pl: "Ćwiczę codziennie, żebym miał więcej energii.", fr: "Je fais de l'exercice tous les jours pour avoir plus d'énergie.", grammarFocus: "g-58-1",
-        wordBank: ["Ćwiczę", "codziennie", "żebym", "miał", "więcej", "energii"] },
+      { id: "s-58-1", pl: "Trener motywuje mnie, żebym ćwiczył codziennie.", fr: "L'entraîneur me motive pour que je fasse de l'exercice tous les jours.", grammarFocus: "g-58-1",
+        wordBank: ["Trener", "motywuje", "mnie", "żebym", "ćwiczył", "codziennie"] },
       { id: "s-58-2", pl: "Rodzice gotują zdrowo, żebyśmy mieli lepsze nawyki.", fr: "Les parents cuisinent sain pour que nous ayons de meilleures habitudes.", grammarFocus: "g-58-1",
         wordBank: ["Rodzice", "gotują", "zdrowo", "żebyśmy", "mieli", "lepsze", "nawyki"] },
       { id: "s-58-3", pl: "Warto spać osiem godzin, żeby zapobiegać stresowi.", fr: "Ça vaut la peine de dormir huit heures pour prévenir le stress.", grammarFocus: "g-58-2",
@@ -3795,7 +3799,7 @@ export const POLISH_LESSONS = [
         id: "g-62-1",
         title: "Points cardinaux et frontières : na północy/południu/wschodzie/zachodzie, graniczyć z",
         explanationFr:
-          "Pour situer un lieu, on utilise na + locatif avec les points cardinaux : na północy (au nord), na południu (au sud), na wschodzie (à l'est), na zachodzie (à l'ouest). Pour dire qu'un pays est frontalier d'un autre, on retrouve graniczyć z + instrumental, déjà vu pour « avec » (36).",
+          "Pour situer un lieu, on utilise na + locatif avec les points cardinaux : na północy (au nord), na południu (au sud), na wschodzie (à l'est), na zachodzie (à l'ouest). Pour dire qu'un pays est frontalier d'un autre, on retrouve graniczyć z + instrumental, déjà vu pour « avec ».",
         examples: [
           { pl: "Kraków leży na południu Polski.", fr: "Cracovie se trouve dans le sud de la Pologne." },
           { pl: "Polska graniczy z Niemcami na zachodzie.", fr: "La Pologne est frontalière de l'Allemagne à l'ouest." }
@@ -3805,7 +3809,7 @@ export const POLISH_LESSONS = [
         id: "g-62-2",
         title: "Superlatif appliqué à la géographie : najdłuższy, najwyższy, największy",
         explanationFr:
-          "Rappel du superlatif (naj- + comparatif, déjà vu au point 44) : najdłuższa rzeka (le plus long fleuve), najwyższa góra (la plus haute montagne), największe miasto (la plus grande ville). L'adjectif s'accorde toujours avec le nom qu'il décrit.",
+          "Rappel du superlatif (naj- + comparatif, déjà vu) : najdłuższa rzeka (le plus long fleuve), najwyższa góra (la plus haute montagne), największe miasto (la plus grande ville). L'adjectif s'accorde toujours avec le nom qu'il décrit.",
         examples: [
           { pl: "Wisła jest najdłuższą rzeką w Polsce.", fr: "La Vistule est le plus long fleuve de Pologne." },
           { pl: "Warszawa jest największym miastem w kraju.", fr: "Varsovie est la plus grande ville du pays." }
@@ -3848,7 +3852,7 @@ export const POLISH_LESSONS = [
         id: "g-63-1",
         title: "Connecteurs chronologiques d'un récit historique : najpierw, potem, w końcu",
         explanationFr:
-          "Rappel des connecteurs de récit déjà vus (55-56) : najpierw (d'abord), potem (ensuite), w końcu (finalement). Ils structurent une chronologie sans avoir besoin de dates précises déclinées.",
+          "Rappel des connecteurs de récit déjà vus : najpierw (d'abord), potem (ensuite), w końcu (finalement). Ils structurent une chronologie sans avoir besoin de dates précises déclinées.",
         examples: [
           { pl: "Najpierw Polska była podzielona między trzy mocarstwa.", fr: "D'abord, la Pologne a été partagée entre trois puissances." },
           { pl: "Potem, po pierwszej wojnie światowej, kraj odzyskał niepodległość.", fr: "Ensuite, après la Première Guerre mondiale, le pays a recouvré son indépendance." }
@@ -3856,9 +3860,9 @@ export const POLISH_LESSONS = [
       },
       {
         id: "g-63-2",
-        title: "Prépositions de temps historique : podczas + génitif, po + génitif",
+        title: "Prépositions de temps historique : podczas + génitif, po + locatif",
         explanationFr:
-          "podczas (pendant) et po (après) gouvernent le génitif, comme dla ou u déjà connus. Elles permettent de situer un événement dans une période historique.",
+          "podczas (pendant) gouverne le génitif, comme dla ou u déjà connus : podczas wojny. po (après) gouverne le locatif : po wojnie, po upadku. Elles permettent de situer un événement dans une période historique.",
         examples: [
           { pl: "Podczas drugiej wojny światowej Polska bardzo ucierpiała.", fr: "Pendant la Seconde Guerre mondiale, la Pologne a beaucoup souffert." },
           { pl: "Po wojnie kraj musiał się odbudować.", fr: "Après la guerre, le pays a dû se reconstruire." }
@@ -3901,7 +3905,7 @@ export const POLISH_LESSONS = [
         id: "g-64-1",
         title: "Exprimer une opinion civique : uważam, że / moim zdaniem",
         explanationFr:
-          "Rappel des complétives en że et de l'opinion nuancée (51) : uważam, że... (je pense que...), moim zdaniem... (selon moi...). Utile pour parler d'institutions sans prendre parti.",
+          "Rappel des complétives en że et de l'opinion nuancée : uważam, że... (je pense que...), moim zdaniem... (selon moi...). Utile pour parler d'institutions sans prendre parti.",
         examples: [
           { pl: "Uważam, że każdy obywatel powinien głosować.", fr: "Je pense que chaque citoyen devrait voter." },
           { pl: "Moim zdaniem wybory są bardzo ważne dla demokracji.", fr: "Selon moi, les élections sont très importantes pour la démocratie." }
@@ -3911,7 +3915,7 @@ export const POLISH_LESSONS = [
         id: "g-64-2",
         title: "Cause et but appliqués à la vie civique : ponieważ, żeby",
         explanationFr:
-          "Rappel de la cause (ponieważ, 52) et du but (żeby) pour expliquer une démarche citoyenne, de façon factuelle et neutre.",
+          "Rappel de la cause (ponieważ) et du but (żeby) pour expliquer une démarche citoyenne, de façon factuelle et neutre.",
         examples: [
           { pl: "Wielu ludzi głosuje, ponieważ chce mieć wpływ na przyszłość kraju.", fr: "Beaucoup de gens votent parce qu'ils veulent avoir une influence sur l'avenir du pays." },
           { pl: "Rząd wprowadza nowe prawo, żeby pomóc obywatelom.", fr: "Le gouvernement introduit une nouvelle loi pour aider les citoyens." }
@@ -3954,7 +3958,7 @@ export const POLISH_LESSONS = [
         id: "g-65-1",
         title: "Fêtes et souhaits : obchodzić + accusatif, życzyć + datif/génitif",
         explanationFr:
-          "obchodzić (célébrer une fête) prend un complément à l'accusatif (obchodzić Wigilię). Rappel de życzyć + datif + génitif (40) pour les souhaits : życzymy sobie wesołych świąt.",
+          "obchodzić (célébrer une fête) prend un complément à l'accusatif (obchodzić Wigilię). Rappel de życzyć + datif + génitif pour les souhaits : życzymy sobie wesołych świąt.",
         examples: [
           { pl: "Polacy obchodzą Wigilię dwudziestego czwartego grudnia.", fr: "Les Polonais célèbrent le réveillon de Noël le 24 décembre." },
           { pl: "Życzymy sobie wesołych świąt i zdrowia.", fr: "Nous nous souhaitons un joyeux Noël et la santé." }
@@ -3964,7 +3968,7 @@ export const POLISH_LESSONS = [
         id: "g-65-2",
         title: "Respecter la diversité des croyances : mimo że, niezależnie od + génitif",
         explanationFr:
-          "Rappel de la concession (mimo że, 53) et de od + génitif (déjà vu dans le comparatif, 44) pour évoquer respectueusement la diversité religieuse, sans jugement.",
+          "Rappel de la concession (mimo że) et de od + génitif (déjà vu dans le comparatif) pour évoquer respectueusement la diversité religieuse, sans jugement.",
         examples: [
           { pl: "Mimo że nie wszyscy są wierzący, wielu obchodzi te święta jako tradycję rodzinną.", fr: "Bien que tout le monde ne soit pas croyant, beaucoup célèbrent ces fêtes comme une tradition familiale." },
           { pl: "Niezależnie od wiary, Wigilia jest ważna dla wielu polskich rodzin.", fr: "Indépendamment de la croyance, le réveillon de Noël est important pour de nombreuses familles polonaises." }
@@ -4000,7 +4004,7 @@ export const POLISH_LESSONS = [
     title: "Ekologia i wyzwania — L'écologie et les enjeux de société",
     theme: "écologie",
     mascotIntro:
-      "Dernière étape de ce nouveau sentier : l'écologie, et un vrai récapitulatif du génitif pluriel. De quoi se sentir presque bilingue ! 🌍",
+      "Fin du sentier : l'écologie, et un vrai récapitulatif du génitif pluriel. 🌍",
     grammarNotes: [
       {
         id: "g-60-1",
@@ -4298,7 +4302,7 @@ export const POLISH_LESSONS = [
         id: "g-68-1",
         title: "Les dates et les siècles : w tysiąc osiemset dziesiątym roku",
         explanationFr:
-          "Une année se dit en toutes lettres et seul le DERNIER élément se décline, comme un adjectif ordinal : « w tysiąc osiemset dziesiątym roku » (en 1810, locatif après « w »). Le siècle s'écrit en chiffres romains mais se lit en ordinal : « w XIX wieku » = w dziewiętnastym wieku. Avec « od » (depuis) et « do » (jusqu'à), on passe au génitif : « od tysiąc osiemset trzydziestego pierwszego roku ».",
+          "Une année se dit en toutes lettres. Milliers et centaines ne bougent pas ; seules la DIZAINE et l'UNITÉ deviennent des ordinaux et se déclinent : « w tysiąc osiemset dziesiątym roku » (en 1810), « w tysiąc osiemset czterdziestym dziewiątym roku » (en 1849), au locatif après « w ». Le siècle s'écrit en chiffres romains mais se lit en ordinal : « w XIX wieku » = w dziewiętnastym wieku. Avec « od » (depuis) et « do » (jusqu'à), on passe au génitif : « od tysiąc osiemset trzydziestego pierwszego roku ».",
         examples: [
           { pl: "Chopin urodził się w tysiąc osiemset dziesiątym roku.", fr: "Chopin est né en 1810.", note: "seul « dziesiątym » se décline, au locatif" },
           { pl: "Mieszkał w Paryżu od tysiąc osiemset trzydziestego pierwszego roku.", fr: "Il a vécu à Paris à partir de 1831.", note: "« od » + génitif : trzydziestego pierwszego" }
@@ -4392,7 +4396,7 @@ export const POLISH_LESSONS = [
     productions: [
       { id: "p-68-1", prompt: "Écris les années EN TOUTES LETTRES : « Il est né en 1810 et il est mort en 1849. »",
         answers: ["Urodził się w tysiąc osiemset dziesiątym roku i zmarł w tysiąc osiemset czterdziestym dziewiątym roku.", "Urodził się w tysiąc osiemset dziesiątym roku, a zmarł w tysiąc osiemset czterdziestym dziewiątym roku."],
-        grammarFocus: "g-68-1", hint: "seul le dernier élément de l'année se décline, au locatif après « w »" },
+        grammarFocus: "g-68-1", hint: "seules la dizaine et l'unité se déclinent, au locatif après « w »" },
       { id: "p-68-2", prompt: "Traduis avec un participe en -ąc : « En écoutant cette mazurka, je pense à la Pologne. »",
         answers: ["Słuchając tego mazurka, myślę o Polsce."],
         grammarFocus: "g-68-2", hint: "-ąc : le sujet des deux actions est le même" },
@@ -4487,7 +4491,7 @@ export const POLISH_LESSONS = [
         paragraphs: [
           "Polacy mówią, że ich narodowym sportem jest piłka nożna, ale wyniki bywają rozczarowujące. Znacznie częściej cieszą się z sukcesów w skokach narciarskich, siatkówce i tenisie.",
           "Zimą całe rodziny siadają przed telewizorem, żeby obejrzeć konkurs skoków. Kiedy skacze Polak, ulice pustoszeją, a w oknach widać flagi. Najpierw bohaterem był Adam Małysz, potem Kamil Stoch, który zdobył trzy złote medale olimpijskie.",
-          "Siatkarze wygrali mistrzostwa świata dwa razy, w dwa tysiące czternastym i dwa tysiące osiemnastym roku. To sport zespołowy, w którym Polska od lat należy do najlepszych. Mecze siatkówki wypełniają hale, a bilety znikają w kilka minut.",
+          "Siatkarze wygrali mistrzostwa świata dwa razy z rzędu, w dwa tysiące czternastym i dwa tysiące osiemnastym roku. To sport zespołowy, w którym Polska od lat należy do najlepszych. Mecze siatkówki wypełniają hale, a bilety znikają w kilka minut.",
           "Największą gwiazdą ostatnich lat jest jednak Iga Świątek, tenisistka, która kilka razy wygrała Rolanda Garrosa i długo była pierwsza na świecie. Im więcej wygrywa, tym więcej dziewczynek zapisuje się do klubów tenisowych.",
           "W piłce nożnej wszystko kręci się wokół Roberta Lewandowskiego, najlepszego strzelca w historii kadry. Kibice powtarzają jednak, że jeden zawodnik nie zrobi z drużyny mistrza, i mają rację.",
           "Ciekawe jest to, że Polacy najbardziej kochają sporty indywidualne, w których pojedynczy człowiek walczy sam. Może dlatego skoki i tenis budzą większe emocje niż mecze ligowe. Trener kadry siatkarzy powiedział kiedyś, że im mniej mówi się o drużynie, tym lepiej ona gra."
@@ -4497,7 +4501,7 @@ export const POLISH_LESSONS = [
             options: ["Ze skoków, siatkówki i tenisa", "Z koszykówki i lekkoatletyki", "Z hokeja i pływania"], answer: "Ze skoków, siatkówki i tenisa" },
           { id: "rq-69-2", question: "Ile złotych medali olimpijskich zdobył Kamil Stoch?",
             options: ["Trzy", "Dwa", "Cztery"], answer: "Trzy" },
-          { id: "rq-69-3", question: "Kiedy siatkarze wygrali mistrzostwa świata?",
+          { id: "rq-69-3", question: "Kiedy według tekstu siatkarze wygrali mistrzostwa świata?",
             options: ["W dwa tysiące czternastym i osiemnastym roku", "W dwa tysiące dziesiątym i czternastym roku", "Tylko raz, w dwa tysiące osiemnastym roku"], answer: "W dwa tysiące czternastym i osiemnastym roku" },
           { id: "rq-69-4", question: "Co się dzieje, im więcej wygrywa Iga Świątek?",
             options: ["Więcej dziewczynek zapisuje się do klubów tenisowych", "Więcej ludzi kupuje bilety na mecze piłki nożnej", "Mniej Polaków interesuje się skokami"], answer: "Więcej dziewczynek zapisuje się do klubów tenisowych" },
@@ -4658,7 +4662,7 @@ export const POLISH_LESSONS = [
         id: "g-71-1",
         title: "La voix impersonnelle en -no / -to",
         explanationFr:
-          "C'est le passé sans sujet, et c'est la forme normale du récit historique et de la presse. On le forme sur le participe passif, en remplaçant sa terminaison par -o : napisany → napisano, nakręcony → nakręcono, przyjęty → przyjęto, pokazany → pokazano. La forme est INVARIABLE : aucun accord de genre ni de nombre, et le complément reste à l'accusatif (nakręcono film). Trois tournures à ne pas confondre : « nakręcili film » suppose un sujet déjà connu, « film został nakręcony przez Wajdę » nomme l'agent (cf. g-67-1), « film nakręcono w Łodzi » dit seulement que ça a été fait.",
+          "C'est le passé sans sujet, et c'est la forme normale du récit historique et de la presse. On le forme sur le participe passif, en remplaçant sa terminaison par -o : napisany → napisano, nakręcony → nakręcono, przyjęty → przyjęto, pokazany → pokazano. La forme est INVARIABLE : aucun accord de genre ni de nombre, et le complément reste à l'accusatif (nakręcono film). Trois tournures à ne pas confondre : « nakręcili film » suppose un sujet déjà connu, « film został nakręcony przez Wajdę » nomme l'agent (cf. la leçon sur la littérature), « film nakręcono w Łodzi » dit seulement que ça a été fait.",
         examples: [
           {
             pl: "Ten film nakręcono w Łodzi w latach siedemdziesiątych.",
@@ -4676,7 +4680,7 @@ export const POLISH_LESSONS = [
         id: "g-71-2",
         title: "Le participe adjectival actif en -ący",
         explanationFr:
-          "Il traduit « qui fait » sans passer par une relative en « który ». On le forme sur la 3e personne du PLURIEL du présent, en remplaçant -ą par -ący : grają → grający, rosną → rosnący, oglądają → oglądający, mówią → mówiący. Ensuite il se décline et s'accorde comme un adjectif ordinaire : rosnąca popularność, widzowie oglądający film, o rosnącej liczbie widzów. Deux limites : il n'existe QUE pour les verbes imperfectifs (pas de « zrobiący »), et il ne se confond pas avec le participe adverbial en -ąc de g-68-2, qui est invariable et décrit une action simultanée.",
+          "Il traduit « qui fait » sans passer par une relative en « który ». On le forme sur la 3e personne du PLURIEL du présent, en remplaçant -ą par -ący : grają → grający, rosną → rosnący, oglądają → oglądający, mówią → mówiący. Ensuite il se décline et s'accorde comme un adjectif ordinaire : rosnąca popularność, widzowie oglądający film, o rosnącej liczbie widzów. Deux limites : il n'existe QUE pour les verbes imperfectifs (pas de « zrobiący »), et il ne se confond pas avec le participe adverbial en -ąc vu avec Chopin, qui est invariable et décrit une action simultanée.",
         examples: [
           {
             pl: "Widzowie oglądający ten film długo o nim rozmawiają.",
@@ -4746,8 +4750,8 @@ export const POLISH_LESSONS = [
         paragraphs: [
           "Kiedy w 1948 roku otwierano w Łodzi szkołę filmową, nikt nie przypuszczał, że stanie się ona jedną z najważniejszych uczelni artystycznych w Europie. Warszawa leżała wtedy w ruinach, dlatego nową instytucję umieszczono w mieście, które wojna zniszczyła znacznie mniej.",
           "W łódzkich pracowniach uczyli się reżyserzy, których nazwiska zna dziś cały świat: Andrzej Wajda, Roman Polański, Krzysztof Kieślowski i Jerzy Skolimowski. Mówi się, że studenci spędzali więcej czasu na słynnych schodach szkoły niż na wykładach.",
-          "Filmy Wajdy opowiadały przede wszystkim o polskiej historii. Kiedy w 1981 roku pokazano Człowieka z żelaza, widzowie oglądający go w kinach mieli poczucie, że patrzą na własne życie. Rok później wprowadzono stan wojenny i wiele filmów po prostu zatrzymano.",
-          "Kieślowski wybrał inną drogę. Jego Dekalog nakręcono dla telewizji, ale szybko uznano go za arcydzieło. Potem powstały Trzy kolory, które nagrodzono w Wenecji, Berlinie i Cannes. Reżyser zmarł w 1996 roku, zostawiając widzom filmy, o których wciąż się dyskutuje.",
+          "Filmy Wajdy opowiadały przede wszystkim o polskiej historii. Kiedy w 1981 roku pokazano Człowieka z żelaza, widzowie oglądający go w kinach mieli poczucie, że patrzą na własne życie. W grudniu tego samego roku wprowadzono stan wojenny i wiele filmów po prostu zatrzymano.",
+          "Kieślowski wybrał inną drogę. Jego Dekalog nakręcono dla telewizji, ale szybko uznano go za arcydzieło. Potem powstały Trzy kolory, a dwie części tej trylogii nagrodzono w Wenecji i w Berlinie. Reżyser zmarł w 1996 roku, zostawiając widzom filmy, o których wciąż się dyskutuje.",
           "Współczesne polskie kino nie żyje jednak tylko przeszłością. Rosnąca liczba młodych twórców opowiada o dzisiejszej Polsce, a filmy takie jak Ida Pawła Pawlikowskiego pokazały, że polska historia nadal interesuje zagraniczną publiczność. Ten film nagrodzono Oscarem w 2015 roku.",
           "Co roku we wrześniu organizuje się w Gdyni festiwal polskich filmów fabularnych. Przyjeżdżają na niego nie tylko krytycy, lecz także zwykli widzowie, którzy chcą zobaczyć nowe tytuły przed premierą. Kto raz tam był, wraca zwykle następnego roku."
         ],
@@ -4756,7 +4760,7 @@ export const POLISH_LESSONS = [
             options: ["Bo Warszawa leżała wtedy w ruinach", "Bo w Łodzi mieszkało więcej reżyserów", "Bo Łódź była wtedy stolicą Polski"], answer: "Bo Warszawa leżała wtedy w ruinach" },
           { id: "rq-71-2", question: "Gdzie według tekstu studenci spędzali najwięcej czasu?",
             options: ["Na słynnych schodach szkoły", "W kinach w centrum miasta", "Na wykładach z historii filmu"], answer: "Na słynnych schodach szkoły" },
-          { id: "rq-71-3", question: "Co stało się rok po pokazaniu Człowieka z żelaza?",
+          { id: "rq-71-3", question: "Co stało się kilka miesięcy po pokazaniu Człowieka z żelaza?",
             options: ["Wprowadzono stan wojenny", "Zamknięto szkołę filmową w Łodzi", "Wajda wyjechał z Polski"], answer: "Wprowadzono stan wojenny" },
           { id: "rq-71-4", question: "Dla kogo pierwotnie nakręcono Dekalog?",
             options: ["Dla telewizji", "Dla festiwalu w Cannes", "Dla szkoły filmowej w Łodzi"], answer: "Dla telewizji" },
@@ -4790,7 +4794,7 @@ export const POLISH_LESSONS = [
         id: "g-72-1",
         title: "Le « się » impersonnel : mówi się, chodzi się",
         explanationFr:
-          "C'est le « on » français, et c'est la tournure la plus courante pour énoncer un usage, une règle ou une rumeur. La recette est simple : verbe à la 3e personne du SINGULIER + się, sans aucun sujet — mówi się, że… (on dit que…), do teatru chodzi się wieczorem (on va au théâtre le soir), jak się to robi? (comment fait-on ça ?), nie wchodzi się po trzecim dzwonku (on n'entre pas après la troisième sonnerie). Ne pas le confondre avec le się réfléchi de g-14-1 : là, się renvoyait au sujet (myję się) ; ici il n'y a personne à qui renvoyer. Au passé, le verbe se met au NEUTRE : mówiło się, chodziło się.",
+          "C'est le « on » français, et c'est la tournure la plus courante pour énoncer un usage, une règle ou une rumeur. La recette est simple : verbe à la 3e personne du SINGULIER + się, sans aucun sujet — mówi się, że… (on dit que…), do teatru chodzi się wieczorem (on va au théâtre le soir), jak się to robi? (comment fait-on ça ?), nie wchodzi się po trzecim dzwonku (on n'entre pas après la troisième sonnerie). Ne pas le confondre avec le się réfléchi de la routine du matin : là, się renvoyait au sujet (myję się) ; ici il n'y a personne à qui renvoyer. Au passé, le verbe se met au NEUTRE : mówiło się, chodziło się.",
         examples: [
           {
             pl: "W tym teatrze wystawia się głównie polskich autorów.",
@@ -4808,7 +4812,7 @@ export const POLISH_LESSONS = [
         id: "g-72-2",
         title: "Le passif imperfectif : jest wystawiany",
         explanationFr:
-          "Le passif de g-67-1 (został wystawiony) énonce un ÉVÉNEMENT achevé : la pièce a été montée, une fois, et c'est fini. Pour un processus, une habitude ou un état qui dure, on emploie być + participe passif IMPERFECTIF : ta sztuka jest wystawiana od dziesięciu lat (elle est jouée depuis dix ans), obraz był pokazywany w całej Europie (le tableau était exposé partout en Europe). Le choix ne dépend donc pas du temps mais de l'aspect : został pokazany (une fois) contre jest pokazywany (régulièrement). Il existe aussi bywa pokazywany, pour « il est parfois exposé ».",
+          "Le passif vu avec la littérature (został wystawiony) énonce un ÉVÉNEMENT achevé : la pièce a été montée, une fois, et c'est fini. Pour un processus, une habitude ou un état qui dure, on emploie być + participe passif IMPERFECTIF : ta sztuka jest wystawiana od dziesięciu lat (elle est jouée depuis dix ans), obraz był pokazywany w całej Europie (le tableau était exposé partout en Europe). Le choix ne dépend donc pas du temps mais de l'aspect : został pokazany (une fois) contre jest pokazywany (régulièrement). Il existe aussi bywa pokazywany, pour « il est parfois exposé ».",
         examples: [
           {
             pl: "To przedstawienie jest wystawiane w Krakowie od wielu lat.",
@@ -4816,9 +4820,9 @@ export const POLISH_LESSONS = [
             note: "wystawiany (imperfectif) : la pièce est encore à l'affiche"
           },
           {
-            pl: "Obraz został skradziony w czasie wojny i wciąż jest szukany.",
+            pl: "Obraz został skradziony w czasie wojny i wciąż jest poszukiwany.",
             fr: "Le tableau a été volé pendant la guerre et il est toujours recherché.",
-            note: "les deux dans une phrase : został (l'événement) puis jest szukany (l'état)"
+            note: "les deux dans une phrase : został (l'événement) puis jest poszukiwany (l'état)"
           }
         ]
       }
@@ -4852,8 +4856,8 @@ export const POLISH_LESSONS = [
         wordBank: ["Mówi", "się", "że", "Grotowski", "zmienił", "europejski", "teatr", "na", "zawsze", "mówią", "zmieniał", "europejskiego", "teatru"] },
       { id: "s-72-3", pl: "To przedstawienie jest wystawiane w Krakowie od wielu lat.", fr: "Ce spectacle est joué à Cracovie depuis de nombreuses années.", grammarFocus: "g-72-2",
         wordBank: ["To", "przedstawienie", "jest", "wystawiane", "w", "Krakowie", "od", "wielu", "lat", "zostało", "wystawione", "wystawiany", "wiele"] },
-      { id: "s-72-4", pl: "Obraz został skradziony w czasie wojny, ale wciąż jest szukany.", fr: "Le tableau a été volé pendant la guerre, mais il est toujours recherché.", grammarFocus: "g-72-2",
-        wordBank: ["Obraz", "został", "skradziony", "w", "czasie", "wojny", "ale", "wciąż", "jest", "szukany", "kradziony", "szukano", "wojnie", "zostaje"] }
+      { id: "s-72-4", pl: "Obraz został skradziony w czasie wojny, ale wciąż jest poszukiwany.", fr: "Le tableau a été volé pendant la guerre, mais il est toujours recherché.", grammarFocus: "g-72-2",
+        wordBank: ["Obraz", "został", "skradziony", "w", "czasie", "wojny", "ale", "wciąż", "jest", "poszukiwany", "kradziony", "poszukiwano", "wojnie", "zostaje"] }
     ],
     dialogues: [
       {
@@ -4922,7 +4926,7 @@ export const POLISH_LESSONS = [
         id: "g-73-1",
         title: "L'irréel du passé et le reproche : gdyby nie…, powinien był",
         explanationFr:
-          "Le gdyby de g-57-1 posait une hypothèse encore ouverte. Ici on parle de ce qui est RÉVOLU, et qui aurait pu tourner autrement. Deux tournures à retenir. D'abord gdyby nie + nominatif : gdyby nie Solidarność, Polska nie byłaby wolna (sans Solidarność, la Pologne ne serait pas libre) — la principale reste au conditionnel, la subordonnée n'a pas de verbe. Ensuite le reproche, avec powinien / mógł / musiał suivis de był, accordé au sujet : powinniśmy byli słuchać (nous aurions dû écouter), mógł był powiedzieć (il aurait pu le dire), nie musiał był tego robić. La forme littéraire byłbym poszedł existe encore mais s'entend rarement.",
+          "Le gdyby de l'entretien d'embauche posait une hypothèse encore ouverte. Ici on parle de ce qui est RÉVOLU, et qui aurait pu tourner autrement. Deux tournures à retenir. D'abord gdyby nie + nominatif : gdyby nie Solidarność, Polska nie byłaby wolna (sans Solidarność, la Pologne ne serait pas libre) — la principale reste au conditionnel, la subordonnée n'a pas de verbe. Ensuite le reproche, avec powinien / mógł / musiał suivis de był, accordé au sujet : powinniśmy byli słuchać (nous aurions dû écouter), mógł był powiedzieć (il aurait pu le dire), nie musiał był tego robić. La forme littéraire byłbym poszedł existe encore mais s'entend rarement.",
         examples: [
           {
             pl: "Gdyby nie sierpniowe strajki, ustroju nie zmieniono by tak szybko.",
@@ -4945,7 +4949,7 @@ export const POLISH_LESSONS = [
           {
             pl: "Podobno rozmowy przy Okrągłym Stole trwały dłużej, niż zapowiadano.",
             fr: "Il paraît que les discussions de la Table ronde ont duré plus longtemps qu'annoncé.",
-            note: "podobno, sans « że » ; zapowiadać → zapowiadano (cf. g-71-1)"
+            note: "podobno, sans « że » ; zapowiadać → zapowiadano (l'impersonnel en -no)"
           },
           {
             pl: "Według historyków cenzura miała być wtedy znacznie ostrzejsza.",
@@ -5054,7 +5058,7 @@ export const POLISH_LESSONS = [
         id: "g-74-1",
         title: "Numéraux aux cas obliques et numéraux collectifs",
         explanationFr:
-          "g-69-1 traitait le numéral SUJET (dwóch chłopców przyszło). Restent deux choses. D'abord la déclinaison : le numéral suit le cas de sa fonction — w trzech województwach (locatif), o pięciu językach (locatif), z dwoma braćmi (instrumental, masculin), z dwiema siostrami (instrumental, féminin), bez czterech dni (génitif). Ensuite les numéraux COLLECTIFS dwoje, troje, czworo, pięcioro : ils sont obligatoires pour compter des enfants, des petits d'animaux, des noms qui n'existent qu'au pluriel (drzwi) et des groupes mixtes hommes-femmes. Ils gouvernent le GÉNITIF pluriel : troje dzieci, dwoje drzwi, czworo studentów (des garçons et des filles). Aux cas obliques on dit dwojga, trojga : opieka nad trojgiem dzieci.",
+          "La leçon sur le sport traitait le numéral SUJET (dwóch chłopców przyszło). Restent deux choses. D'abord la déclinaison : le numéral suit le cas de sa fonction — w trzech województwach (locatif), o pięciu językach (locatif), z dwoma braćmi (instrumental, masculin), z dwiema siostrami (instrumental, féminin), bez czterech dni (génitif). Ensuite les numéraux COLLECTIFS dwoje, troje, czworo, pięcioro : ils sont obligatoires pour compter des enfants, des petits d'animaux, des noms qui n'existent qu'au pluriel (drzwi) et des groupes mixtes hommes-femmes. Ils gouvernent le GÉNITIF pluriel : troje dzieci, dwoje drzwi, czworo studentów (des garçons et des filles). Aux cas obliques on dit dwojga, trojga : opieka nad trojgiem dzieci.",
         examples: [
           {
             pl: "W tych dwóch województwach mieszka troje moich kuzynów.",
@@ -5180,13 +5184,13 @@ export const POLISH_LESSONS = [
     title: "Sztuka rozmowy — l'art de la conversation",
     theme: "conversation avancée",
     mascotIntro:
-      "Dernière étape du parcours. Żubr te tend la parole : reste à concéder, à nuancer, et à ne plus confondre « j'y vais » avec « j'y vais souvent ». 💬",
+      "Fin du sentier. Żubr te tend la parole : reste à concéder, à nuancer, et à ne plus confondre « j'y vais » avec « j'y vais souvent ». 💬",
     grammarNotes: [
       {
         id: "g-75-1",
         title: "Concéder finement : wprawdzie… jednak, nie tyle… ile",
         explanationFr:
-          "g-48-1 donnait la concession simple (chociaż, mimo że). Au niveau où l'on accorde un point pour mieux le retourner, le polonais a des couples plus fins. Wprawdzie… jednak (certes… pourtant) : wprawdzie masz rację, jednak to nic nie zmienia. Owszem, ale (oui bien sûr, mais) : le owszem concède franchement avant l'objection. Nie tyle… ile (non pas tant… que) : nie tyle się mylisz, ile patrzysz na to inaczej — la tournure la plus utile pour corriger sans blesser. O ile… o tyle (dans la mesure où… en revanche). Enfin les conditions : pod warunkiem że (à condition que), chyba że (à moins que), nawet jeśli (même si), z tym że (avec cette réserve que). Aucune de ces tournures n'exige de subjonctif : le verbe se conjugue normalement.",
+          "Tu connais la concession simple (chociaż, mimo że). Au niveau où l'on accorde un point pour mieux le retourner, le polonais a des couples plus fins. Wprawdzie… jednak (certes… pourtant) : wprawdzie masz rację, jednak to nic nie zmienia. Owszem, ale (oui bien sûr, mais) : le owszem concède franchement avant l'objection. Nie tyle… ile (non pas tant… que) : nie tyle się mylisz, ile patrzysz na to inaczej — la tournure la plus utile pour corriger sans blesser. O ile… o tyle (dans la mesure où… en revanche). Enfin les conditions : pod warunkiem że (à condition que), chyba że (à moins que), nawet jeśli (même si), z tym że (avec cette réserve que). Aucune de ces tournures n'exige de subjonctif : le verbe se conjugue normalement.",
         examples: [
           {
             pl: "Wprawdzie masz rację, jednak nie przekonałeś jeszcze nikogo.",
@@ -5204,7 +5208,7 @@ export const POLISH_LESSONS = [
         id: "g-75-2",
         title: "Déterminés et indéterminés : iść / chodzić, jechać / jeździć",
         explanationFr:
-          "g-16-1 opposait iść (à pied) à jechać (en véhicule) : c'était le MOYEN. Voici l'autre axe, celui de la FRÉQUENCE, et il double chaque verbe de mouvement. Le déterminé décrit un trajet unique, en cours, dans une direction : idę do pracy (j'y vais, là, maintenant). L'indéterminé décrit l'habitude, la répétition ou le mouvement en tous sens : chodzę do pracy (j'y vais tous les jours), chodzę po mieście (je me promène en ville). Les cinq couples à connaître : iść / chodzić, jechać / jeździć, nieść / nosić, wieźć / wozić, lecieć / latać. Attention, l'indéterminé sert aussi à dire « savoir faire » : ona już chodzi (elle marche déjà), nie latam samolotem (je ne prends pas l'avion, jamais).",
+          "La leçon sur la ville opposait iść (à pied) à jechać (en véhicule) : c'était le MOYEN. Voici l'autre axe, celui de la FRÉQUENCE, et il double chaque verbe de mouvement. Le déterminé décrit un trajet unique, en cours, dans une direction : idę do pracy (j'y vais, là, maintenant). L'indéterminé décrit l'habitude, la répétition ou le mouvement en tous sens : chodzę do pracy (j'y vais tous les jours), chodzę po mieście (je me promène en ville). Les cinq couples à connaître : iść / chodzić, jechać / jeździć, nieść / nosić, wieźć / wozić, lecieć / latać. Attention, l'indéterminé sert aussi à dire « savoir faire » : ona już chodzi (elle marche déjà), nie latam samolotem (je ne prends pas l'avion, jamais).",
         examples: [
           {
             pl: "Chodzę tam co tydzień, ale dzisiaj idę tam pierwszy raz sam.",
@@ -5449,7 +5453,7 @@ export const POLISH_LESSONS = [
         id: "g-77-1",
         title: "Le registre formel : Pan, Pani, Państwo",
         explanationFr:
-          "g-57-2 donnait les formules polies (chciałbym, mógłbym). Voici la grammaire qui les porte : le polonais ne vouvoie pas avec une 2e personne du pluriel, il parle à la 3e PERSONNE avec Pan (à un homme), Pani (à une femme) ou Państwo (à plusieurs personnes, ou à un couple, avec un verbe au pluriel). Czy Pan ma dowód? Czy Pani mogłaby podpisać? Czy Państwo już byli? Pan et Pani se déclinent : Pana, Panu, Panem ; Pani, Panią. Pour une consigne polie, proszę + infinitif : proszę wypełnić formularz (veuillez remplir le formulaire). À l'écrit, une lettre ou un e-mail s'ouvre par Szanowny Panie, Szanowna Pani ou Szanowni Państwo, et se ferme par Z poważaniem. La majuscule de Pan et Pani, dans un message, marque le respect.",
+          "Tu connais les formules polies (chciałbym, mógłbym). Voici la grammaire qui les porte : le polonais ne vouvoie pas avec une 2e personne du pluriel, il parle à la 3e PERSONNE avec Pan (à un homme), Pani (à une femme) ou Państwo (à plusieurs personnes, ou à un couple, avec un verbe au pluriel). Czy Pan ma dowód? Czy Pani mogłaby podpisać? Czy Państwo już byli? Pan et Pani se déclinent : Pana, Panu, Panem ; Pani, Panią. Pour une consigne polie, proszę + infinitif : proszę wypełnić formularz (veuillez remplir le formulaire). À l'écrit, une lettre ou un e-mail s'ouvre par Szanowny Panie, Szanowna Pani ou Szanowni Państwo, et se ferme par Z poważaniem. La majuscule de Pan et Pani, dans un message, marque le respect.",
         examples: [
           {
             pl: "Czy Pani mogłaby mi pomóc wypełnić ten wniosek?",
@@ -5467,7 +5471,7 @@ export const POLISH_LESSONS = [
         id: "g-77-2",
         title: "niech et l'impératif « faisons »",
         explanationFr:
-          "g-34-1 donnait l'impératif à la 2e personne (zrób, idź). Deux formes complètent le tableau. Pour la 1re personne du pluriel (« faisons », « allons »), on ajoute -my à la forme de « tu » : zrób → zróbmy, złóż → złóżmy, zjedz → zjedzmy, chodź → chodźmy (allons-y). Pour la 3e personne, on emploie niech + présent ou futur perfectif : niech on zadzwoni (qu'il appelle). Comme Pan et Pani sont des 3e personnes, niech sert aussi à donner une consigne polie : niech Pan usiądzie (asseyez-vous). C'est plus direct que proszę + infinitif, mais toujours poli. Niech exprime enfin un souhait ou une concession : niech będzie (soit, d'accord), niech żyje! (vive… !).",
+          "Tu connais l'impératif à la 2e personne (zrób, idź). Deux formes complètent le tableau. Pour la 1re personne du pluriel (« faisons », « allons »), on ajoute -my à la forme de « tu » : zrób → zróbmy, złóż → złóżmy, zjedz → zjedzmy, chodź → chodźmy (allons-y). Pour la 3e personne, on emploie niech + présent ou futur perfectif : niech on zadzwoni (qu'il appelle). Comme Pan et Pani sont des 3e personnes, niech sert aussi à donner une consigne polie : niech Pan usiądzie (asseyez-vous). C'est plus direct que proszę + infinitif, mais toujours poli. Niech exprime enfin un souhait ou une concession : niech będzie (soit, d'accord), niech żyje! (vive… !).",
         examples: [
           {
             pl: "Niech Pan usiądzie i chwilę poczeka.",
@@ -5712,7 +5716,7 @@ export const POLISH_LESSONS = [
         id: "g-79-1",
         title: "Les indéfinis : ktoś, coś, -kolwiek, żaden",
         explanationFr:
-          "Le polonais fabrique ses indéfinis à partir des mots interrogatifs. Avec -ś, on obtient « quelqu'un, quelque chose, quelque part » : kto → ktoś, co → coś, gdzie → gdzieś, kiedy → kiedyś, jaki → jakiś, czyj → czyjś. Ils se déclinent comme leur base, le -ś restant à la fin : kogoś, czegoś, komuś, z kimś. Avec -kolwiek, on obtient « n'importe qui, n'importe quoi » : ktokolwiek, cokolwiek, gdziekolwiek, kiedykolwiek. Avec ni-, on obtient la négation, qui exige toujours nie devant le verbe (g-06-2) : nikt, nic, nigdzie, nigdy. Żaden (żadna, żadne) veut dire « aucun » : il s'accorde comme un adjectif avec le nom qui le suit et exige lui aussi nie : nie czytam żadnej gazety. Le piège : nikt est un pronom (personne), żaden accompagne un nom (aucun journaliste).",
+          "Le polonais fabrique ses indéfinis à partir des mots interrogatifs. Avec -ś, on obtient « quelqu'un, quelque chose, quelque part » : kto → ktoś, co → coś, gdzie → gdzieś, kiedy → kiedyś, jaki → jakiś, czyj → czyjś. Ils se déclinent comme leur base, le -ś restant à la fin : kogoś, czegoś, komuś, z kimś. Avec -kolwiek, on obtient « n'importe qui, n'importe quoi » : ktokolwiek, cokolwiek, gdziekolwiek, kiedykolwiek. Avec ni-, on obtient la négation, qui exige toujours nie devant le verbe (la double négation) : nikt, nic, nigdzie, nigdy. Żaden (żadna, żadne) veut dire « aucun » : il s'accorde comme un adjectif avec le nom qui le suit et exige lui aussi nie : nie czytam żadnej gazety. Le piège : nikt est un pronom (personne), żaden accompagne un nom (aucun journaliste).",
         examples: [
           {
             pl: "Ktoś coś napisał w internecie, ale nikt tego nie sprawdził.",
@@ -5862,7 +5866,7 @@ export const POLISH_LESSONS = [
         id: "g-80-2",
         title: "Les préverbes qui changent le sens",
         explanationFr:
-          "g-41-2 et g-56-1 ont montré qu'un préverbe crée souvent un perfectif (pisać → napisać) ou oriente un mouvement (wejść, wyjść). Mais un préverbe peut aussi changer le SENS du verbe, et c'est alors un mot nouveau à apprendre. Autour des relations : kłócić się (se disputer) → pokłócić się (se brouiller, perfectif) ; godzić się (accepter) → pogodzić się (se réconcilier) ; stać → rozstać się (se séparer) ; gadać (bavarder) → dogadać się (s'entendre, trouver un accord) ; prowadzić (mener) → wyprowadzić się (quitter un logement) et wprowadzić się (emménager) ; myśleć → przemyśleć (bien réfléchir à). Les valeurs à retenir : roz- sépare, do- mène jusqu'au bout, wy- fait sortir, w- fait entrer, prze- fait passer à travers. Le nom verbal suit le même sens : rozstanie (la séparation), przeprowadzka (le déménagement).",
+          "Tu as déjà vu qu'un préverbe crée souvent un perfectif (pisać → napisać) ou oriente un mouvement (wejść, wyjść). Mais un préverbe peut aussi changer le SENS du verbe, et c'est alors un mot nouveau à apprendre. Autour des relations : kłócić się (se disputer) → pokłócić się (se brouiller, perfectif) ; godzić się (accepter) → pogodzić się (se réconcilier) ; stać → rozstać się (se séparer) ; gadać (bavarder) → dogadać się (s'entendre, trouver un accord) ; prowadzić (mener) → wyprowadzić się (quitter un logement) et wprowadzić się (emménager) ; myśleć → przemyśleć (bien réfléchir à). Les valeurs à retenir : roz- sépare, do- mène jusqu'au bout, wy- fait sortir, w- fait entrer, prze- fait passer à travers. Le nom verbal suit le même sens : rozstanie (la séparation), przeprowadzka (le déménagement).",
         examples: [
           {
             pl: "Pokłócili się w piątek, ale w niedzielę już się pogodzili.",

@@ -109,8 +109,8 @@ export const POLISH_STORIES = [
           },
           {
             who: "Ż",
-            pl: "Czemu nie? Wolisz pizzę czy zapiekanka ?",
-            fr: "Pourquoi pas ? Tu préfères une pizza ou des zapiekanka ?"
+            pl: "Czemu nie? Wolisz pizzę czy zapiekankę?",
+            fr: "Pourquoi pas ? Tu préfères une pizza ou une zapiekanka ?"
           }
           /* La scène s'arrête ici, sur la question : c'est l'épreuve ci-dessous
              qui porte la réponse de Bocian. Ne pas ajouter de réplique
@@ -125,7 +125,7 @@ export const POLISH_STORIES = [
           // la réponse et l'épreuve n'en serait plus une.
           fr: "Je prendrai volontiers _____, merci.",
           answer: "pizzę",
-          options: ["pizzę", "dzięki", "zapiekanka"]
+          options: ["pizzę", "pizza", "zapiekanka"]
         }
       },
       /* -------------------------------- 4 ------------------------------ */
@@ -161,11 +161,11 @@ export const POLISH_STORIES = [
             "Bocian jest Polakiem.",
             "Żubr jest Francuzem.",
             "Bocian ma psa.",
-            "Oboje pochodzą z tego samego kraju."
+            "Obaj pochodzą z tego samego kraju."
           ],
           answers: [
             "Bocian jest Polakiem.",
-            "Oboje pochodzą z tego samego kraju."
+            "Obaj pochodzą z tego samego kraju."
           ]
         }
       },
@@ -309,7 +309,7 @@ export const POLISH_STORIES = [
           // Le trou est gardé côté français AUSSI, même règle que st-2-gap1.
           fr: "Aujourd'hui, je _____ finir le travail tôt.",
           answer: "muszę",
-          options: ["muszę", "chcę", "umiem"]
+          options: ["muszę", "musisz", "musi"]
         }
       },
       /* -------------------------------- 4 ------------------------------ */
@@ -365,8 +365,8 @@ export const POLISH_STORIES = [
           },
           {
             who: "Ż",
-            pl: "Jest już wieczór, szósta godzina.",
-            fr: "C'est déjà le soir, six heures."
+            pl: "Jest już szósta wieczorem.",
+            fr: "Il est déjà six heures du soir."
           },
           {
             who: "O",

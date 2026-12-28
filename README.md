@@ -50,7 +50,7 @@ dans ⚙️ Réglages reste alors la seule façon de la transporter.
 
 ## 🎯 Comment ça marche
 
-- **Parcours de 60 leçons** regroupées en **12 sentiers** de 5 leçons
+- **Parcours de 85 leçons** regroupées en **17 sentiers** de 5 leçons
   (chacun avec son nom et son emoji), qui se débloquent l'un après l'autre.
   Chaque leçon commence par une intro type Assimil (dialogue, notes de
   grammaire, vocabulaire avec audio), puis une session d'exercices.

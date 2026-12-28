@@ -65,7 +65,8 @@ function buildIndex() {
         lessonId: lesson.id,
         wordBank: s.wordBank || s.pl.split(/\s+/),
         grammarFocus: s.grammarFocus || null,
-        clozeWord: s.clozeWord || null
+        clozeWord: s.clozeWord || null,
+        clozeAccept: s.clozeAccept || []
       };
       idx[s.id] = entry;
     });
@@ -113,15 +114,13 @@ function distractors(field, correctEntry, n) {
   buildIndex();
   var vocabPool = _vocabPool || [];
   var correctVal = correctEntry[field];
-  var sameCat = vocabPool.filter(function (e) {
-    return (
-      e.id !== correctEntry.id &&
-      e.category === correctEntry.category &&
-      e[field] !== correctVal
-    );
-  });
+  // Même `pl` OU même `fr` = une autre bonne réponse, pas un distracteur : le
+  // corpus répète des mots d'une leçon à l'autre avec un `fr` un peu différent.
   var others = vocabPool.filter(function (e) {
-    return e.id !== correctEntry.id && e[field] !== correctVal;
+    return e.pl !== correctEntry.pl && e.fr !== correctEntry.fr;
+  });
+  var sameCat = others.filter(function (e) {
+    return e.category === correctEntry.category;
   });
   var pool = shuffle(sameCat).concat(shuffle(others));
   /** @type {Record<string, boolean>} */
@@ -307,6 +306,7 @@ function makeCloze(entry) {
     answer: missing,
     answerLang: "pl",
     audioText: entry.pl,
+    acceptedAnswers: [missing].concat(entry.clozeAccept),
     instruction: "Complète le mot manquant"
   };
 }
@@ -582,7 +582,7 @@ function check(exercise, userAnswer) {
     });
   }
   var saisie = typeof userAnswer === "string" ? userAnswer : "";
-  if (exercise.type === "write") {
+  if (exercise.type === "write" || exercise.type === "cloze") {
     var voulue = normalize(saisie);
     return exercise.acceptedAnswers.some(function (a) {
       return normalize(a) === voulue;

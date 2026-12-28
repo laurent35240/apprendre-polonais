@@ -202,7 +202,7 @@ export const POLISH_STORIES = [
       }
     ]
   },
-  /* ======================== Sentier 3 — le foyer ======================= */
+  /* ======================== Sentier 4 — le foyer ======================= */
   {
     id: "story-3-wizyta",
     trailIndex: 3,
@@ -394,9 +394,9 @@ export const POLISH_STORIES = [
     ]
   },
 
-  /* ==================== Sentier 14 — la culture ======================= */
+  /* ==================== Sentier 15 — la culture ======================= */
   /* Capstone du sentier 15. Elle rejoue volontairement ce que les leçons
-     66-70 viennent d'enseigner : participes adverbiaux (słuchając,
+     71-75 viennent d'enseigner : participes adverbiaux (słuchając,
      usłyszawszy), numéraux personnels (trzech krytyków), diminutifs (kawka,
      ciastka), corrélation im… tym…, et deux tournures familières (spoko,
      dawać sobie radę). Les répliques sont plus longues que dans les deux
@@ -513,7 +513,7 @@ export const POLISH_STORIES = [
       }
     ]
   },
-  /* ================= Sentier 15 — le sentier des voix ================= */
+  /* ================= Sentier 16 — le sentier des voix ================= */
   /* Révise ce que le sentier 16 vient d'enseigner, dans l'ordre où il l'a
      enseigné : voix impersonnelle en -no/-to (podpisano, odzyskano, pokazywano),
      participe actif en -ący (strajkujący), passif imperfectif (jest pokazywana),
@@ -634,7 +634,7 @@ export const POLISH_STORIES = [
       }
     ]
   },
-  /* ============== Sentier 16 — le sentier de l'installation ============== */
+  /* ============== Sentier 17 — le sentier de l'installation ============== */
   /* Révise ce que le sentier 17 vient d'enseigner, dans l'ordre où il l'a
      enseigné : verbes de position (stoi, wisi, postawić, położyć, powiesić),
      swój contre twój, registre formel (Pani, proszę), niech et l'impératif en

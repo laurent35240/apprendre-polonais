@@ -9,7 +9,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ```bash
 npm install
 npm run dev        # http://localhost:5173/apprendre-polonais/  (PAS la racine /)
-npm test           # 377 tests, aucun ignoré, ~1,5 s
+npm test           # 380 tests, aucun ignoré, ~1,5 s
 npm run typecheck  # tsc --noEmit, DOIT valoir 0
 npm run build      # dist/
 npm run preview    # http://localhost:4173/apprendre-polonais/
@@ -444,7 +444,10 @@ l'`order` 62 ; avant, il manque encore surtout sur les noms concrets.
 lui, `makeCloze` masque le mot **le plus long**, qui rate souvent la règle de la
 leçon (*Poproszę* au lieu de *kawę* dans la leçon sur l'accusatif). Le renseigner
 dès que le mot visé par `grammarFocus` n'est pas le plus long ; il doit apparaître
-**exactement une fois** dans `pl`, casse et diacritiques compris (testé).
+**exactement une fois** dans `pl`, casse et diacritiques compris (testé). Si un
+synonyme entre dans le même trou (*bo* / *ponieważ*), le lister dans
+`clozeAccept: string[]`. Si le mot masqué est une forme genrée en je/tu/nous que le
+français ne trahit pas, préciser « (un homme parle) » dans `fr` (testé).
 
 Les distracteurs sont le seul levier de difficulté de cet exercice : sans eux, le
 `build` n'est qu'une remise en ordre. Depuis l'`order` 62 le standard est de **3
@@ -462,6 +465,10 @@ test le vérifie. Quatre contraintes à respecter, toutes verrouillées :
   précisément le genre de piège recherché.
 - Si la phrase contient deux fois le même mot (`coraz … coraz`), la banque doit
   le contenir deux fois, sinon la reconstitution est impossible.
+
+⚠️ Une cinquième, qu'**aucun test ne détecte** : un piège ne doit jamais donner une
+autre traduction juste (*bo* à la place de *ponieważ*, *na stół* à la place de *na
+stole*). `check()` n'accepte que `pl`, donc la réponse correcte serait refusée.
 
 Il n'y a **aucun plafond** de tuiles : `appendWordBankPicker` rend tout ce qu'on
 met dans la banque. Mesuré à 15 tuiles, le repli sur 3 lignes reste propre.

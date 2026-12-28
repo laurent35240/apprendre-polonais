@@ -57,6 +57,24 @@ describe("distracteurs", () => {
   });
 });
 
+describe("distracteurs homonymes", () => {
+  // Le corpus répète des mots (koncert, nagroda…) avec un `fr` un peu différent :
+  // proposer les deux donnerait un QCM à deux bonnes réponses.
+  it("aucun distracteur n'est une autre bonne réponse, dans les 2 sens", () => {
+    for (const v of vocab) {
+      const autres = vocab.filter((w) => w.id !== v.id && (w.pl === v.pl || w.fr === v.fr));
+      if (!autres.length) continue;
+      for (const [sens, champ] of [["pl-fr", "fr"], ["fr-pl", "pl"]])
+        for (let i = 0; i < 20; i++) {
+          const ex = Exercises.makeMultipleChoice(entree(v.id), sens);
+          const faux = ex.options.filter((o) => o !== ex.answer);
+          expect(faux, v.id).toHaveLength(3);
+          for (const w of autres) expect(faux, `${v.id}/${sens}`).not.toContain(w[champ]);
+        }
+    }
+  });
+});
+
 describe("cloze", () => {
   it("masque clozeWord quand la phrase le donne, présent une seule fois", () => {
     const avec = sentences.filter((s) => s.clozeWord);
@@ -66,6 +84,31 @@ describe("cloze", () => {
       expect(mots.filter((w) => w === s.clozeWord), s.id).toHaveLength(1);
       expect(Exercises.makeCloze(entree(s.id)).answer, s.id).toBe(s.clozeWord);
     }
+  });
+
+  it("accepte les synonymes de clozeAccept, et seulement eux", () => {
+    const avec = sentences.filter((s) => s.clozeAccept);
+    expect(avec.length).toBeGreaterThan(0);
+    for (const s of avec) {
+      const ex = Exercises.makeCloze(entree(s.id));
+      for (const mot of [s.clozeWord, ...s.clozeAccept])
+        expect(Exercises.check(ex, mot), `${s.id} : ${mot}`).toBe(true);
+      expect(Exercises.check(ex, "kot"), s.id).toBe(false);
+      expect(Exercises.check(ex, ""), s.id).toBe(false);
+    }
+  });
+
+  // « Hier j'étais… » se dit byłem OU byłam : sans précision, la moitié des
+  // réponses justes serait refusée.
+  it("un trou sur une forme genrée en je/tu/nous dit le genre en français", () => {
+    const genree = /(łem|łam|łeś|łaś|łbym|łabym|łbyś|łabyś|liśmy|łyśmy|winienem|winnam|winieneś|winnaś)$/;
+    // Le participe français porte déjà le genre : « allé », « perdu », « sortis ».
+    const visible = ["s-40-2", "s-50-1", "s-56-4"];
+    const muets = sentences
+      .filter((s) => genree.test(Exercises.makeCloze(entree(s.id)).answer))
+      .filter((s) => !/\(.*(homme|femme).*\)/.test(s.fr) && !visible.includes(s.id))
+      .map((s) => s.id);
+    expect(muets).toEqual([]);
   });
 
   it("sans clozeWord, masque le mot le plus long et pose un seul trou", () => {

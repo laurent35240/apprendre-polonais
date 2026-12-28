@@ -76,6 +76,8 @@ interface Sentence {
   grammarFocus: string;
   /** Mot de `pl` que masque l'exercice à trous. Absent = le mot le plus long. */
   clozeWord?: string;
+  /** Autres mots justes dans le même trou (synonymes : bo / ponieważ). */
+  clozeAccept?: string[];
 }
 
 interface DialogueLine {
@@ -323,6 +325,7 @@ interface SentenceEntry {
   wordBank: string[];
   grammarFocus: string | null;
   clozeWord: string | null;
+  clozeAccept: string[];
 }
 
 type IndexEntry = VocabEntry | SentenceEntry;
@@ -360,6 +363,8 @@ interface TypeExercise extends ExerciseBase {
 interface ClozeExercise extends ExerciseBase {
   type: "cloze";
   subText: string;
+  /** `answer` et ses synonymes acceptés. */
+  acceptedAnswers: string[];
 }
 
 interface SpeakExercise extends ExerciseBase {

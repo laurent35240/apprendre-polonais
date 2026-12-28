@@ -63,7 +63,6 @@ interface Vocab {
   pl: string;
   fr: string;
   category: string;
-  ipa?: string;
   example?: { pl: string; fr: string };
 }
 

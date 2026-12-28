@@ -1195,6 +1195,11 @@ function showFeedback(ex, correct, customMsg) {
   // test sur `type` : dialogue, story-build et story-gap portent tous un
   // `speaker`, et un futur type qui en porte un sera couvert d'office.
   var speaker = "speaker" in ex ? ex.speaker : undefined;
+  // Le mot en contexte, juste ou faux : c'est le moment où l'exemple sert le
+  // plus (cas demandé, partenaire d'aspect). `getEntry` rend null pour les ids
+  // hors index (histoires, lectures, productions).
+  var entry = Exercises.getEntry(ex.itemId);
+  var exemple = entry && entry.kind === "vocab" ? entry.example : null;
   var content = el("div", { class: "feedback-inner" }, [
     el("div", { class: "feedback-head" }, [
       UI.mascotImg(correct ? "happy" : "sad", "feedback-mascot"),
@@ -1215,6 +1220,15 @@ function showFeedback(ex, correct, customMsg) {
           el("strong", { class: "pl", text: ex.answer }),
           audioButton(ex.audioText, false, speaker)
         ]),
+    exemple
+      ? el("div", { class: "feedback-example" }, [
+          audioButton(exemple.pl, false),
+          el("div", {}, [
+            el("span", { class: "ex-pl", text: exemple.pl }),
+            el("span", { class: "ex-fr", text: " — " + exemple.fr })
+          ])
+        ])
+      : null,
     el("button", {
       class: "btn " + (correct ? "btn-primary" : "btn-warn"),
       text: session.index + 1 >= session.exercises.length ? "Terminer" : "Continuer",

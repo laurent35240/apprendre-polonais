@@ -1,7 +1,7 @@
 /* =====================================================================
    INVARIANTS DE DONNÉES — data/lessons.js et data/badges.js
    ---------------------------------------------------------------------
-   Ces contraintes ne sont PAS exprimables en TypeScript (unicité sur 1322 ids,
+   Ces contraintes ne sont PAS exprimables en TypeScript (unicité sur 1343 ids,
    « exactement une ligne target », wordBank ⊇ mots(pl), clés étrangères…) :
    ce fichier est donc le seul filet possible.
    ===================================================================== */
@@ -51,12 +51,12 @@ describe("structure", () => {
     expect(new Set(POLISH_LESSONS.map((l) => l.id)).size).toBe(85);
   });
 
-  it("1322 item-ids au total, tous uniques", () => {
-    expect(vocab).toHaveLength(928);
+  it("1343 item-ids au total, tous uniques", () => {
+    expect(vocab).toHaveLength(949);
     expect(sentences).toHaveLength(340);
     expect(dialogues).toHaveLength(54);
-    expect(tousLesIds).toHaveLength(1322);
-    expect(new Set(tousLesIds).size).toBe(1322);
+    expect(tousLesIds).toHaveLength(1343);
+    expect(new Set(tousLesIds).size).toBe(1343);
   });
 
   it("order est exactement [1..85]", () => {
@@ -149,6 +149,19 @@ describe("wordBank", () => {
       expect(c.bank.length, c.id).toBeGreaterThanOrEqual(mots(c.pl).length);
   });
 
+  // Sans distracteur, l'exercice n'est qu'une remise en ordre.
+  it("au moins 1 distracteur partout, et aucun qui double un mot de la phrase", () => {
+    for (const c of casBuild) {
+      const phrase = mots(c.pl);
+      const banque = c.bank.map((w) => Speech.normalize(w));
+      expect(banque.length, c.id).toBeGreaterThan(phrase.length);
+      for (const m of new Set(phrase))
+        expect(banque.filter((w) => w === m).length, `${c.id} : « ${m} »`).toBe(
+          phrase.filter((w) => w === m).length
+        );
+    }
+  });
+
   it("aucun jeton de wordBank n'est ponctué", () => {
     for (const c of casBuild)
       for (const w of c.bank)
@@ -210,8 +223,7 @@ describe("hygiène textuelle", () => {
 
 /* ------------- le standard de difficulté des leçons B1/B2 ------------ */
 /* Invariant borné aux leçons d'order >= 62 : c'est là que commencent les textes
-   suivis (sentier du monde). Avant, un distracteur au moins suffit — c'est le
-   test suivant, qui vaut pour tout le parcours. */
+   suivis (sentier du monde). Avant, un seul distracteur suffit (cf. describe « wordBank »). */
 describe("difficulté des leçons B1/B2 (order >= 62)", () => {
   const DEPUIS = 62;
   const casRecents = POLISH_LESSONS.filter((l) => l.order >= DEPUIS).flatMap((l) => [

@@ -9,7 +9,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ```bash
 npm install
 npm run dev        # http://localhost:5173/apprendre-polonais/  (PAS la racine /)
-npm test           # 376 tests, aucun ignoré, ~1,5 s
+npm test           # 377 tests, aucun ignoré, ~1,5 s
 npm run typecheck  # tsc --noEmit, DOIT valoir 0
 npm run build      # dist/
 npm run preview    # http://localhost:4173/apprendre-polonais/
@@ -78,15 +78,17 @@ vert d'anti-aliasing, encore visible sur `zubr-head.png`).
 `State.todayStr()` utilise l'heure locale et la CI tourne en UTC.
 
 `tests/data-invariants.test.js` vérifie ce que TypeScript ne peut pas exprimer
-(unicité des 1322 ids, « exactement une ligne `target` » par dialogue,
+(unicité des 1343 ids, « exactement une ligne `target` » par dialogue,
 `wordBank ⊇ mots(pl)`, clés étrangères `grammarFocus`, `answer ∈ options` des
 lectures…). Il n'y a **aucun `it.skip`** : tout ce qui est écrit doit passer.
 
 Un de ses invariants est **borné à `order >= 62`** : « au moins 3 distracteurs
 par exercice à tuiles » et « dialogue + lecture longue + 3 productions par
-leçon ». C'est le début des leçons B1/B2 (sentier du monde).
+leçon ». C'est le début des leçons B1/B2 (sentier du monde). Avant cette borne,
+le minimum testé est **un** distracteur par phrase, et la convention (non testée)
+est de **2 productions** courtes par leçon à partir de l'`order` 12.
 
-`tests/fixtures/item-ids.json` fige les 1322 ids. Ce sont les **clés SRS en
+`tests/fixtures/item-ids.json` fige les 1343 ids. Ce sont les **clés SRS en
 localStorage** : renommer un id efface la progression de l'utilisateur sur ce
 mot, et ce fichier rend l'accident visible en revue.
 
@@ -349,7 +351,7 @@ existantes l'imposent — ne pas essayer de les contourner :
    (`TRAIL_SIZE`) : une leçon insérée décale tous les sentiers suivants et
    désynchronise les libellés du tableau `TRAILS`.
 2. `tests/data-invariants.test.js` verrouille « 85 leçons », « `order` est
-   exactement [1..85] » et « 1322 item-ids, aucun renommé ».
+   exactement [1..85] » et « 1343 item-ids, aucun renommé ».
 3. `State.ensureLessonStatuses()` est une chaîne de déverrouillage **linéaire** :
    une histoire dedans bloquerait le sentier suivant.
 
@@ -422,13 +424,19 @@ d'écran annonce ainsi « qui parle » avant « ce qu'il dit ».
 
 Invariants de contenu dans `tests/stories.test.js` : `answers ⊆ options`,
 `wordBank ⊇ mots(pl)`, `answer ∈ options` + marqueur `_____`, ids **disjoints**
-des 1322 item-ids (ils cohabitent dans la même map `localStorage`), et un test de
+des 1343 item-ids (ils cohabitent dans la même map `localStorage`), et un test de
 bout en bout qui vérifie que la bonne réponse de chaque épreuve est bien acceptée
 par `Exercises.check`.
 
 ## Content editing
 
 All lesson content lives in `data/lessons.js` (bonus stories live in `data/stories.js`). To add or fix vocabulary/grammar, edit only that file. Item `id` values (e.g. `v-11-...`) must remain stable — they are the SRS keys in localStorage.
+
+**`example` field on vocabulary:** phrase courte en contexte, affichée dans la
+présentation de la leçon (`js/app.js`) **et** dans le retour après chaque réponse
+(`showFeedback`). Pour un verbe, `fr` précise entre parenthèses le cas demandé, le
+partenaire d'aspect ou les deux premières personnes. Obligatoire à partir de
+l'`order` 62 ; avant, il manque encore surtout sur les noms concrets.
 
 **`wordBank` field on sentences:** used by the `build` exercise (reconstruct the sentence from tiles). It should contain the real sentence words **plus distractors** (wrong but plausible alternatives). The `cloze` exercise (fill-in-the-blank) always derives its words from `sentence.pl` directly — distractors in `wordBank` are ignored there.
 
@@ -503,7 +511,7 @@ générique, chaque badge a un sticker dédié (`public/assets/img/badge-<id>.pn
 même pipeline de génération que les personnages, cf. § plus haut) et sa propre
 condition. Les seuils `words-tier*`/`master-tier*` (mots rencontrés / mots en
 boîte 5) sont des **nombres choisis à la main**, pas un pourcentage dynamique
-du total réel d'items (1268 aujourd'hui) : le calculer exigerait d'importer
+du total réel d'items (1289 aujourd'hui) : le calculer exigerait d'importer
 `js/exercises.js` (`buildIndex`) dans `data/badges.js`, ce qui casserait le DAG
 (`badges` est en amont d'`exercises`). À l'inverse, `halfway`/`graduate`
 (moitié / totalité des leçons) et `all-stories` (toutes les histoires bonus)

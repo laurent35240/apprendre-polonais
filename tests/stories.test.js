@@ -7,7 +7,7 @@
      - `wordBank ⊇ mots(pl)` (une réplique qu'aucune combinaison de tuiles ne
        peut former) ;
      - `answer ∈ options` et présence du marqueur `_____` pour un trou ;
-     - unicité des ids d'épreuve, ET disjonction avec les 1322 item-ids des
+     - unicité des ids d'épreuve, ET disjonction avec les 1343 item-ids des
        leçons : les deux familles cohabitent dans la MÊME map `lessons` /
        `items` de localStorage, une collision écraserait de la progression.
 

@@ -1010,8 +1010,15 @@ function renderLessonIntro(lessonId) {
           }
         }),
         el("span", { class: "vocab-pl", text: v.pl }),
-        el("span", { class: "vocab-fr", text: v.fr }),
-        v.ipa ? el("span", { class: "vocab-ipa", text: "[" + v.ipa + "]" }) : null
+        el("span", { class: "vocab-fr" }, [
+          el("span", { text: v.fr }),
+          v.example
+            ? el("div", { class: "vocab-example" }, [
+                el("span", { class: "ex-pl", text: v.example.pl }),
+                el("span", { class: "ex-fr", text: " — " + v.example.fr })
+              ])
+            : null
+        ])
       ])
     );
   });

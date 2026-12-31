@@ -1,7 +1,7 @@
 /* =====================================================================
    EXERCISES — génération et correction. Le test le plus précieux du fichier
-   sont ceux de « résolubilité du corpus » : ils vérifient que les 394 exercices
-   « build », les 130 questions de lecture et les 175 productions du corpus sont
+   sont ceux de « résolubilité du corpus » : ils vérifient que les 425 exercices
+   « build », les 262 questions de lecture et les 175 productions du corpus sont
    RÉSOLUBLES, à travers le vrai code de correction — donc immunisé contre une
    divergence entre la logique du test et celle de la prod.
    ===================================================================== */
@@ -138,9 +138,9 @@ describe("dialogue", () => {
     ).toBeNull();
   });
 
-  it("sur les 54 dialogues réels : answer = pl de la cible, bank non vide", () => {
+  it("sur les 85 dialogues réels : answer = pl de la cible, bank non vide", () => {
     const dialogues = POLISH_LESSONS.flatMap((l) => l.dialogues || []);
-    expect(dialogues).toHaveLength(54);
+    expect(dialogues).toHaveLength(85);
     for (const d of dialogues) {
       const ex = Exercises.makeDialogue(d);
       const cible = d.lines.find((li) => li.target);
@@ -187,11 +187,11 @@ describe("check", () => {
 
 /* ------------------------------------------------------------------ */
 describe("résolubilité du corpus", () => {
-  // Le test à plus forte valeur : pour CHACUN des 394 exercices build du jeu,
+  // Le test à plus forte valeur : pour CHACUN des 425 exercices build du jeu,
   // reconstituer la phrase dans l'ordre depuis wordBank doit être accepté par
   // le vrai check(). Un wordBank incomplet rendrait l'exercice impossible à
   // valider, sans qu'aucune erreur ne soit levée en production.
-  it("les 394 exercices build/dialogue sont tous résolubles", () => {
+  it("les 425 exercices build/dialogue sont tous résolubles", () => {
     const cas = [
       ...sentences.map((s) => ({ id: s.id, type: "build", pl: s.pl, bank: s.wordBank })),
       ...POLISH_LESSONS.flatMap((l) => l.dialogues || []).map((d) => {
@@ -199,7 +199,7 @@ describe("résolubilité du corpus", () => {
         return { id: d.id, type: "dialogue", pl: t.pl, bank: t.wordBank };
       })
     ];
-    expect(cas).toHaveLength(394);
+    expect(cas).toHaveLength(425);
 
     const insolubles = [];
     for (const c of cas) {
@@ -219,7 +219,7 @@ describe("résolubilité du corpus", () => {
     expect(insolubles).toEqual([]);
   });
 
-  it("les 130 questions de lecture sont toutes résolubles", () => {
+  it("les 262 questions de lecture sont toutes résolubles", () => {
     // Même principe : la bonne réponse déclarée doit être acceptée par le vrai
     // check(), à travers makeReading — qui mélange les options et, depuis
     // `questionLang`, peut les servir en polonais.
@@ -235,7 +235,7 @@ describe("résolubilité du corpus", () => {
           // question polonaise s'afficherait avec la typographie française.
           if (ex.promptLang !== (r.questionLang || "fr")) insolubles.push(q.id + "/lang");
         }
-    expect(n).toBe(130);
+    expect(n).toBe(262);
     expect(insolubles).toEqual([]);
   });
 

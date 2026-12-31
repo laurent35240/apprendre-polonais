@@ -109,9 +109,9 @@ interface Reading {
   paragraphs: string[];
   /**
    * Langue de `question` et de `options` — le passage, lui, est toujours en
-   * polonais. Absent = `"fr"`, la forme des 3 premières lectures : on teste la
+   * polonais. Absent = `"fr"`, le régime des leçons 12 à 45 : on teste la
    * compréhension sans ajouter de difficulté de lecture. `"pl"` est le régime
-   * B1/B2, où la question fait elle aussi partie de l'épreuve.
+   * à partir de la 46, où la question fait elle aussi partie de l'épreuve.
    */
   questionLang?: "pl" | "fr";
   questions: ReadingQuestion[];

@@ -9,7 +9,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ```bash
 npm install
 npm run dev        # http://localhost:5173/apprendre-polonais/  (PAS la racine /)
-npm test           # 380 tests, aucun ignoré, ~1,5 s
+npm test           # 383 tests, aucun ignoré, ~1,5 s
 npm run typecheck  # tsc --noEmit, DOIT valoir 0
 npm run build      # dist/
 npm run preview    # http://localhost:4173/apprendre-polonais/
@@ -78,7 +78,7 @@ vert d'anti-aliasing, encore visible sur `zubr-head.png`).
 `State.todayStr()` utilise l'heure locale et la CI tourne en UTC.
 
 `tests/data-invariants.test.js` vérifie ce que TypeScript ne peut pas exprimer
-(unicité des 1343 ids, « exactement une ligne `target` » par dialogue,
+(unicité des 1374 ids, « exactement une ligne `target` » par dialogue,
 `wordBank ⊇ mots(pl)`, clés étrangères `grammarFocus`, `answer ∈ options` des
 lectures…). Il n'y a **aucun `it.skip`** : tout ce qui est écrit doit passer.
 
@@ -88,7 +88,24 @@ leçon ». C'est le début des leçons B1/B2 (sentier du monde). Avant cette bor
 le minimum testé est **un** distracteur par phrase, et la convention (non testée)
 est de **2 productions** courtes par leçon à partir de l'`order` 12.
 
-`tests/fixtures/item-ids.json` fige les 1343 ids. Ce sont les **clés SRS en
+**La compréhension monte par paliers** (testé, table `PALIERS`) : chaque leçon a
+**un dialogue**, et chaque leçon **une lecture** à partir de l'`order` 12.
+
+| `order` | Mots | Questions |
+|---|---|---|
+| 12–20 | 30–50 | 2, en français |
+| 21–30 | 45–70 | 2, en français |
+| 31–40 | 65–95 | 3, en français |
+| 41–45 | 90–120 | 3, en français |
+| 46–50 | 90–120 | 3, en polonais |
+| 51–55 | 115–140 | 4, en polonais |
+| 56–61 | 135–165 | 4, en polonais |
+| 62 et + | 180–260 | 5, en polonais |
+
+Un texte n'emploie que la grammaire **déjà enseignée** à son `order` (pas de passé
+avant 34, pas de `który` avant 55) et presque aucun mot nouveau : aucun test ne le voit.
+
+`tests/fixtures/item-ids.json` fige les 1374 ids. Ce sont les **clés SRS en
 localStorage** : renommer un id efface la progression de l'utilisateur sur ce
 mot, et ce fichier rend l'accident visible en revue.
 
@@ -351,7 +368,7 @@ existantes l'imposent — ne pas essayer de les contourner :
    (`TRAIL_SIZE`) : une leçon insérée décale tous les sentiers suivants et
    désynchronise les libellés du tableau `TRAILS`.
 2. `tests/data-invariants.test.js` verrouille « 85 leçons », « `order` est
-   exactement [1..85] » et « 1343 item-ids, aucun renommé ».
+   exactement [1..85] » et « 1374 item-ids, aucun renommé ».
 3. `State.ensureLessonStatuses()` est une chaîne de déverrouillage **linéaire** :
    une histoire dedans bloquerait le sentier suivant.
 
@@ -424,7 +441,7 @@ d'écran annonce ainsi « qui parle » avant « ce qu'il dit ».
 
 Invariants de contenu dans `tests/stories.test.js` : `answers ⊆ options`,
 `wordBank ⊇ mots(pl)`, `answer ∈ options` + marqueur `_____`, ids **disjoints**
-des 1343 item-ids (ils cohabitent dans la même map `localStorage`), et un test de
+des 1374 item-ids (ils cohabitent dans la même map `localStorage`), et un test de
 bout en bout qui vérifie que la bonne réponse de chaque épreuve est bien acceptée
 par `Exercises.check`.
 
@@ -473,9 +490,9 @@ stole*). `check()` n'accepte que `pl`, donc la réponse correcte serait refusée
 Il n'y a **aucun plafond** de tuiles : `appendWordBankPicker` rend tout ce qu'on
 met dans la banque. Mesuré à 15 tuiles, le repli sur 3 lignes reste propre.
 
-**`dialogues` field on a lesson (optional):** powers the `dialogue` exercise (reconstruct one reply of a mini-dialogue in context). Shape: `{ id, title, lines: [{ who: "A"|"B", pl, fr, target?, wordBank? }] }`. Exactly **one** line must have `target: true` — that's the reply the learner rebuilds from a tile bank (`wordBank` follows the same real-words-plus-distractors rule as `build`; the correct tiles in order must equal the target `pl` after `normalize`). The other lines are shown as context bubbles with audio. Reuses the `build` answer-checking path (`js/exercises.js` `check`). Rendered by `renderDialogue` (`js/exercise-renderers.js`), styled `.dialogue*` (`css/styles.css`).
+**`dialogues` field on a lesson:** powers the `dialogue` exercise (reconstruct one reply of a mini-dialogue in context). Shape: `{ id, title, lines: [{ who: "A"|"B", pl, fr, target?, wordBank? }] }`. Exactly **one** line must have `target: true` — that's the reply the learner rebuilds from a tile bank (`wordBank` follows the same real-words-plus-distractors rule as `build`; the correct tiles in order must equal the target `pl` after `normalize`). The other lines are shown as context bubbles with audio. Reuses the `build` answer-checking path (`js/exercises.js` `check`). Rendered by `renderDialogue` (`js/exercise-renderers.js`), styled `.dialogue*` (`css/styles.css`).
 
-**`readings` field on a lesson (optional):** powers the `reading` exercise
+**`readings` field on a lesson (dès l'`order` 12):** powers the `reading` exercise
 (compréhension écrite). Shape: `{ id, title, paragraphs: string[], questionLang?:
 "pl"|"fr", questions: [{ id, question, options, answer }] }`. `js/session.js`
 génère **un exercice par question**, si bien que le passage reste affiché d'une
@@ -483,8 +500,8 @@ question à l'autre — c'est voulu, on doit pouvoir y revenir. `answer` doit ê
 strictement l'une des `options` (verrouillé par `data-invariants`).
 
 - `questionLang` gouverne la langue de la **question et des options** (le passage
-  est toujours en polonais). Absent = `"fr"`, la forme des 3 lectures
-  historiques ; `"pl"` est le régime B1/B2, où la question fait
+  est toujours en polonais). Absent = `"fr"`, le régime des orders 12
+  à 45 ; `"pl"` prend le relais à partir de 46, où la question fait
   elle aussi partie de l'épreuve. Il alimente `promptLang`/`answerLang` dans
   `makeReading`, donc les classes CSS `.prompt-text.pl` / `.option.pl`.
 - ⚠️ L'**auto-lecture** est réservée aux passages courts
@@ -501,8 +518,8 @@ qui se normalisent pareil sont donc un doublon inutile, et le test le refuse. Si
 une variante légitime est refusée en jouant, enrichir `answers` — jamais
 assouplir le contrôle.
 
-⚠️ **Les ids `rq-*` (questions de lecture) et `p-*` (productions) ne sont PAS des
-clés SRS**, comme les ids d'épreuve d'histoire : `Exercises.buildIndex()` ne
+⚠️ **Les ids `d-*` (dialogues), `rq-*` (questions de lecture) et `p-*` (productions)
+ne sont PAS des clés SRS**, comme les ids d'épreuve d'histoire : `Exercises.buildIndex()` ne
 parcourt que `vocabulary` et `sentences`. `js/exercise-renderers.js` les route
 donc vers `Progress.storyAnswerRecorded` (XP seul). Le garde vit là et pas dans
 `progress.js`, qui est **en amont** d'`exercises.js` dans le DAG et ne peut pas

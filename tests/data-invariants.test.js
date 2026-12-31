@@ -1,7 +1,7 @@
 /* =====================================================================
    INVARIANTS DE DONNÉES — data/lessons.js et data/badges.js
    ---------------------------------------------------------------------
-   Ces contraintes ne sont PAS exprimables en TypeScript (unicité sur 1343 ids,
+   Ces contraintes ne sont PAS exprimables en TypeScript (unicité sur 1374 ids,
    « exactement une ligne target », wordBank ⊇ mots(pl), clés étrangères…) :
    ce fichier est donc le seul filet possible.
    ===================================================================== */
@@ -51,12 +51,12 @@ describe("structure", () => {
     expect(new Set(POLISH_LESSONS.map((l) => l.id)).size).toBe(85);
   });
 
-  it("1343 item-ids au total, tous uniques", () => {
+  it("1374 item-ids au total, tous uniques", () => {
     expect(vocab).toHaveLength(949);
     expect(sentences).toHaveLength(340);
-    expect(dialogues).toHaveLength(54);
-    expect(tousLesIds).toHaveLength(1343);
-    expect(new Set(tousLesIds).size).toBe(1343);
+    expect(dialogues).toHaveLength(85);
+    expect(tousLesIds).toHaveLength(1374);
+    expect(new Set(tousLesIds).size).toBe(1374);
   });
 
   it("order est exactement [1..85]", () => {
@@ -104,7 +104,7 @@ describe("dialogues", () => {
       expect(cibles[0].wordBank, d.id).toBeTruthy();
     }
     // makeDialogue retourne null sans cible, et session.js l'ignore en silence.
-    expect(dialogues).toHaveLength(54);
+    expect(dialogues).toHaveLength(85);
   });
 
   it("la cible est la dernière ligne, et c'est B qui parle", () => {
@@ -126,7 +126,7 @@ describe("dialogues", () => {
 
 /* ------------------------------- wordBank ---------------------------- */
 describe("wordBank", () => {
-  // 394 exercices « build » : 340 phrases + 54 répliques cibles.
+  // 425 exercices « build » : 340 phrases + 85 répliques cibles.
   const casBuild = [
     ...sentences.map((s) => ({ id: s.id, pl: s.pl, bank: s.wordBank })),
     ...dialogues.map((d) => {
@@ -135,8 +135,8 @@ describe("wordBank", () => {
     })
   ];
 
-  it("couvre tous les mots normalisés de pl (394 cas) — sinon l'exercice est insoluble", () => {
-    expect(casBuild).toHaveLength(394);
+  it("couvre tous les mots normalisés de pl (425 cas) — sinon l'exercice est insoluble", () => {
+    expect(casBuild).toHaveLength(425);
     for (const c of casBuild) {
       const banque = c.bank.map((w) => Speech.normalize(w));
       for (const m of mots(c.pl))
@@ -249,11 +249,51 @@ describe("difficulté des leçons B1/B2 (order >= 62)", () => {
       expect(l.readings, l.id).toHaveLength(1);
       expect(l.productions.length, l.id).toBeGreaterThanOrEqual(3);
       expect(l.readings[0].questions.length, l.id).toBeGreaterThanOrEqual(5);
-      // Un « texte long » au sens du niveau visé, pas un paragraphe de 45 mots
-      // comme les 3 lectures historiques.
+      // Un « texte long » au sens du niveau visé.
       const nbMots = l.readings[0].paragraphs.join(" ").split(/\s+/).length;
       expect(nbMots, `${l.readings[0].id} : ${nbMots} mots`).toBeGreaterThanOrEqual(180);
       for (const v of l.vocabulary) expect(v.example, v.id).toBeTruthy();
+    }
+  });
+});
+
+/* ---------------- la progression des types d'exercices --------------- */
+/* La compréhension monte par paliers jusqu'aux textes longs de la leçon 62 : sans
+   ces bornes, on passait de 51 à 181 mots d'une leçon à la suivante. */
+describe("progression des lectures et des dialogues", () => {
+  // [order min, order max, mots min, mots max, questions, langue des questions]
+  const PALIERS = [
+    [12, 20, 30, 50, 2, "fr"],
+    [21, 30, 45, 70, 2, "fr"],
+    [31, 40, 65, 95, 3, "fr"],
+    [41, 45, 90, 120, 3, "fr"],
+    [46, 50, 90, 120, 3, "pl"],
+    [51, 55, 115, 140, 4, "pl"],
+    [56, 61, 135, 165, 4, "pl"],
+    [62, Infinity, 180, 260, 5, "pl"]
+  ];
+
+  it("chaque leçon a exactement un dialogue", () => {
+    for (const l of POLISH_LESSONS) expect(l.dialogues, l.id).toHaveLength(1);
+  });
+
+  it("pas de lecture avant la leçon 12, où commence la conjugaison du présent", () => {
+    for (const l of POLISH_LESSONS.filter((x) => x.order < 12))
+      expect(l.readings, l.id).toBeUndefined();
+  });
+
+  it("chaque lecture respecte la longueur et les questions de son palier", () => {
+    for (const l of POLISH_LESSONS.filter((x) => x.order >= 12)) {
+      const [, , min, max, nbQuestions, langue] = PALIERS.find(
+        ([de, a]) => l.order >= de && l.order <= a
+      );
+      expect(l.readings, l.id).toHaveLength(1);
+      const r = l.readings[0];
+      const nbMots = r.paragraphs.join(" ").split(/\s+/).length;
+      expect(nbMots, `${r.id} : ${nbMots} mots`).toBeGreaterThanOrEqual(min);
+      expect(nbMots, `${r.id} : ${nbMots} mots`).toBeLessThanOrEqual(max);
+      expect(r.questions, r.id).toHaveLength(nbQuestions);
+      expect(r.questionLang || "fr", r.id).toBe(langue);
     }
   });
 });
@@ -265,9 +305,9 @@ describe("difficulté des leçons B1/B2 (order >= 62)", () => {
    map `localStorage`, d'où le test de disjonction — le même raisonnement que
    pour les ids d'épreuve d'histoire. */
 describe("lectures (readings)", () => {
-  it("27 lectures, 130 questions, ids uniques", () => {
-    expect(readings).toHaveLength(27);
-    expect(questionsLecture).toHaveLength(130);
+  it("74 lectures, 262 questions, ids uniques", () => {
+    expect(readings).toHaveLength(74);
+    expect(questionsLecture).toHaveLength(262);
     expect(new Set(readings.map((r) => r.id)).size).toBe(readings.length);
     expect(new Set(questionsLecture.map((q) => q.id)).size).toBe(questionsLecture.length);
   });
@@ -280,7 +320,7 @@ describe("lectures (readings)", () => {
       for (const par of r.paragraphs) {
         expect(par, r.id).toBeTruthy();
         expect(par, r.id).toBe(par.trim());
-        expect(par, `${r.id} : « ${par} »`).toMatch(/[.!?]$/);
+        expect(par, `${r.id} : « ${par} »`).toMatch(/[.!?]”?$/);
       }
     }
   });

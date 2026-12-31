@@ -63,7 +63,7 @@ dans ⚙️ Réglages reste alors la seule façon de la transporter.
   sans elles.
 - **Types d'exercices** : QCM, écoute, saisie, reconstruction de phrase
   (banque de mots), texte à trous (grammaire), dialogue en contexte,
-  prononciation (micro).
+  lecture de textes de plus en plus longs, traduction libre, prononciation (micro).
 - **Répétition espacée** (système de Leitner) : les mots reviennent en révision
   au bon moment pour ne pas les oublier. Un bouton « Révisions du jour »
   apparaît sur l'accueil quand des mots sont dus.

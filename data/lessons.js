@@ -71,6 +71,19 @@ export const POLISH_LESSONS = [
         wordBank: ["Tak", "proszę", "nie", "dobry"] },
       { id: "s-01-4", pl: "Przepraszam, do widzenia.", fr: "Pardon, au revoir.", grammarFocus: "g-01-2",
         wordBank: ["Przepraszam", "do", "widzenia", "dobranoc", "dziękuję"] }
+    ],
+    dialogues: [
+      {
+        id: "d-01-1",
+        title: "Première rencontre",
+        lines: [
+          { who: "A", pl: "Cześć, jak się masz?", fr: "Salut, comment vas-tu ?" },
+          { who: "B", pl: "Dobrze, dziękuję. A ty?", fr: "Bien, merci. Et toi ?" },
+          { who: "A", pl: "Dobrze! Proszę, to dla ciebie.", fr: "Bien ! Tiens, c'est pour toi." },
+          { who: "B", pl: "Dziękuję bardzo!", fr: "Merci beaucoup !",
+            target: true, wordBank: ["Dziękuję", "bardzo", "dobrze", "proszę"] }
+        ]
+      }
     ]
   },
 
@@ -130,6 +143,19 @@ export const POLISH_LESSONS = [
         wordBank: ["Miło", "mi", "jestem", "z", "Francji", "jesteś", "Francja"] },
       { id: "s-02-4", pl: "Mówię trochę po polsku.", fr: "Je parle un peu polonais.", grammarFocus: "g-02-2",
         wordBank: ["Mówię", "trochę", "po", "polsku", "mówisz", "polski"] }
+    ],
+    dialogues: [
+      {
+        id: "d-02-1",
+        title: "Faire connaissance",
+        lines: [
+          { who: "A", pl: "Cześć! Jak masz na imię?", fr: "Salut ! Comment t'appelles-tu ?" },
+          { who: "B", pl: "Nazywam się Anna. A ty?", fr: "Je m'appelle Anna. Et toi ?" },
+          { who: "A", pl: "Jestem Laurent. Skąd jesteś?", fr: "Je suis Laurent. D'où viens-tu ?" },
+          { who: "B", pl: "Jestem z Polski.", fr: "Je viens de Pologne.",
+            target: true, wordBank: ["Jestem", "z", "Polski", "jest", "Polska"] }
+        ]
+      }
     ]
   },
 
@@ -192,6 +218,19 @@ export const POLISH_LESSONS = [
         wordBank: ["My", "jesteśmy", "w", "domu", "a", "wy", "jesteście", "w", "pracy", "oni", "są"] },
       { id: "s-61-4", pl: "Oni są zajęci, a one są wolne.", fr: "Ils sont occupés, elles sont libres.", grammarFocus: "g-61-2",
         wordBank: ["Oni", "są", "zajęci", "a", "one", "są", "wolne", "on", "jest"] }
+    ],
+    dialogues: [
+      {
+        id: "d-61-1",
+        title: "Sur la photo",
+        lines: [
+          { who: "A", pl: "Kto to jest?", fr: "Qui est-ce ?" },
+          { who: "B", pl: "To jest Ewa, a to jest Piotr.", fr: "C'est Ewa, et ça c'est Piotr." },
+          { who: "A", pl: "Czy oni są z Polski?", fr: "Est-ce qu'ils viennent de Pologne ?" },
+          { who: "B", pl: "Ona jest z Polski, a on jest z Francji.", fr: "Elle vient de Pologne, et lui vient de France.",
+            target: true, wordBank: ["Ona", "jest", "z", "Polski", "a", "on", "jest", "z", "Francji", "oni", "są"] }
+        ]
+      }
     ]
   },
 
@@ -319,6 +358,19 @@ export const POLISH_LESSONS = [
         wordBank: ["Moja", "żona", "jest", "Polką", "mój", "Polak"] },
       { id: "s-03-4", pl: "Mam dwoje dzieci.", fr: "J'ai deux enfants.", grammarFocus: "g-03-2",
         wordBank: ["Mam", "dwoje", "dzieci", "dziecko", "dwa"] }
+    ],
+    dialogues: [
+      {
+        id: "d-03-1",
+        title: "L'album de famille",
+        lines: [
+          { who: "A", pl: "Kto to jest?", fr: "Qui est-ce ?" },
+          { who: "B", pl: "To jest moja siostra.", fr: "C'est ma sœur." },
+          { who: "A", pl: "A to jest twój brat?", fr: "Et ça, c'est ton frère ?" },
+          { who: "B", pl: "Tak, to jest mój brat.", fr: "Oui, c'est mon frère.",
+            target: true, wordBank: ["Tak", "to", "jest", "mój", "brat", "moja", "moje"] }
+        ]
+      }
     ]
   },
 
@@ -375,6 +427,19 @@ export const POLISH_LESSONS = [
         wordBank: ["Mam", "troje", "dzieci", "dziecko", "trzy"] },
       { id: "s-04-4", pl: "Moja córka ma pięć lat.", fr: "Ma fille a cinq ans.", grammarFocus: "g-04-2", clozeWord: "lat",
         wordBank: ["Moja", "córka", "ma", "pięć", "lat", "lata", "mój"] }
+    ],
+    dialogues: [
+      {
+        id: "d-04-1",
+        title: "Quel âge a-t-il ?",
+        lines: [
+          { who: "A", pl: "Masz dzieci?", fr: "Tu as des enfants ?" },
+          { who: "B", pl: "Tak, mam dwoje dzieci.", fr: "Oui, j'ai deux enfants." },
+          { who: "A", pl: "Ile lat ma twój syn?", fr: "Quel âge a ton fils ?" },
+          { who: "B", pl: "Mój syn ma cztery lata.", fr: "Mon fils a quatre ans.",
+            target: true, wordBank: ["Mój", "syn", "ma", "cztery", "lata", "lat", "rok"] }
+        ]
+      }
     ]
   },
 
@@ -433,6 +498,19 @@ export const POLISH_LESSONS = [
         wordBank: ["To", "kosztuje", "piętnaście", "szesnaście", "złotych"] },
       { id: "s-22-4", pl: "Jest dwadzieścia stopni.", fr: "Il fait vingt degrés.", grammarFocus: "g-22-1",
         wordBank: ["Jest", "dwadzieścia", "dwanaście", "stopni"] }
+    ],
+    dialogues: [
+      {
+        id: "d-22-1",
+        title: "Au café",
+        lines: [
+          { who: "A", pl: "Dzień dobry! Ile kosztuje kawa?", fr: "Bonjour ! Combien coûte un café ?" },
+          { who: "B", pl: "Kawa kosztuje dwanaście złotych.", fr: "Le café coûte douze zlotys." },
+          { who: "A", pl: "A ile kosztuje herbata?", fr: "Et combien coûte un thé ?" },
+          { who: "B", pl: "Herbata kosztuje jedenaście złotych.", fr: "Le thé coûte onze zlotys.",
+            target: true, wordBank: ["Herbata", "kosztuje", "jedenaście", "złotych", "jeden", "złoty"] }
+        ]
+      }
     ]
   },
 
@@ -492,6 +570,19 @@ export const POLISH_LESSONS = [
         wordBank: ["Mieszka", "tu", "około", "stu", "dziesięciu", "osób"] },
       { id: "s-23-4", pl: "Mam dwadzieścia dwa lata.", fr: "J'ai vingt-deux ans.", grammarFocus: "g-23-2", clozeWord: "lata",
         wordBank: ["Mam", "dwadzieścia", "dwa", "dwie", "lata", "lat"] }
+    ],
+    dialogues: [
+      {
+        id: "d-23-1",
+        title: "L'âge des parents",
+        lines: [
+          { who: "A", pl: "Ile lat ma twoja mama?", fr: "Quel âge a ta maman ?" },
+          { who: "B", pl: "Mama ma sześćdziesiąt pięć lat.", fr: "Maman a soixante-cinq ans." },
+          { who: "A", pl: "A twój tata?", fr: "Et ton papa ?" },
+          { who: "B", pl: "Tata ma siedemdziesiąt dwa lata.", fr: "Papa a soixante-douze ans.",
+            target: true, wordBank: ["Tata", "ma", "siedemdziesiąt", "dwa", "lata", "lat", "siedemnaście"] }
+        ]
+      }
     ]
   },
 
@@ -547,6 +638,19 @@ export const POLISH_LESSONS = [
         wordBank: ["Poproszę", "rachunek", "rachunku", "rachunki"] },
       { id: "s-05-4", pl: "Smacznego!", fr: "Bon appétit !", grammarFocus: "g-05-2",
         wordBank: ["Smacznego", "smaczny", "dziękuję"] }
+    ],
+    dialogues: [
+      {
+        id: "d-05-1",
+        title: "La commande",
+        lines: [
+          { who: "A", pl: "Dzień dobry, co dla pani?", fr: "Bonjour, que désirez-vous ?" },
+          { who: "B", pl: "Poproszę zupę i chleb.", fr: "Une soupe et du pain, s'il vous plaît." },
+          { who: "A", pl: "A co do picia?", fr: "Et à boire ?" },
+          { who: "B", pl: "Poproszę wodę i herbatę.", fr: "De l'eau et un thé, s'il vous plaît.",
+            target: true, wordBank: ["Poproszę", "wodę", "i", "herbatę", "woda", "herbata"] }
+        ]
+      }
     ]
   },
 
@@ -618,6 +722,35 @@ export const POLISH_LESSONS = [
       { id: "s-06-4", pl: "Lubię czytać książki.", fr: "J'aime lire des livres.", grammarFocus: "g-06-1", clozeWord: "Lubię",
         wordBank: ["Lubię", "czytać", "książki", "czytam", "lubisz"] }
     ],
+    dialogues: [
+      {
+        id: "d-06-1",
+        title: "Rien à faire",
+        lines: [
+          { who: "A", pl: "Co robisz dzisiaj?", fr: "Qu'est-ce que tu fais aujourd'hui ?" },
+          { who: "B", pl: "Nic nie robię. A ty?", fr: "Je ne fais rien. Et toi ?" },
+          { who: "A", pl: "Czytam książkę i piję kawę. Też chcesz kawę?", fr: "Je lis un livre et je bois un café. Tu veux aussi un café ?" },
+          { who: "B", pl: "Nie, dziękuję, chcę spać.", fr: "Non merci, je veux dormir.",
+            target: true, wordBank: ["Nie", "dziękuję", "chcę", "spać", "śpię", "chce"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-06-1",
+        title: "Dzisiaj nie pracuję",
+        paragraphs: [
+          "Dzisiaj nie pracuję. Piję kawę i czytam książkę. Mój syn chce jeść, a moja córka chce spać.",
+          "Mój mąż pije herbatę i nic nie mówi. Pytam: „Co robisz?” On mówi: „Nic nie robię. Bardzo lubię nic nie robić!”"
+        ],
+        questions: [
+          { id: "rq-06-1-1", question: "Que veut la fille ?",
+            options: ["Dormir", "Manger", "Lire"], answer: "Dormir" },
+          { id: "rq-06-1-2", question: "Que fait le mari ?",
+            options: ["Rien, à part boire son thé", "Il lit un livre", "Il prépare le repas"], answer: "Rien, à part boire son thé" }
+        ]
+      }
+    ],
     productions: [
       { id: "p-06-1", prompt: "Traduis : « Nous parlons polonais. »",
         answers: ["Mówimy po polsku.", "My mówimy po polsku."],
@@ -683,6 +816,35 @@ export const POLISH_LESSONS = [
         wordBank: ["Mama", "jest", "w", "kuchni", "kuchnia", "jestem"] },
       { id: "s-07-4", pl: "Mieszkam w Polsce.", fr: "J'habite en Pologne.", grammarFocus: "g-07-1", clozeWord: "Polsce",
         wordBank: ["Mieszkam", "w", "Polsce", "Polska", "mieszka"] }
+    ],
+    dialogues: [
+      {
+        id: "d-07-1",
+        title: "Où êtes-vous ?",
+        lines: [
+          { who: "A", pl: "Halo, gdzie jesteś?", fr: "Allô, où es-tu ?" },
+          { who: "B", pl: "Jestem w domu, w kuchni.", fr: "Je suis à la maison, dans la cuisine." },
+          { who: "A", pl: "A gdzie jest tata?", fr: "Et où est papa ?" },
+          { who: "B", pl: "Tata jest w pracy.", fr: "Papa est au travail.",
+            target: true, wordBank: ["Tata", "jest", "w", "pracy", "praca", "pracę"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-07-1",
+        title: "Kot na stole",
+        paragraphs: [
+          "Mieszkamy w Krakowie. Nasz dom jest mały, ale kuchnia jest duża. W kuchni jest stół i cztery krzesła.",
+          "Mama jest w kuchni i pije kawę. Tata pracuje w pokoju. Kot śpi na stole. Mama mówi: „Tu nie wolno spać!” Ale kot nic nie rozumie."
+        ],
+        questions: [
+          { id: "rq-07-1-1", question: "Où travaille le père ?",
+            options: ["Dans une chambre", "Dans la cuisine", "À l'école"], answer: "Dans une chambre" },
+          { id: "rq-07-1-2", question: "Où dort le chat ?",
+            options: ["Sur la table", "Sur une chaise", "Dans la chambre"], answer: "Sur la table" }
+        ]
+      }
     ],
     productions: [
       { id: "p-07-1", prompt: "Traduis : « Le livre est sur la table. »",
@@ -755,6 +917,35 @@ export const POLISH_LESSONS = [
         wordBank: ["Jutro", "pracuję", "rano", "wczoraj", "pracuje"] },
       { id: "s-08-4", pl: "Teraz jest dziesiąta.", fr: "Il est dix heures maintenant.", grammarFocus: "g-08-2",
         wordBank: ["Teraz", "jest", "dziesiąta", "dziesięć", "jutro"] }
+    ],
+    dialogues: [
+      {
+        id: "d-08-1",
+        title: "Déjà si tard ?",
+        lines: [
+          { who: "A", pl: "Co robisz dzisiaj wieczorem?", fr: "Que fais-tu ce soir ?" },
+          { who: "B", pl: "Wieczorem czytam książkę. A ty?", fr: "Ce soir, je lis un livre. Et toi ?" },
+          { who: "A", pl: "Ja zaraz idę spać. Która godzina?", fr: "Moi, je vais tout de suite dormir. Quelle heure est-il ?" },
+          { who: "B", pl: "Teraz jest dziesiąta.", fr: "Maintenant, il est dix heures.",
+            target: true, wordBank: ["Teraz", "jest", "dziesiąta", "dziesięć", "są"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-08-1",
+        title: "Moja sobota",
+        paragraphs: [
+          "Dzisiaj jest sobota. Piję kawę i czytam. Teraz jest dziesiąta, a mój syn jeszcze śpi. W sobotę zawsze śpi bardzo długo!",
+          "Wieczorem idziemy na koncert. Jutro jest niedziela i nikt nie pracuje. Ale w poniedziałek muszę być w pracy już rano. Lubię sobotę i niedzielę. A poniedziałek? Nie, dziękuję!"
+        ],
+        questions: [
+          { id: "rq-08-1-1", question: "Que fait le fils à dix heures ?",
+            options: ["Il dort encore", "Il lit", "Il boit un café"], answer: "Il dort encore" },
+          { id: "rq-08-1-2", question: "Qu'est-ce qui est prévu ce soir ?",
+            options: ["Un concert", "Un film", "Du travail"], answer: "Un concert" }
+        ]
+      }
     ],
     productions: [
       { id: "p-08-1", prompt: "Traduis : « Demain, c'est dimanche. »",
@@ -829,6 +1020,36 @@ export const POLISH_LESSONS = [
       { id: "s-cal-4", pl: "Styczeń jest pierwszym miesiącem.", fr: "Janvier est le premier mois.", grammarFocus: "g-cal-1",
         wordBank: ["Styczeń", "jest", "pierwszym", "miesiącem", "pierwszy", "miesiąc"] }
     ],
+    dialogues: [
+      {
+        id: "d-11-1",
+        title: "Un café cette semaine ?",
+        lines: [
+          { who: "A", pl: "Kiedy masz urodziny?", fr: "C'est quand, ton anniversaire ?" },
+          { who: "B", pl: "W maju. A ty?", fr: "En mai. Et toi ?" },
+          { who: "A", pl: "W grudniu. A kiedy masz czas na kawę?", fr: "En décembre. Et quand as-tu le temps pour un café ?" },
+          { who: "B", pl: "Mam czas w środę.", fr: "J'ai le temps mercredi.",
+            target: true, wordBank: ["Mam", "czas", "w", "środę", "środa", "ma"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-11-1",
+        title: "Nasz rok",
+        paragraphs: [
+          "W styczniu i w lutym dużo pracuję. W maju mam urodziny, a moja żona ma urodziny w czerwcu.",
+          "W lipcu dzieci nie idą do szkoły. W sierpniu mamy wolny czas i jedziemy do Włoch. Pływamy, czytamy i dużo śpimy.",
+          "We wrześniu trzeba iść do pracy i do szkoły. Ja lubię wrzesień, ale dzieci wolą sierpień!"
+        ],
+        questions: [
+          { id: "rq-11-1-1", question: "Quand le narrateur fête-t-il son anniversaire ?",
+            options: ["En mai", "En juin", "En août"], answer: "En mai" },
+          { id: "rq-11-1-2", question: "Quel mois les enfants préfèrent-ils ?",
+            options: ["Août", "Juillet", "Septembre"], answer: "Août" }
+        ]
+      }
+    ],
     productions: [
       { id: "p-11-1", prompt: "Traduis : « Mon anniversaire est en juin. »",
         answers: ["Moje urodziny są w czerwcu.", "Mam urodziny w czerwcu.", "W czerwcu są moje urodziny.", "W czerwcu mam urodziny."],
@@ -893,6 +1114,36 @@ export const POLISH_LESSONS = [
         wordBank: ["Poproszę", "kilogram", "jabłek", "jabłka", "kilograma"] },
       { id: "s-09-4", pl: "Kupuję dużo mleka.", fr: "J'achète beaucoup de lait.", grammarFocus: "g-09-2", clozeWord: "mleka",
         wordBank: ["Kupuję", "dużo", "mleka", "mleko", "mały"] }
+    ],
+    dialogues: [
+      {
+        id: "d-09-1",
+        title: "Au magasin",
+        lines: [
+          { who: "A", pl: "Dzień dobry, czy jest chleb?", fr: "Bonjour, est-ce qu'il y a du pain ?" },
+          { who: "B", pl: "Nie, dzisiaj nie ma chleba.", fr: "Non, aujourd'hui il n'y a pas de pain." },
+          { who: "A", pl: "A mleko i ser?", fr: "Et du lait et du fromage ?" },
+          { who: "B", pl: "Jest mleko, ale nie ma sera.", fr: "Il y a du lait, mais il n'y a pas de fromage.",
+            target: true, wordBank: ["Jest", "mleko", "ale", "nie", "ma", "sera", "ser", "mleka"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-09-1",
+        title: "W sklepie",
+        paragraphs: [
+          "Idę do sklepu, bo w domu nie ma chleba i mleka. W sklepie jest dużo jabłek. Kilogram kosztuje pięć złotych.",
+          "Kupuję kilogram jabłek, chleb i ser. Pytam: „Czy jest mleko?” Pani mówi: „Dzisiaj nie ma mleka.”",
+          "W domu moja żona pyta: „A gdzie jest cukier?” Nie mam cukru! Muszę iść do sklepu jeszcze raz."
+        ],
+        questions: [
+          { id: "rq-09-1-1", question: "Qu'est-ce que le magasin n'a pas aujourd'hui ?",
+            options: ["Du lait", "Du pain", "Du fromage"], answer: "Du lait" },
+          { id: "rq-09-1-2", question: "Pourquoi doit-il retourner au magasin ?",
+            options: ["Il n'a pas acheté de sucre", "Il n'a pas acheté de pommes", "Il n'a plus d'argent"], answer: "Il n'a pas acheté de sucre" }
+        ]
+      }
     ],
     productions: [
       { id: "p-09-1", prompt: "Traduis : « Je n'ai pas le temps. »",
@@ -965,6 +1216,36 @@ export const POLISH_LESSONS = [
         wordBank: ["Może", "pojedziemy", "razem", "jedziemy", "pojadę"] },
       { id: "s-10-4", pl: "Będę pić mniej kawy.", fr: "Je boirai moins de café.", grammarFocus: "g-10-1", clozeWord: "Będę",
         wordBank: ["Będę", "pić", "mniej", "kawy", "kawę", "piję"] }
+    ],
+    dialogues: [
+      {
+        id: "d-10-1",
+        title: "Qui s'en occupe ?",
+        lines: [
+          { who: "A", pl: "Co będziesz robić jutro?", fr: "Que feras-tu demain ?" },
+          { who: "B", pl: "Będę pracować w domu.", fr: "Je travaillerai à la maison." },
+          { who: "A", pl: "Nie mamy chleba. Kto kupi chleb?", fr: "Nous n'avons pas de pain. Qui achètera du pain ?" },
+          { who: "B", pl: "Ja kupię chleb jutro rano.", fr: "Moi, j'achèterai du pain demain matin.",
+            target: true, wordBank: ["Ja", "kupię", "chleb", "jutro", "rano", "będę", "kupić"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-10-1",
+        title: "Plan na wakacje",
+        paragraphs: [
+          "Za tydzień mamy wakacje. Pojedziemy do Polski! Mój mąż kupi bilety, a ja zrobię plan.",
+          "Rano będziemy pić kawę i czytać. Dzieci będą pływać. Wieczorem będziemy razem gotować.",
+          "Mój mąż mówi: „Ja będę tylko spać!” Mówię: „Nie! Ty będziesz mówić po polsku w sklepie, bo tylko ty umiesz.”"
+        ],
+        questions: [
+          { id: "rq-10-1-1", question: "Qui achètera les billets ?",
+            options: ["Le mari", "La narratrice", "Les enfants"], answer: "Le mari" },
+          { id: "rq-10-1-2", question: "Pourquoi le mari devra-t-il parler polonais ?",
+            options: ["Il est le seul à savoir le faire", "Il travaille dans un magasin", "Il veut apprendre avec les enfants"], answer: "Il est le seul à savoir le faire" }
+        ]
+      }
     ],
     productions: [
       { id: "p-10-1", prompt: "Traduis : « Demain, je lirai un livre. » (action en cours)",
@@ -1043,6 +1324,36 @@ export const POLISH_LESSONS = [
       { id: "s-12-4", pl: "Jaki to kolor?", fr: "C'est quelle couleur ?", grammarFocus: "g-12-2", clozeWord: "Jaki",
         wordBank: ["Jaki", "to", "kolor", "jaka", "jakie"] }
     ],
+    dialogues: [
+      {
+        id: "d-12-1",
+        title: "Quelle voiture ?",
+        lines: [
+          { who: "A", pl: "Jaki samochód ma twój brat?", fr: "Quelle voiture a ton frère ?" },
+          { who: "B", pl: "Brat ma czerwony samochód.", fr: "Mon frère a une voiture rouge." },
+          { who: "A", pl: "A twoja siostra?", fr: "Et ta sœur ?" },
+          { who: "B", pl: "Siostra ma biały samochód.", fr: "Ma sœur a une voiture blanche.",
+            target: true, wordBank: ["Siostra", "ma", "biały", "samochód", "biała", "białe"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-12-1",
+        title: "Stary dom",
+        paragraphs: [
+          "Mój dom jest stary, ale ładny. Kuchnia jest żółta, a pokój dzieci jest niebieski. Stół w kuchni jest nowy i bardzo duży.",
+          "Mamy też kota. Kot jest czarny, ale jego łapy są białe.",
+          "Nasz samochód jest zielony i bardzo stary. Mój mąż chce kupić nowy, ale ja nie chcę. Lubię stary dom i stary samochód!"
+        ],
+        questions: [
+          { id: "rq-12-1-1", question: "De quelle couleur est la chambre des enfants ?",
+            options: ["Bleue", "Jaune", "Verte"], answer: "Bleue" },
+          { id: "rq-12-1-2", question: "Que veut acheter le mari ?",
+            options: ["Une nouvelle voiture", "Une nouvelle table", "Une nouvelle maison"], answer: "Une nouvelle voiture" }
+        ]
+      }
+    ],
     productions: [
       { id: "p-12-1", prompt: "Traduis : « La maison est grande. »",
         answers: ["Dom jest duży.", "Ten dom jest duży."],
@@ -1115,6 +1426,38 @@ export const POLISH_LESSONS = [
         wordBank: ["Rok", "temu", "byłem", "w", "Polsce", "była", "Polska"] },
       { id: "s-13-4", pl: "Potem byliśmy w domu.", fr: "Ensuite nous étions à la maison. (au moins un homme dans le groupe)", grammarFocus: "g-13-2",
         wordBank: ["Potem", "byliśmy", "w", "domu", "byłyśmy", "dom"] }
+    ],
+    dialogues: [
+      {
+        id: "d-13-1",
+        title: "Hier",
+        lines: [
+          { who: "A", pl: "Gdzie byłeś wczoraj?", fr: "Où étais-tu hier ?" },
+          { who: "B", pl: "Byłem w domu. A ty?", fr: "J'étais à la maison. Et toi ?" },
+          { who: "A", pl: "Ja byłam w kinie. A twoja żona?", fr: "Moi, j'étais au cinéma. Et ta femme ?" },
+          { who: "B", pl: "Moja żona była w Krakowie.", fr: "Ma femme était à Cracovie.",
+            target: true, wordBank: ["Moja", "żona", "była", "w", "Krakowie", "był", "byłam"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-13-1",
+        title: "Tydzień w Krakowie",
+        paragraphs: [
+          "Rok temu byliśmy tydzień w Krakowie. Pogoda była ładna, a mój mąż był bardzo zadowolony. Rano piliśmy kawę, a potem dużo chodziliśmy.",
+          "Jednego dnia była wycieczka na wieś. Mój syn karmił konie, a córka rozmawiała po polsku. Ja byłam szczęśliwa, bo wszyscy byli bardzo mili.",
+          "Potem byliśmy zmęczeni i spaliśmy dziesięć godzin. Teraz jesteśmy w domu, a dzieci pytają codziennie: „Kiedy znowu jedziemy do Polski?”"
+        ],
+        questions: [
+          { id: "rq-13-1-1", question: "Quand étaient-ils à Cracovie ?",
+            options: ["Il y a un an", "La semaine dernière", "Il y a un mois"], answer: "Il y a un an" },
+          { id: "rq-13-1-2", question: "Qui a nourri les chevaux ?",
+            options: ["Le fils", "La fille", "Le mari"], answer: "Le fils" },
+          { id: "rq-13-1-3", question: "Combien de temps sont-ils restés à Cracovie ?",
+            options: ["Une semaine", "Dix jours", "Un week-end"], answer: "Une semaine" }
+        ]
+      }
     ],
     productions: [
       { id: "p-13-1", prompt: "Traduis (une femme parle) : « Hier j'étais à la maison. »",
@@ -1190,6 +1533,38 @@ export const POLISH_LESSONS = [
       { id: "s-14-4", pl: "Muszę się spieszyć.", fr: "Je dois me dépêcher.", grammarFocus: "g-14-2",
         wordBank: ["Muszę", "się", "spieszyć", "mogę", "spieszę"] }
     ],
+    dialogues: [
+      {
+        id: "d-14-1",
+        title: "Le matin",
+        lines: [
+          { who: "A", pl: "O której wstajesz?", fr: "À quelle heure te lèves-tu ?" },
+          { who: "B", pl: "Wstaję o szóstej. A ty?", fr: "Je me lève à six heures. Et toi ?" },
+          { who: "A", pl: "Ja o siódmej. Długo się ubierasz?", fr: "Moi à sept heures. Tu mets longtemps à t'habiller ?" },
+          { who: "B", pl: "Nie, ubieram się bardzo szybko.", fr: "Non, je m'habille très vite.",
+            target: true, wordBank: ["Nie", "ubieram", "się", "bardzo", "szybko", "ubiera", "szybki"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-14-1",
+        title: "Rano w naszym domu",
+        paragraphs: [
+          "Budzę się o szóstej, ale wstaję o wpół do siódmej. Myję się szybko i budzę dzieci. Mój syn ubiera się sam, ale nigdy się nie spieszy.",
+          "W łazience jest mój mąż. Goli się i śpiewa. Córka czeka i się denerwuje: „Tata zawsze goli się tak długo!”",
+          "O ósmej wszyscy się spieszą i nikt nie ma czasu na kawę. Wieczorem kładziemy się o dziesiątej i zawsze mówimy: „Jutro wstaniemy bardzo wcześnie!” Ale rano wszyscy znowu śpią."
+        ],
+        questions: [
+          { id: "rq-14-1-1", question: "À quelle heure la mère se lève-t-elle ?",
+            options: ["À six heures et demie", "À six heures", "À huit heures"], answer: "À six heures et demie" },
+          { id: "rq-14-1-2", question: "Pourquoi la fille s'énerve-t-elle ?",
+            options: ["Son père occupe la salle de bains", "Son frère est trop lent", "Il n'y a plus de café"], answer: "Son père occupe la salle de bains" },
+          { id: "rq-14-1-3", question: "Que promet la famille chaque soir ?",
+            options: ["De se lever tôt", "De se coucher plus tôt", "De boire moins de café"], answer: "De se lever tôt" }
+        ]
+      }
+    ],
     productions: [
       { id: "p-14-1", prompt: "Traduis : « Je me lave à six heures. »",
         answers: ["Myję się o szóstej.", "Ja myję się o szóstej.", "O szóstej się myję.", "O szóstej myję się."],
@@ -1255,6 +1630,38 @@ export const POLISH_LESSONS = [
         wordBank: ["Idę", "do", "lekarza", "lekarz", "lekarzem"] },
       { id: "s-15-4", pl: "Gdzie jest apteka?", fr: "Où est la pharmacie ?", grammarFocus: "g-15-2",
         wordBank: ["Gdzie", "jest", "apteka", "aptekę", "są"] }
+    ],
+    dialogues: [
+      {
+        id: "d-15-1",
+        title: "Chez le médecin",
+        lines: [
+          { who: "A", pl: "Dzień dobry, co pana boli?", fr: "Bonjour, où avez-vous mal ?" },
+          { who: "B", pl: "Boli mnie głowa i gardło.", fr: "J'ai mal à la tête et à la gorge." },
+          { who: "A", pl: "A nogi?", fr: "Et les jambes ?" },
+          { who: "B", pl: "Tak, nogi też mnie bolą.", fr: "Oui, j'ai aussi mal aux jambes.",
+            target: true, wordBank: ["Tak", "nogi", "też", "mnie", "bolą", "boli", "noga"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-15-1",
+        title: "Trzy dni w domu",
+        paragraphs: [
+          "Dzisiaj nie idę do pracy, bo jestem chory. Boli mnie głowa i gardło, bolą mnie też nogi. Rano byłem u lekarza. Lekarz był bardzo miły. Powiedział: „Musi pan odpoczywać trzy dni i pić dużo wody.”",
+          "Moja żona była w aptece i kupiła lek. Dzieci zrobiły herbatę i zupę.",
+          "Czytam, śpię i jem zupę w łóżku. Teraz nic mnie już nie boli, ale nikt tego nie wie. Dlaczego nic nie mówię? Bo bardzo lubię tak odpoczywać!"
+        ],
+        questions: [
+          { id: "rq-15-1-1", question: "Qu'a conseillé le médecin ?",
+            options: ["Trois jours de repos", "De manger de la soupe", "De retourner au travail"], answer: "Trois jours de repos" },
+          { id: "rq-15-1-2", question: "Qui est allé à la pharmacie ?",
+            options: ["Sa femme", "Ses enfants", "Lui-même"], answer: "Sa femme" },
+          { id: "rq-15-1-3", question: "Pourquoi ne dit-il pas qu'il va mieux ?",
+            options: ["Il aime bien se reposer ainsi", "Il a encore mal à la gorge", "Il a peur du médecin"], answer: "Il aime bien se reposer ainsi" }
+        ]
+      }
     ],
     productions: [
       { id: "p-15-1", prompt: "Traduis : « J'ai mal au ventre. »",
@@ -1330,6 +1737,38 @@ export const POLISH_LESSONS = [
       { id: "s-16-4", pl: "Przystanek jest blisko.", fr: "L'arrêt est près.", grammarFocus: "g-16-2", clozeWord: "blisko",
         wordBank: ["Przystanek", "jest", "blisko", "daleka", "są"] }
     ],
+    dialogues: [
+      {
+        id: "d-16-1",
+        title: "Où vas-tu ?",
+        lines: [
+          { who: "A", pl: "Dokąd idziesz?", fr: "Où vas-tu ?" },
+          { who: "B", pl: "Idę na dworzec. Mam pociąg o piątej.", fr: "Je vais à la gare. J'ai un train à cinq heures." },
+          { who: "A", pl: "A dokąd jedziesz?", fr: "Et où vas-tu en train ?" },
+          { who: "B", pl: "Jadę do Krakowa na koncert.", fr: "Je vais à Cracovie pour un concert.",
+            target: true, wordBank: ["Jadę", "do", "Krakowa", "na", "koncert", "Kraków", "koncercie"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-16-1",
+        title: "Gdzie jest dworzec?",
+        paragraphs: [
+          "Anna jest pierwszy raz w Krakowie. Idzie na dworzec, bo o czwartej jedzie do Warszawy. Pyta: „Przepraszam, gdzie jest dworzec?” Starszy pan mówi: „To blisko. Proszę iść prosto, a potem skręcić w prawo.”",
+          "Anna idzie prosto i skręca w lewo. Widzi park i szkołę, ale dworca nie ma. Pyta jeszcze raz. Młoda kobieta mówi: „Dworzec? To teraz daleko! Trzeba wziąć autobus.”",
+          "Anna czeka na przystanku i myśli: „Mam mapę w telefonie. Dlaczego nigdy nie patrzę na mapę?”"
+        ],
+        questions: [
+          { id: "rq-16-1-1", question: "Où Anna va-t-elle à quatre heures ?",
+            options: ["À Varsovie", "À Cracovie", "Au parc"], answer: "À Varsovie" },
+          { id: "rq-16-1-2", question: "Quelle erreur Anna a-t-elle faite ?",
+            options: ["Elle a tourné à gauche", "Elle a pris le mauvais bus", "Elle est allée tout droit"], answer: "Elle a tourné à gauche" },
+          { id: "rq-16-1-3", question: "Comment va-t-elle finalement à la gare ?",
+            options: ["En bus", "À pied", "En taxi"], answer: "En bus" }
+        ]
+      }
+    ],
     productions: [
       { id: "p-16-1", prompt: "Traduis : « Je vais à la gare à pied tous les jours. »",
         answers: ["Codziennie chodzę na dworzec.", "Chodzę codziennie na dworzec.", "Chodzę na dworzec codziennie.", "Codziennie chodzę na dworzec pieszo.", "Codziennie chodzę pieszo na dworzec."],
@@ -1393,6 +1832,38 @@ export const POLISH_LESSONS = [
         wordBank: ["Jestem", "nauczycielem", "nauczyciel", "nauczyciela"] },
       { id: "s-17-4", pl: "Idę z kolegą.", fr: "Je vais avec un copain.", grammarFocus: "g-17-2",
         wordBank: ["Idę", "z", "kolegą", "kolega", "kolegę"] }
+    ],
+    dialogues: [
+      {
+        id: "d-17-1",
+        title: "Comment y vas-tu ?",
+        lines: [
+          { who: "A", pl: "Jedziesz do pracy samochodem?", fr: "Tu vas au travail en voiture ?" },
+          { who: "B", pl: "Nie, jadę autobusem. A ty?", fr: "Non, j'y vais en bus. Et toi ?" },
+          { who: "A", pl: "Ja jadę rowerem. A twój brat?", fr: "Moi, j'y vais à vélo. Et ton frère ?" },
+          { who: "B", pl: "Brat jedzie pociągiem z kolegą.", fr: "Mon frère y va en train avec un copain.",
+            target: true, wordBank: ["Brat", "jedzie", "pociągiem", "z", "kolegą", "pociąg", "kolega"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-17-1",
+        title: "Rowerem czy samochodem?",
+        paragraphs: [
+          "Jestem nauczycielką i jeżdżę do szkoły rowerem. To tylko dziesięć minut. Mój mąż jest inżynierem i pracuje daleko od domu. Jeździ pociągiem, bo w pociągu może czytać. Nasz syn chodzi do szkoły z kolegą, a córka jeździ autobusem z koleżanką.",
+          "Ale wczoraj syn wziął mój rower i musiałam jechać do pracy samochodem. Na ulicy było bardzo dużo samochodów i jechałam aż czterdzieści minut! Byłam bardzo zła.",
+          "Kiedy wreszcie byłam w szkole, dzieci już czekały i pytały: „Dlaczego pani jest tak późno?” Dzisiaj znowu jadę rowerem. A syn? Syn idzie do szkoły pieszo, jak zawsze."
+        ],
+        questions: [
+          { id: "rq-17-1-1", question: "Pourquoi le mari prend-il le train ?",
+            options: ["Il peut y lire", "Il n'a pas de voiture", "Il travaille tout près"], answer: "Il peut y lire" },
+          { id: "rq-17-1-2", question: "Comment la narratrice est-elle allée à l'école hier ?",
+            options: ["En voiture", "À vélo", "En bus"], answer: "En voiture" },
+          { id: "rq-17-1-3", question: "Quelle a été la conséquence ?",
+            options: ["Elle est arrivée en retard", "Elle a manqué son train", "Elle a perdu son vélo"], answer: "Elle est arrivée en retard" }
+        ]
+      }
     ],
     productions: [
       { id: "p-17-1", prompt: "Traduis : « Je vais au travail à vélo. »",
@@ -1463,6 +1934,38 @@ export const POLISH_LESSONS = [
         wordBank: ["Daję", "prezent", "mamie", "mama", "mamę"] },
       { id: "s-18-4", pl: "Pomagam koledze.", fr: "J'aide un copain.", grammarFocus: "g-18-2", clozeWord: "koledze",
         wordBank: ["Pomagam", "koledze", "kolega", "kolegę"] }
+    ],
+    dialogues: [
+      {
+        id: "d-18-1",
+        title: "Les cadeaux",
+        lines: [
+          { who: "A", pl: "Masz już prezenty na święta?", fr: "Tu as déjà les cadeaux pour les fêtes ?" },
+          { who: "B", pl: "Tak, daję siostrze książkę.", fr: "Oui, je donne un livre à ma sœur." },
+          { who: "A", pl: "A co dajesz bratu?", fr: "Et que donnes-tu à ton frère ?" },
+          { who: "B", pl: "Daję bratu nowy sweter.", fr: "Je donne un nouveau pull à mon frère.",
+            target: true, wordBank: ["Daję", "bratu", "nowy", "sweter", "brata", "nowego"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-18-1",
+        title: "Zupa Marka",
+        paragraphs: [
+          "W sobotę Marek idzie na targ, bo chce zrobić dobry obiad. Kupuje świeże warzywa: pomidory, marchewkę i cebulę. Pan na targu daje Markowi jabłko i pyta: „Smakuje panu?” Marek mówi: „Bardzo mi smakuje! Poproszę dwa kilogramy.”",
+          "W domu Marek gotuje zupę. Syn pomaga tacie i kroi marchewkę, a córka daje psu mięso. Żona wraca z pracy i mówi: „Jak tu ładnie! Podoba mi się ten obiad.”",
+          "Zupa smakuje żonie i córce, ale synowi nie smakuje. „Nie lubię marchewki”, mówi syn. „To dlaczego kroiłeś marchewkę?”, pyta Marek. „Bo lubię ci pomagać!”"
+        ],
+        questions: [
+          { id: "rq-18-1-1", question: "Que lui donne le vendeur du marché ?",
+            options: ["Une pomme", "Une tomate", "Une carotte"], answer: "Une pomme" },
+          { id: "rq-18-1-2", question: "Comment le fils aide-t-il son père ?",
+            options: ["Il coupe les carottes", "Il nourrit le chien", "Il va au marché"], answer: "Il coupe les carottes" },
+          { id: "rq-18-1-3", question: "Pourquoi le fils n'aime-t-il pas la soupe ?",
+            options: ["Il n'aime pas les carottes", "Elle est trop chaude", "Il n'y a pas de viande"], answer: "Il n'aime pas les carottes" }
+        ]
+      }
     ],
     productions: [
       { id: "p-18-1", prompt: "Traduis : « Cette robe me plaît. »",
@@ -1536,6 +2039,39 @@ export const POLISH_LESSONS = [
       { id: "s-19-4", pl: "Pociąg jest szybszy niż autobus.", fr: "Le train est plus rapide que le bus.", grammarFocus: "g-19-1",
         wordBank: ["Pociąg", "jest", "szybszy", "niż", "autobus", "szybki", "szybsza"] }
     ],
+    dialogues: [
+      {
+        id: "d-19-1",
+        title: "Quel hôtel ?",
+        lines: [
+          { who: "A", pl: "Który hotel jest lepszy?", fr: "Quel hôtel est le meilleur ?" },
+          { who: "B", pl: "Hotel Polski. Ma większe pokoje.", fr: "L'hôtel Polski. Il a de plus grandes chambres." },
+          { who: "A", pl: "Czy jest droższy niż ten?", fr: "Est-il plus cher que celui-ci ?" },
+          { who: "B", pl: "Nie, jest tańszy niż ten.", fr: "Non, il est moins cher que celui-ci.",
+            target: true, wordBank: ["Nie", "jest", "tańszy", "niż", "ten", "tani", "najtańszy"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-19-1",
+        title: "Trzy hotele",
+        questionLang: "pl",
+        paragraphs: [
+          "Szukamy hotelu w Warszawie. Są trzy. Hotel Centrum jest największy i najlepszy, ale też najdroższy. Jedna noc kosztuje siedemset złotych! Hotel Park jest mniejszy i tańszy, ale trochę daleko od centrum. Najtańszy jest Hotel Mini. Ma bardzo małe pokoje i jest blisko dworca.",
+          "Mój mąż woli Hotel Mini, bo jest najtańszy. Ja wolę Hotel Park, bo jest spokojniejszy. Syn woli Hotel Centrum, bo tam jest najlepsze śniadanie.",
+          "W końcu mąż dzwoni do siostry. Jej mieszkanie w Warszawie nie jest większe niż pokój w hotelu, ale jest w centrum i nic nie kosztuje. To najlepszy plan!"
+        ],
+        questions: [
+          { id: "rq-19-1-1", question: "Który hotel jest najdroższy?",
+            options: ["Hotel Centrum", "Hotel Park", "Hotel Mini"], answer: "Hotel Centrum" },
+          { id: "rq-19-1-2", question: "Dlaczego żona woli Hotel Park?",
+            options: ["Bo jest spokojniejszy", "Bo jest najtańszy", "Bo jest blisko dworca"], answer: "Bo jest spokojniejszy" },
+          { id: "rq-19-1-3", question: "Gdzie będą spać?",
+            options: ["U siostry męża", "W Hotelu Park", "W Hotelu Mini"], answer: "U siostry męża" }
+        ]
+      }
+    ],
     productions: [
       { id: "p-19-1", prompt: "Traduis : « Le train est plus cher que le bus. »",
         answers: ["Pociąg jest droższy niż autobus.", "Pociąg jest droższy od autobusu."],
@@ -1601,6 +2137,42 @@ export const POLISH_LESSONS = [
         wordBank: ["Latem", "jest", "gorąco", "lato", "gorący"] },
       { id: "s-20-4", pl: "Zimą pada śnieg.", fr: "En hiver il neige.", grammarFocus: "g-20-2", clozeWord: "Zimą",
         wordBank: ["Zimą", "pada", "śnieg", "zima", "śniegu"] }
+    ],
+    dialogues: [
+      {
+        id: "d-20-1",
+        title: "Le temps chez vous",
+        lines: [
+          { who: "A", pl: "Jaka jest dzisiaj pogoda?", fr: "Quel temps fait-il aujourd'hui ?" },
+          { who: "B", pl: "Pada deszcz i jest zimno.", fr: "Il pleut et il fait froid." },
+          { who: "A", pl: "A jaka jest pogoda latem?", fr: "Et quel temps fait-il en été ?" },
+          { who: "B", pl: "Latem zawsze jest ciepło.", fr: "En été, il fait toujours chaud.",
+            target: true, wordBank: ["Latem", "zawsze", "jest", "ciepło", "lato", "ciepły"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-20-1",
+        title: "Cztery pory roku",
+        questionLang: "pl",
+        paragraphs: [
+          "Wiosną w Polsce jest ciepło, ale często pada deszcz. Trzeba zawsze mieć parasol. Latem jest gorąco i ludzie jadą nad morze i w góry.",
+          "Jesienią jest zimniej i często jest silny wiatr. W parku drzewa są żółte i czerwone. Moja żona najbardziej lubi jesień: długi spacer, a potem gorąca herbata w domu.",
+          "Zimą pada śnieg i jest bardzo zimno. Dzieci są wtedy bardzo szczęśliwe, ale ja nie. Rok temu w styczniu było minus piętnaście stopni! Mój samochód nie chciał jechać i musiałem iść do pracy pieszo.",
+          "A dzisiaj? Dzisiaj mamy kwiecień. Rano było słońce, o dziesiątej padał deszcz, a teraz pada śnieg! W kwietniu mamy w Polsce trochę zimy i trochę lata. Dlatego zawsze mam parasol, ciepłą czapkę i okulary."
+        ],
+        questions: [
+          { id: "rq-20-1-1", question: "Co trzeba mieć wiosną?",
+            options: ["Parasol", "Ciepłą czapkę", "Nowe buty"], answer: "Parasol" },
+          { id: "rq-20-1-2", question: "Kiedy żona najbardziej lubi chodzić na spacer?",
+            options: ["Jesienią", "Zimą", "Latem"], answer: "Jesienią" },
+          { id: "rq-20-1-3", question: "Dlaczego w styczniu on szedł do pracy pieszo?",
+            options: ["Bo samochód nie chciał jechać", "Bo była ładna pogoda", "Bo nie było autobusu"], answer: "Bo samochód nie chciał jechać" },
+          { id: "rq-20-1-4", question: "Jaka jest dzisiaj pogoda?",
+            options: ["Raz słońce, raz deszcz, raz śnieg", "Cały dzień pada deszcz", "Jest bardzo gorąco"], answer: "Raz słońce, raz deszcz, raz śnieg" }
+        ]
+      }
     ],
     productions: [
       { id: "p-20-1", prompt: "Traduis : « Il fait chaud aujourd'hui. » (doux, agréable)",
@@ -1669,6 +2241,41 @@ export const POLISH_LESSONS = [
         wordBank: ["Czy", "mógłbyś", "mi", "pomóc", "mnie", "możesz"] },
       { id: "s-21-4", pl: "Wolałbym jechać pociągiem.", fr: "Je préférerais aller en train. (un homme parle)", grammarFocus: "g-21-2", clozeWord: "Wolałbym",
         wordBank: ["Wolałbym", "jechać", "pociągiem", "pociąg", "jadę"] }
+    ],
+    dialogues: [
+      {
+        id: "d-21-1",
+        title: "Au guichet",
+        lines: [
+          { who: "A", pl: "Dzień dobry, w czym mogę pomóc?", fr: "Bonjour, en quoi puis-je vous aider ?" },
+          { who: "B", pl: "Dzień dobry. Chciałabym kupić bilet.", fr: "Bonjour. Je voudrais acheter un billet. (une femme parle)" },
+          { who: "A", pl: "Na pociąg czy na autobus?", fr: "Pour le train ou pour le bus ?" },
+          { who: "B", pl: "Wolałabym jechać pociągiem.", fr: "Je préférerais y aller en train. (une femme parle)",
+            target: true, wordBank: ["Wolałabym", "jechać", "pociągiem", "Wolałbym", "pociąg"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-21-1",
+        title: "Ważne zebranie",
+        questionLang: "pl",
+        paragraphs: [
+          "Pani Anna pracuje w biurze. Dzisiaj o dziesiątej jest ważne zebranie, bo szef chce rozmawiać o nowym projekcie. Rano szef napisał do niej e-mail: „Czy mogłaby pani zrobić kawę i zarezerwować stolik na obiad?” Anna odpowiedziała: „Tak, ale czy mógłby pan otworzyć duży pokój? Nie mam klucza.”",
+          "O dziesiątej wszyscy są w pokoju, ale komputer nie działa. Szef się denerwuje. „Czy ktoś mógłby nam pomóc?”, pyta. Anna mówi: „Mogłabym zadzwonić do Tomka. On dużo wie o komputerach.”",
+          "Po kwadransie przychodzi Tomek. Długo patrzy na komputer i pyta: „Czy mógłbym coś powiedzieć? Ten komputer jest dobry. Tylko nikt go nie włączył!” Szef jest cały czerwony. Długo nic nie mówi, a potem mówi cicho: „Dziękuję. Pani Anno, teraz chciałbym kawę.”"
+        ],
+        questions: [
+          { id: "rq-21-1-1", question: "O co szef prosi Annę rano?",
+            options: ["O kawę i stolik na obiad", "O klucz do pokoju", "O nowy komputer"], answer: "O kawę i stolik na obiad" },
+          { id: "rq-21-1-2", question: "Dlaczego Anna nie może otworzyć pokoju?",
+            options: ["Bo nie ma klucza", "Bo nie ma czasu", "Bo nie zna szefa"], answer: "Bo nie ma klucza" },
+          { id: "rq-21-1-3", question: "Do kogo dzwoni Anna?",
+            options: ["Do Tomka", "Do szefa", "Do hotelu"], answer: "Do Tomka" },
+          { id: "rq-21-1-4", question: "Dlaczego komputer nie działał?",
+            options: ["Bo nikt go nie włączył", "Bo był za stary", "Bo Tomek go wziął"], answer: "Bo nikt go nie włączył" }
+        ]
+      }
     ],
     productions: [
       { id: "p-21-1", prompt: "Traduis (une femme parle) : « Je voudrais acheter un billet. »",
@@ -1837,6 +2444,23 @@ export const POLISH_LESSONS = [
         ]
       }
     ],
+    readings: [
+      {
+        id: "r-25-1",
+        title: "Kasia musi pracować",
+        paragraphs: [
+          "Kasia musi dzisiaj pracować, ale chce spać. Musi też kupić chleb i kawę.",
+          "Jej brat chce pomóc. Mówi: „Ja mogę iść do sklepu, a ty możesz odpocząć.”",
+          "Kasia mówi: „Dziękuję! Ale trzeba kupić chleb, a nie tylko pierogi!”"
+        ],
+        questions: [
+          { id: "rq-25-1-1", question: "Que propose le frère de Kasia ?",
+            options: ["D'aller au magasin", "De travailler à sa place", "De faire du café"], answer: "D'aller au magasin" },
+          { id: "rq-25-1-2", question: "Que lui rappelle Kasia ?",
+            options: ["Il faut acheter du pain", "Il est interdit de manger des pierogi", "Il faut payer par carte"], answer: "Il faut acheter du pain" }
+        ]
+      }
+    ],
     productions: [
       { id: "p-25-1", prompt: "Traduis : « Je dois travailler. »",
         answers: ["Muszę pracować.", "Ja muszę pracować."],
@@ -1917,6 +2541,22 @@ export const POLISH_LESSONS = [
           { who: "A", pl: "A uprawiasz jakiś sport?", fr: "Et tu fais un sport ?" },
           { who: "B", pl: "Biegam w każdą sobotę.", fr: "Je cours tous les samedis.",
             target: true, wordBank: ["Biegam", "w", "każdą", "sobotę", "niedzielę"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-26-1",
+        title: "Muzyka czy sport?",
+        paragraphs: [
+          "Lubię muzykę. W czasie wolnym gram na gitarze i tańczę. Mój brat woli sport. Gra w piłkę nożną, biega i pływa.",
+          "W sobotę gram koncert. Mój brat też tam jest. Nie lubi tańczyć, ale lubi słuchać, jak gram."
+        ],
+        questions: [
+          { id: "rq-26-1-1", question: "Que préfère le frère ?",
+            options: ["Le sport", "La danse", "La guitare"], answer: "Le sport" },
+          { id: "rq-26-1-2", question: "Que se passe-t-il samedi ?",
+            options: ["Un concert", "Un match de football", "Un film"], answer: "Un concert" }
         ]
       }
     ],
@@ -2003,6 +2643,23 @@ export const POLISH_LESSONS = [
         ]
       }
     ],
+    readings: [
+      {
+        id: "r-27-1",
+        title: "Pociąg do Krakowa",
+        paragraphs: [
+          "Marta ma pociąg o wpół do dziewiątej. Teraz jest ósma. Marta pije kawę i mówi: „Mam dużo czasu.”",
+          "Jest już kwadrans po ósmej, a Marta jeszcze jest w domu. Jej mąż mówi: „Za piętnaście minut masz pociąg! Musisz się spieszyć!”",
+          "Marta idzie bardzo szybko. O wpół do dziewiątej już czeka na pociąg. A pociąg? Dzisiaj nie jest punktualny!"
+        ],
+        questions: [
+          { id: "rq-27-1-1", question: "À quelle heure est le train ?",
+            options: ["À huit heures et demie", "À neuf heures et demie", "À huit heures et quart"], answer: "À huit heures et demie" },
+          { id: "rq-27-1-2", question: "Qui est en retard, à la fin ?",
+            options: ["Le train", "Marta", "Son mari"], answer: "Le train" }
+        ]
+      }
+    ],
     productions: [
       { id: "p-27-1", prompt: "Traduis : « Il est onze heures. »",
         answers: ["Jest jedenasta.", "Jest godzina jedenasta.", "Jest jedenasta godzina."],
@@ -2077,6 +2734,23 @@ export const POLISH_LESSONS = [
           { who: "A", pl: "A kiedy masz urodziny?", fr: "Et quand est ton anniversaire ?" },
           { who: "B", pl: "Moje urodziny są drugiego maja.", fr: "Mon anniversaire est le 2 mai.",
             target: true, wordBank: ["Moje", "urodziny", "są", "drugiego", "maja", "drugi"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-28-1",
+        title: "Pierwszy dzień szkoły",
+        paragraphs: [
+          "Dzisiaj jest pierwszy września. Zosia ma siedem lat i idzie do szkoły pierwszy raz. Jej klasa jest na drugim piętrze.",
+          "Jej brat Kuba ma dziesięć lat. To jest już jego czwarty rok w szkole. Jego klasa jest na trzecim piętrze.",
+          "Zosia pyta: „A kiedy jest ostatni dzień szkoły?” Mama mówi: „Dwudziestego piątego czerwca.” Zosia mówi: „To bardzo długo!”"
+        ],
+        questions: [
+          { id: "rq-28-1-1", question: "À quel étage est la classe de Zosia ?",
+            options: ["Au deuxième", "Au premier", "Au troisième"], answer: "Au deuxième" },
+          { id: "rq-28-1-2", question: "Quand l'école se termine-t-elle ?",
+            options: ["Le 25 juin", "Le 1er septembre", "Le 25 juillet"], answer: "Le 25 juin" }
         ]
       }
     ],
@@ -2165,6 +2839,23 @@ export const POLISH_LESSONS = [
         ]
       }
     ],
+    readings: [
+      {
+        id: "r-29-1",
+        title: "Obiad dla rodziny",
+        paragraphs: [
+          "W niedzielę babcia gotuje obiad dla rodziny. Na obiad jest zupa pomidorowa i mięso. Babcia potrzebuje pomidorów, cebuli i masła.",
+          "Dziadek kroi cebulę i płacze. Mama piecze ciasto dla dzieci. Dzieci nie lubią cebuli, ale bardzo lubią ciasto.",
+          "Pies czeka w kuchni. On też lubi mięso, ale nikt nie gotuje obiadu dla psa!"
+        ],
+        questions: [
+          { id: "rq-29-1-1", question: "Qui fait le gâteau ?",
+            options: ["La mère", "La grand-mère", "Le grand-père"], answer: "La mère" },
+          { id: "rq-29-1-2", question: "Pourquoi le grand-père pleure-t-il ?",
+            options: ["Parce qu'il coupe un oignon", "Parce qu'il n'y a pas de viande", "Parce qu'il n'aime pas la soupe"], answer: "Parce qu'il coupe un oignon" }
+        ]
+      }
+    ],
     productions: [
       { id: "p-29-1", prompt: "Traduis : « Au petit-déjeuner, je mange du pain. »",
         answers: ["Na śniadanie jem chleb.", "Jem chleb na śniadanie.", "Na śniadanie ja jem chleb."],
@@ -2239,6 +2930,23 @@ export const POLISH_LESSONS = [
           { who: "A", pl: "A co jeszcze?", fr: "Et quoi d'autre ?" },
           { who: "B", pl: "Tam są trzy samochody.", fr: "Il y a trois voitures là.",
             target: true, wordBank: ["Tam", "są", "trzy", "samochody", "samochód"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-30-1",
+        title: "Moje miasto",
+        paragraphs: [
+          "To jest moje miasto. Są tu stare domy, duże sklepy i dwa parki.",
+          "W parku zawsze są ludzie. Mężczyźni czytają gazety, kobiety piją kawę, a dzieci grają w piłkę. Są tam też psy i koty. Psy biegają, a koty śpią.",
+          "W niedzielę sklepy są zamknięte. Co robią ludzie? Wszyscy idą do parku!"
+        ],
+        questions: [
+          { id: "rq-30-1-1", question: "Que font les hommes au parc ?",
+            options: ["Ils lisent le journal", "Ils jouent au ballon", "Ils boivent un café"], answer: "Ils lisent le journal" },
+          { id: "rq-30-1-2", question: "Pourquoi tout le monde va-t-il au parc le dimanche ?",
+            options: ["Les magasins sont fermés", "Il y a un concert", "Le café y est gratuit"], answer: "Les magasins sont fermés" }
         ]
       }
     ],
@@ -2324,6 +3032,25 @@ export const POLISH_LESSONS = [
           { who: "A", pl: "O czym ona jest?", fr: "De quoi parle-t-il ?" },
           { who: "B", pl: "To jest długa historia.", fr: "C'est une longue histoire.",
             target: true, wordBank: ["To", "jest", "długa", "historia", "długi"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-31-1",
+        title: "Trudne pytania",
+        paragraphs: [
+          "Moja córka Hania ma sześć lat i lubi trudne pytania. Rano pyta: „Dlaczego koty dużo śpią?” Wieczorem pyta: „Dlaczego ludzie nie mają ogona?” To są ważne pytania, ale ja nic nie wiem!",
+          "Dlatego mam teraz nową książkę dla dzieci. Są tam krótkie i łatwe historie o zwierzętach. Czytamy tę książkę razem. Hania lubi ciekawe historie, a ja lubię długie wieczory w domu.",
+          "Dzisiaj Hania ma tylko jedno krótkie pytanie: „Dlaczego mama już śpi?”"
+        ],
+        questions: [
+          { id: "rq-31-1-1", question: "Comment sont les questions de Hania ?",
+            options: ["Difficiles", "Ennuyeuses", "Longues"], answer: "Difficiles" },
+          { id: "rq-31-1-2", question: "À quoi sert le nouveau livre ?",
+            options: ["À trouver des réponses", "À apprendre le polonais", "À faire ses devoirs"], answer: "À trouver des réponses" },
+          { id: "rq-31-1-3", question: "Que se passe-t-il à la fin ?",
+            options: ["La mère s'endort", "Hania s'endort", "Elles vont voir des chats"], answer: "La mère s'endort" }
         ]
       }
     ],
@@ -2416,6 +3143,25 @@ export const POLISH_LESSONS = [
         ]
       }
     ],
+    readings: [
+      {
+        id: "r-32-1",
+        title: "Nowa szkoła",
+        paragraphs: [
+          "Dzisiaj dzieci idą do nowej szkoły. Kuba jest wesoły i bardzo się cieszy. Zosia jest smutna, bo nikogo tam nie zna.",
+          "Mama jest spokojna, ale tata bardzo się martwi. Pyta: „Masz książki? Masz śniadanie? Nie boisz się?” Zosia mówi: „Teraz już się boję!”",
+          "O drugiej dzieci są w domu. Zosia jest zmęczona, ale szczęśliwa. Ma już dobrą koleżankę! A tata? Tata cały dzień denerwuje się w pracy i nic nie je."
+        ],
+        questions: [
+          { id: "rq-32-1-1", question: "Pourquoi Zosia est-elle triste le matin ?",
+            options: ["Elle ne connaît personne", "Elle n'a pas ses livres", "Elle est fatiguée"], answer: "Elle ne connaît personne" },
+          { id: "rq-32-1-2", question: "Comment est Zosia à deux heures ?",
+            options: ["Fatiguée mais heureuse", "Triste et fâchée", "Calme mais malade"], answer: "Fatiguée mais heureuse" },
+          { id: "rq-32-1-3", question: "Qui s'inquiète le plus ?",
+            options: ["Le père", "La mère", "Kuba"], answer: "Le père" }
+        ]
+      }
+    ],
     productions: [
       { id: "p-32-1", prompt: "Traduis (une femme parle) : « Je suis fatiguée. »",
         answers: ["Jestem zmęczona.", "Ja jestem zmęczona."],
@@ -2491,6 +3237,25 @@ export const POLISH_LESSONS = [
           { who: "A", pl: "A oczy?", fr: "Et ses yeux ?" },
           { who: "B", pl: "Ma niebieskie oczy.", fr: "Elle a les yeux bleus.",
             target: true, wordBank: ["Ma", "niebieskie", "oczy", "zielone"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-33-1",
+        title: "Stare zdjęcie",
+        paragraphs: [
+          "To jest stare zdjęcie mojej rodziny. Wysoki mężczyzna to mój tata. Jest szczupły, ma czarne włosy i brodę. Moja mama jest niska i bardzo ładna. Ma długie blond włosy i niebieskie oczy.",
+          "Dziadek ma siwe włosy. Wygląda na smutnego, ale to bardzo wesoły człowiek. Gdzie są jego okulary?",
+          "Na zdjęciu jest też mała dziewczynka. Ma długie włosy i duże okulary dziadka. To ja! Teraz mam czterdzieści lat i krótkie włosy. Mam też okulary, ale już nie dziadka."
+        ],
+        questions: [
+          { id: "rq-33-1-1", question: "Comment est le père sur la photo ?",
+            options: ["Grand, avec une barbe", "Petit, avec des lunettes", "Grand, aux cheveux gris"], answer: "Grand, avec une barbe" },
+          { id: "rq-33-1-2", question: "Où sont les lunettes du grand-père ?",
+            options: ["Sur le nez de la petite fille", "Dans la main de la mère", "Sur la table"], answer: "Sur le nez de la petite fille" },
+          { id: "rq-33-1-3", question: "Qu'est-ce qui a changé chez la narratrice ?",
+            options: ["Elle a les cheveux courts", "Elle ne porte plus de lunettes", "Elle a les cheveux gris"], answer: "Elle a les cheveux courts" }
         ]
       }
     ],
@@ -2582,6 +3347,25 @@ export const POLISH_LESSONS = [
         ]
       }
     ],
+    readings: [
+      {
+        id: "r-34-1",
+        title: "List na stole",
+        paragraphs: [
+          "Mama jedzie na weekend do Krakowa. Na stole jest list dla taty.",
+          "„Słuchaj! Kup chleb i mleko. Zrób zupę dla dzieci, ale nie kupuj pizzy! Zamknij okno, bo pada deszcz. Karm psa rano i wieczorem. I uważaj: w niedzielę o piątej weź samochód i czekaj na dworcu!”",
+          "Tata czyta list i mówi: „To łatwe!” Ale w niedzielę wieczorem nie ma zupy, dzieci jedzą pizzę, a pies też je pizzę. Nagle dzwoni mama: „Jestem na dworcu. Gdzie jesteś? Weź samochód i pospiesz się!”"
+        ],
+        questions: [
+          { id: "rq-34-1-1", question: "Pourquoi faut-il fermer la fenêtre ?",
+            options: ["Il pleut", "Il fait nuit", "Le chien peut sortir"], answer: "Il pleut" },
+          { id: "rq-34-1-2", question: "Que mangent les enfants dimanche soir ?",
+            options: ["De la pizza", "De la soupe", "Du pain"], answer: "De la pizza" },
+          { id: "rq-34-1-3", question: "Pourquoi la mère téléphone-t-elle ?",
+            options: ["Personne n'est venu la chercher", "Son train est en retard", "Elle a oublié sa lettre"], answer: "Personne n'est venu la chercher" }
+        ]
+      }
+    ],
     productions: [
       { id: "p-34-1", prompt: "Traduis (à un ami) : « Ouvre la fenêtre ! »",
         answers: ["Otwórz okno!"],
@@ -2657,6 +3441,25 @@ export const POLISH_LESSONS = [
           { who: "A", pl: "Na nazwisko Kowalski.", fr: "Au nom de Kowalski." },
           { who: "B", pl: "Oto klucz do pokoju.", fr: "Voici la clé de la chambre.",
             target: true, wordBank: ["Oto", "klucz", "do", "pokoju", "pokój"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-35-1",
+        title: "Rezerwacja na dwie noce",
+        paragraphs: [
+          "Paweł i Magda jadą na weekend do Gdańska. Mają rezerwację w hotelu blisko plaży. W recepcji Paweł mówi: „Dzień dobry, mamy rezerwację na dwie noce. Na nazwisko Zieliński.” Pani długo szuka i mówi: „Przepraszam, nie ma tu tego nazwiska.”",
+          "Paweł się denerwuje, ale Magda bierze telefon i czyta: „Hotel Morski, ulica Długa pięć.” Pani w recepcji mówi: „To jest hotel Bałtyk! Hotel Morski jest po lewej.”",
+          "Potem wszystko jest już dobrze. Mają klucz i ładny pokój. Magda idzie zwiedzać miasto i kupuje małą pamiątkę. Paweł robi zdjęcie hotelu. „Dlaczego?”, pyta Magda. „Bo teraz już wiem, jak wygląda nasz hotel!”"
+        ],
+        questions: [
+          { id: "rq-35-1-1", question: "Pour combien de nuits ont-ils réservé ?",
+            options: ["Deux", "Cinq", "Une"], answer: "Deux" },
+          { id: "rq-35-1-2", question: "Pourquoi la réservation est-elle introuvable ?",
+            options: ["Ils se sont trompés d'hôtel", "Ils se sont trompés de date", "Ils n'ont pas payé"], answer: "Ils se sont trompés d'hôtel" },
+          { id: "rq-35-1-3", question: "Pourquoi Paweł photographie-t-il l'hôtel ?",
+            options: ["Pour le reconnaître", "Pour l'envoyer à sa mère", "Parce que Magda le demande"], answer: "Pour le reconnaître" }
         ]
       }
     ],
@@ -2743,6 +3546,25 @@ export const POLISH_LESSONS = [
         ]
       }
     ],
+    readings: [
+      {
+        id: "r-36-1",
+        title: "Babcia ma nowy telefon",
+        paragraphs: [
+          "Moja babcia ma osiemdziesiąt lat i od tygodnia ma nowy telefon. Wczoraj zadzwoniła do mnie: „Nie pamiętam hasła i nie mogę otworzyć strony internetowej!” Powiedziałem: „Hasło to imię kota.” Babcia zapytała: „Mojego kota czy twojego?” „Twojego!”, powiedziałem.",
+          "Dzisiaj wysłałem wiadomość do babci, ale nie było odpowiedzi. Zadzwoniłem pięć razy i babcia nie odebrała. Bardzo się martwiłem. Wziąłem samochód i pojechałem do babci. Byłem tam po dziesięciu minutach.",
+          "Babcia była w kuchni. Piła kawę, jadła ciasto i rozmawiała przez internet z koleżanką z Ameryki. Powiedziała: „Cicho! Mam bardzo ważną rozmowę. Zadzwoń do mnie jutro!”"
+        ],
+        questions: [
+          { id: "rq-36-1-1", question: "Quel est le mot de passe de la grand-mère ?",
+            options: ["Le nom d'un chat", "Son numéro de téléphone", "Son âge"], answer: "Le nom d'un chat" },
+          { id: "rq-36-1-2", question: "Pourquoi le narrateur va-t-il chez elle ?",
+            options: ["Elle ne répond pas", "Elle est malade", "Son téléphone est cassé"], answer: "Elle ne répond pas" },
+          { id: "rq-36-1-3", question: "Que faisait la grand-mère ?",
+            options: ["Elle parlait avec une amie en ligne", "Elle dormait dans la cuisine", "Elle cherchait son chat"], answer: "Elle parlait avec une amie en ligne" }
+        ]
+      }
+    ],
     productions: [
       { id: "p-36-1", prompt: "Traduis : « J'appelle maman. »",
         answers: ["Dzwonię do mamy.", "Ja dzwonię do mamy."],
@@ -2819,6 +3641,25 @@ export const POLISH_LESSONS = [
           { who: "A", pl: "Mam dla ciebie prezent.", fr: "J'ai un cadeau pour toi." },
           { who: "B", pl: "Życzę ci dużo szczęścia.", fr: "Je te souhaite beaucoup de bonheur.",
             target: true, wordBank: ["Życzę", "ci", "dużo", "szczęścia", "tobie"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-37-1",
+        title: "Urodziny dziadka",
+        paragraphs: [
+          "W sobotę dziadek miał urodziny. Ma już osiemdziesiąt lat! Zaprosiliśmy całą rodzinę. Babcia zrobiła duży tort, a dzieci napisały zaproszenia.",
+          "O czwartej wszyscy byli w domu i powiedzieliśmy razem: „Wszystkiego najlepszego!” Życzyliśmy dziadkowi zdrowia i szczęścia. Dziadek dziękował za prezenty: za książkę, za ciepły sweter i za nowe okulary. Potem jedliśmy tort i dużo rozmawialiśmy.",
+          "Ale najbardziej podobał mu się prezent od małej Zosi. To był rysunek: dziadek i duża choinka. Dziadek zapytał: „Dlaczego choinka? Dzisiaj nie jest Boże Narodzenie!” Zosia powiedziała: „Wiem, ale w Boże Narodzenie też jest tort i też są prezenty!”"
+        ],
+        questions: [
+          { id: "rq-37-1-1", question: "Qui a fait le gâteau ?",
+            options: ["La grand-mère", "Zosia", "Les enfants"], answer: "La grand-mère" },
+          { id: "rq-37-1-2", question: "Quel cadeau le grand-père a-t-il préféré ?",
+            options: ["Le dessin", "Le pull", "Les lunettes"], answer: "Le dessin" },
+          { id: "rq-37-1-3", question: "Pourquoi Zosia a-t-elle dessiné un sapin ?",
+            options: ["À Noël aussi il y a un gâteau et des cadeaux", "L'anniversaire est en décembre", "Son grand-père aime la forêt"], answer: "À Noël aussi il y a un gâteau et des cadeaux" }
         ]
       }
     ],
@@ -2911,6 +3752,26 @@ export const POLISH_LESSONS = [
         ]
       }
     ],
+    readings: [
+      {
+        id: "r-38-1",
+        title: "Kot od Magdy",
+        questionLang: "pl",
+        paragraphs: [
+          "Mam dobrą koleżankę. To Magda. Znam ją od dziesięciu lat i bardzo ją lubię. Tydzień temu Magda dała mi małego kota. Powiedziała: „Nie mogę go mieć, bo mój pies go nie lubi. Weź go, proszę!”",
+          "Wzięłam go do domu i dałam mu mleko. Dzieci były bardzo szczęśliwe i głaskały go cały dzień. Ale mój mąż powiedział im: „Nie chcę kota. Nie lubię kotów!”",
+          "Wczoraj wieczorem zobaczyłam męża w kuchni. Dawał kotu ser i mówił mu: „Lubię cię, ale nie mów im tego!” Kot nic nie powiedział. Ja też nic im nie powiem."
+        ],
+        questions: [
+          { id: "rq-38-1-1", question: "Dlaczego Magda nie może mieć kota?",
+            options: ["Bo jej pies go nie lubi", "Bo jej mąż nie lubi kotów", "Bo nie ma czasu"], answer: "Bo jej pies go nie lubi" },
+          { id: "rq-38-1-2", question: "Co mąż dał kotu?",
+            options: ["Ser", "Mleko", "Nic"], answer: "Ser" },
+          { id: "rq-38-1-3", question: "Co mąż naprawdę myśli o kocie?",
+            options: ["Lubi go", "Boi się go", "Nie chce go widzieć"], answer: "Lubi go" }
+        ]
+      }
+    ],
     productions: [
       { id: "p-38-1", prompt: "Traduis (à un ami) : « Je t'aime bien. » (avec lubić)",
         answers: ["Lubię cię.", "Ja cię lubię.", "Bardzo cię lubię."],
@@ -2985,6 +3846,28 @@ export const POLISH_LESSONS = [
           { who: "A", pl: "Co tam będziesz robić?", fr: "Qu'est-ce que tu vas y faire ?" },
           { who: "B", pl: "Będę chodzić po lesie.", fr: "Je vais me promener en forêt.",
             target: true, wordBank: ["Będę", "chodzić", "po", "lesie", "lasie"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-39-1",
+        title: "Nad jeziorem i w górach",
+        questionLang: "pl",
+        paragraphs: [
+          "Latem zawsze jeździmy nad jezioro. Mamy tam mały dom w lesie. Rano słyszymy ptaki. Ja piję kawę nad wodą i patrzę na wysokie drzewa, a mój mąż łowi ryby, ale ryb jest tam bardzo mało. Wieczorem siedzimy przed domem i długo rozmawiamy.",
+          "Rok temu pojechaliśmy w góry. Codziennie chodziliśmy pięć godzin i wieczorem bolały nas nogi. Pewnego dnia nad rzeką zobaczyliśmy niedźwiedzia! Był daleko, ale syn bardzo się bał. Nikt nic nie mówił. Niedźwiedź wypił trochę wody i poszedł do lasu.",
+          "W tym roku dzieci chcą jechać nad morze, bo w morzu nie ma niedźwiedzi. Mąż też jest zadowolony, bo w morzu jest dużo ryb. A ja? Ja mogę pić kawę nad jeziorem, w górach i nad morzem!"
+        ],
+        questions: [
+          { id: "rq-39-1-1", question: "Gdzie jest ich mały dom?",
+            options: ["Nad jeziorem", "W górach", "Nad morzem"], answer: "Nad jeziorem" },
+          { id: "rq-39-1-2", question: "Co zrobił niedźwiedź?",
+            options: ["Wypił wodę i poszedł do lasu", "Zjadł ryby w rzece", "Biegł za dziećmi"], answer: "Wypił wodę i poszedł do lasu" },
+          { id: "rq-39-1-3", question: "Dlaczego dzieci chcą jechać nad morze?",
+            options: ["Bo nie ma tam niedźwiedzi", "Bo bardzo lubią ryby", "Bo bolą je nogi"], answer: "Bo nie ma tam niedźwiedzi" },
+          { id: "rq-39-1-4", question: "Co mama lubi robić na wakacjach?",
+            options: ["Pić kawę i patrzeć na przyrodę", "Łowić ryby", "Chodzić po górach"], answer: "Pić kawę i patrzeć na przyrodę" }
         ]
       }
     ],
@@ -3079,6 +3962,29 @@ export const POLISH_LESSONS = [
         ]
       }
     ],
+    readings: [
+      {
+        id: "r-40-1",
+        title: "Prezent dla babci",
+        questionLang: "pl",
+        paragraphs: [
+          "Kiedyś dziadek mieszkał na wsi, daleko od miasta. Pewnego dnia chciał pojechać do Krakowa, żeby kupić babci prezent. Najpierw długo czekał na autobus, ale autobusu nie było. Dlatego poszedł na dworzec pieszo.",
+          "W pociągu rozmawiał ze starszą panią. Potem pani wyszła, a dziadek zobaczył jej walizkę. Wziął walizkę i szybko pobiegł za panią. Nagle pociąg odjechał! Dziadek stał na dworcu w małym mieście i nie wiedział, co robić. Był sam, bez biletu i bez mapy.",
+          "Pani bardzo mu dziękowała. Zaprosiła go na obiad i dała mu piękną starą książkę. Później jej syn pojechał z dziadkiem do domu samochodem.",
+          "W końcu dziadek nie zobaczył Krakowa i nic nie kupił. Wieczorem opowiedział babci całą historię i dał jej książkę. Babcia przeczytała ją trzy razy i powiedziała, że to najlepszy prezent w jej życiu. Dziadek zawsze opowiada nam tę historię w Boże Narodzenie."
+        ],
+        questions: [
+          { id: "rq-40-1-1", question: "Dlaczego dziadek chciał pojechać do Krakowa?",
+            options: ["Żeby kupić prezent", "Żeby zobaczyć zamek", "Żeby spotkać starszą panią"], answer: "Żeby kupić prezent" },
+          { id: "rq-40-1-2", question: "Dlaczego dziadek wyszedł z pociągu?",
+            options: ["Bo chciał oddać walizkę", "Bo był już w Krakowie", "Bo nie miał biletu"], answer: "Bo chciał oddać walizkę" },
+          { id: "rq-40-1-3", question: "Jak dziadek wrócił do domu?",
+            options: ["Samochodem", "Pociągiem", "Autobusem"], answer: "Samochodem" },
+          { id: "rq-40-1-4", question: "Co w końcu dostała babcia?",
+            options: ["Starą książkę", "Nową walizkę", "Bilet do Krakowa"], answer: "Starą książkę" }
+        ]
+      }
+    ],
     productions: [
       { id: "p-40-1", prompt: "Traduis (un homme parle) : « D'abord j'ai mangé, puis j'ai travaillé. »",
         answers: ["Najpierw jadłem, potem pracowałem.", "Najpierw zjadłem, potem pracowałem.", "Najpierw jadłem, a potem pracowałem.", "Najpierw zjadłem, a potem pracowałem.", "Najpierw zjadłem, później pracowałem.", "Najpierw jadłem, później pracowałem."],
@@ -3158,6 +4064,38 @@ export const POLISH_LESSONS = [
       { id: "s-43-4", pl: "Myślę o trudnej decyzji.", fr: "Je pense à une décision difficile.", grammarFocus: "g-43-2",
         wordBank: ["Myślę", "o", "trudnej", "decyzji", "trudna", "decyzja"] }
     ],
+    dialogues: [
+      {
+        id: "d-43-1",
+        title: "La nouvelle voisine",
+        lines: [
+          { who: "A", pl: "Z kim rozmawiasz?", fr: "Avec qui parles-tu ?" },
+          { who: "B", pl: "Z nową sąsiadką. Jest bardzo miła.", fr: "Avec une nouvelle voisine. Elle est très sympathique." },
+          { who: "A", pl: "Czego ona szuka?", fr: "Que cherche-t-elle ?" },
+          { who: "B", pl: "Ona szuka małego mieszkania.", fr: "Elle cherche un petit appartement.",
+            target: true, wordBank: ["Ona", "szuka", "małego", "mieszkania", "małe", "małej"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-43-1",
+        title: "Szukam mieszkania",
+        paragraphs: [
+          "Szukam nowego mieszkania. Moje mieszkanie jest za małe i nie mam spokojnego pokoju do pracy.",
+          "Rozmawiam z miłym sąsiadem. Pan Nowak zna całe miasto. Mówi o ładnym mieszkaniu blisko parku. Nie ma tam dużej kuchni, ale jest nowa łazienka i duży pokój.",
+          "Jest tylko jeden problem: to mieszkanie kosztuje bardzo dużo. Cały tydzień myślę o tej trudnej decyzji. Moja siostra mówi: „Nie szukaj idealnego mieszkania, bo idealnego mieszkania nie ma!”"
+        ],
+        questions: [
+          { id: "rq-43-1-1", question: "Pourquoi cherche-t-il un nouvel appartement ?",
+            options: ["Le sien est trop petit", "Le sien est trop cher", "Son voisin est désagréable"], answer: "Le sien est trop petit" },
+          { id: "rq-43-1-2", question: "Qui lui parle de l'appartement près du parc ?",
+            options: ["Un voisin", "Sa sœur", "Un collègue"], answer: "Un voisin" },
+          { id: "rq-43-1-3", question: "Quel est le problème de cet appartement ?",
+            options: ["Il coûte très cher", "Il n'a pas de salle de bains", "Il est loin du parc"], answer: "Il coûte très cher" }
+        ]
+      }
+    ],
     productions: [
       { id: "p-43-1", prompt: "Traduis : « Je n'ai pas de nouvel ordinateur. »",
         answers: ["Nie mam nowego komputera.", "Ja nie mam nowego komputera."],
@@ -3232,6 +4170,38 @@ export const POLISH_LESSONS = [
       { id: "s-41-4", pl: "Napiszę ci wiadomość, jak tylko skończę.", fr: "Je t'écrirai un message dès que j'aurai fini.", grammarFocus: "g-41-1", clozeWord: "Napiszę",
         wordBank: ["Napiszę", "ci", "wiadomość", "jak", "tylko", "skończę", "piszę", "napisałem"] }
     ],
+    dialogues: [
+      {
+        id: "d-41-1",
+        title: "La lettre à mamie",
+        lines: [
+          { who: "A", pl: "Co robisz?", fr: "Qu'est-ce que tu fais ?" },
+          { who: "B", pl: "Piszę list do babci.", fr: "J'écris une lettre à mamie." },
+          { who: "A", pl: "Długo piszesz! Kiedy skończysz?", fr: "Tu écris depuis longtemps ! Quand finiras-tu ?" },
+          { who: "B", pl: "Skończę ten list wieczorem.", fr: "Je finirai cette lettre ce soir.",
+            target: true, wordBank: ["Skończę", "ten", "list", "wieczorem", "skończyć", "będę"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-41-1",
+        title: "Mój plan na wieczór",
+        paragraphs: [
+          "Codziennie chodzę do pracy o ósmej. Piszę listy, czytam i rozmawiam. Wieczorem jestem zmęczony i nic nie robię.",
+          "Ale dzisiaj mam plan! Skończę pracę o piątej i pójdę do parku. Potem napiszę list do babci i przeczytam ciekawą książkę.",
+          "Moja żona mówi: „Zawsze masz plan, a potem śpisz!” To prawda. Wczoraj zacząłem czytać o ósmej, przeczytałem dwie strony i spałem do rana. Ale dzisiaj na pewno przeczytam trzy strony!"
+        ],
+        questions: [
+          { id: "rq-41-1-1", question: "Que fera-t-il juste après le travail ?",
+            options: ["Il ira au parc", "Il écrira à sa grand-mère", "Il lira un livre"], answer: "Il ira au parc" },
+          { id: "rq-41-1-2", question: "Que s'est-il passé hier ?",
+            options: ["Il s'est endormi après deux pages", "Il a fini son livre", "Il a travaillé jusqu'au matin"], answer: "Il s'est endormi après deux pages" },
+          { id: "rq-41-1-3", question: "Que pense sa femme de ses plans ?",
+            options: ["Elle n'y croit pas", "Elle les trouve ennuyeux", "Elle veut l'accompagner"], answer: "Elle n'y croit pas" }
+        ]
+      }
+    ],
     productions: [
       { id: "p-41-1", prompt: "Transforme au perfectif : tu es en train d'écrire une lettre (« Piszę list. ») → dis que tu l'AURAS TERMINÉE ce soir.",
         answers: ["Napiszę list wieczorem.", "Napiszę ten list wieczorem.", "Wieczorem napiszę list.", "Wieczorem napiszę ten list.", "Dziś wieczorem napiszę list.", "Dzisiaj wieczorem napiszę list.", "Napiszę list dziś wieczorem.", "Napiszę list dzisiaj wieczorem."], grammarFocus: "g-41-1", hint: "napisać = perfectif de pisać" },
@@ -3305,6 +4275,26 @@ export const POLISH_LESSONS = [
           { who: "A", pl: "Wszystko dobrze, dziękuję. A u Pana?", fr: "Tout va bien, merci. Et vous ?" },
           { who: "B", pl: "Też dobrze, dziękuję Panu.", fr: "Bien aussi, merci Monsieur.",
             target: true, wordBank: ["Też", "dobrze", "dziękuję", "Panu", "Panie", "Pana"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-42-1",
+        title: "Obiad u babci",
+        questionLang: "pl",
+        paragraphs: [
+          "W niedzielę cała rodzina jest u babci. Mała Zosia pyta: „Babciu, kiedy będzie obiad?” „Zaraz, kochanie! Poczekaj chwilę.” Tomek jest w kuchni i szuka ciasta. „Tomku, nie jedz teraz ciasta!”, mówi mama. „Mamo, ja tylko patrzę!”",
+          "Nagle ktoś dzwoni do drzwi. To sąsiad, pan Piotr. „Panie Piotrze, dzień dobry! Zapraszamy na obiad.” „Dziękuję, ale mam tylko chwilę. Szukam mojego kota.” „Boże, znowu?”, pyta babcia.",
+          "Zosia idzie do pokoju. Dziadek śpi, a na dziadku śpi duży czarny kot. „Przyjacielu, idziemy do domu”, mówi pan Piotr. Ale kot woli czekać na obiad."
+        ],
+        questions: [
+          { id: "rq-42-1-1", question: "Co robi Tomek w kuchni?",
+            options: ["Szuka ciasta", "Gotuje obiad", "Szuka kota"], answer: "Szuka ciasta" },
+          { id: "rq-42-1-2", question: "Dlaczego pan Piotr dzwoni do drzwi?",
+            options: ["Bo szuka kota", "Bo chce zjeść obiad", "Bo dziadek ma urodziny"], answer: "Bo szuka kota" },
+          { id: "rq-42-1-3", question: "Gdzie śpi kot?",
+            options: ["Na dziadku", "Na stole w kuchni", "W domu pana Piotra"], answer: "Na dziadku" }
         ]
       }
     ],
@@ -3384,6 +4374,39 @@ export const POLISH_LESSONS = [
       { id: "s-44-4", pl: "Myślę o nim cały czas.", fr: "Je pense à lui tout le temps.", grammarFocus: "g-44-2", clozeWord: "nim",
         wordBank: ["Myślę", "o", "nim", "cały", "czas", "on", "niego"] }
     ],
+    dialogues: [
+      {
+        id: "d-44-1",
+        title: "Qui vient avec nous ?",
+        lines: [
+          { who: "A", pl: "Idziesz do kina z Tomkiem?", fr: "Tu vas au cinéma avec Tomek ?" },
+          { who: "B", pl: "Nie, idę bez niego.", fr: "Non, j'y vais sans lui." },
+          { who: "A", pl: "A czy Anna też idzie?", fr: "Et est-ce qu'Anna vient aussi ?" },
+          { who: "B", pl: "Tak, ona idzie z nami.", fr: "Oui, elle vient avec nous.",
+            target: true, wordBank: ["Tak", "ona", "idzie", "z", "nami", "nas", "nią"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-44-1",
+        title: "Dlaczego pyta o mnie?",
+        questionLang: "pl",
+        paragraphs: [
+          "W sobotę byłam u Ani. Lubię być u niej, bo zawsze dobrze mi się z nią rozmawia. Piłyśmy kawę i rozmawiałyśmy o pracy i o dzieciach.",
+          "Nagle zadzwonił Marek. Ania rozmawiała z nim długo, a potem powiedziała mi: „Marek pyta o ciebie. Chce iść z nami do kina.” Pomyślałam: „Dlaczego pyta o mnie? Ja nigdy o nim nie myślę!”",
+          "Wieczorem poszliśmy razem na film. Marek był bardzo miły, ale mówił mało. Po filmie dał mi książkę i powiedział: „To dla ciebie. To jest twoja książka. Była u mnie cały rok!”"
+        ],
+        questions: [
+          { id: "rq-44-1-1", question: "Gdzie one piły kawę?",
+            options: ["U Ani", "U Marka", "W kinie"], answer: "U Ani" },
+          { id: "rq-44-1-2", question: "Z kim Ania rozmawiała przez telefon?",
+            options: ["Z Markiem", "Z mężem", "Z dziećmi"], answer: "Z Markiem" },
+          { id: "rq-44-1-3", question: "Dlaczego Marek pytał o koleżankę Ani?",
+            options: ["Bo miał jej książkę", "Bo szukał pracy", "Bo nie miał biletu"], answer: "Bo miał jej książkę" }
+        ]
+      }
+    ],
     productions: [
       { id: "p-44-1", prompt: "Traduis : « C'est un cadeau pour elle. »",
         answers: ["To prezent dla niej.", "To jest prezent dla niej."],
@@ -3457,20 +4480,38 @@ export const POLISH_LESSONS = [
       { id: "s-45-4", pl: "To jest dom, w którym mieszkam.", fr: "C'est la maison dans laquelle j'habite.", grammarFocus: "g-45-2", clozeWord: "którym",
         wordBank: ["To", "jest", "dom", "w", "którym", "mieszkam", "której", "który"] }
     ],
+    dialogues: [
+      {
+        id: "d-45-1",
+        title: "Qui est-ce ?",
+        lines: [
+          { who: "A", pl: "Kto to jest?", fr: "Qui est-ce ?" },
+          { who: "B", pl: "To kolega, z którym pracuję.", fr: "C'est le collègue avec qui je travaille." },
+          { who: "A", pl: "A ta kobieta?", fr: "Et cette femme ?" },
+          { who: "B", pl: "To sąsiadka, którą bardzo lubię.", fr: "C'est une voisine que j'aime beaucoup.",
+            target: true, wordBank: ["To", "sąsiadka", "którą", "bardzo", "lubię", "która", "której"] }
+        ]
+      }
+    ],
     readings: [
       {
         id: "r-45-1",
         title: "Mój sąsiad",
+        questionLang: "pl",
         paragraphs: [
-          "Mam sąsiada, który nazywa się Marek.",
-          "Marek jest mężczyzną, który zawsze wstaje bardzo wcześnie.",
-          "To jest osoba, którą bardzo lubię, ponieważ jest zawsze uśmiechnięta.",
-          "Wieczorem oglądamy razem serial, który oglądamy już od miesiąca."
+          "Mam sąsiada, który nazywa się Marek. To człowiek, którego wszyscy lubią, bo zawsze jest uśmiechnięty. Marek wstaje bardzo wcześnie, bo ma psa, który budzi go o piątej.",
+          "W domu, w którym mieszkamy, mieszka też pani Zofia. To starsza kobieta, która ma siedem kotów. Koty, które lubią muzykę, siedzą wieczorem przy oknie i słuchają, jak Marek gra na gitarze.",
+          "W piątek oglądamy razem serial, który zaczęliśmy rok temu. Marek gotuje zupę, którą wszyscy lubią, a pani Zofia piecze ciasto. Moja żona robi herbatę, którą kupiła w Krakowie. Potem śpiewamy stare piosenki, które pani Zofia zna od babci. Serial jest bardzo nudny, ale nikt tego nie mówi. Dlaczego? Bo ważny nie jest serial, tylko ludzie, z którymi go oglądamy!"
         ],
         questions: [
-          { id: "rq-45-1", question: "Comment s'appelle le voisin ?", options: ["Marek", "Piotr", "Tomek"], answer: "Marek" },
-          { id: "rq-45-2", question: "Que fait Marek chaque matin ?", options: ["Il se lève très tôt", "Il dort tard", "Il part en voyage"], answer: "Il se lève très tôt" },
-          { id: "rq-45-3", question: "Pourquoi l'auteur aime bien Marek ?", options: ["Parce qu'il est toujours souriant", "Parce qu'il est riche", "Parce qu'il chante bien"], answer: "Parce qu'il est toujours souriant" }
+          { id: "rq-45-1", question: "Dlaczego Marek wstaje tak wcześnie?",
+            options: ["Bo budzi go pies", "Bo gra na gitarze", "Bo idzie na zebranie"], answer: "Bo budzi go pies" },
+          { id: "rq-45-2", question: "Co robią wieczorem koty pani Zofii?",
+            options: ["Słuchają muzyki", "Oglądają serial", "Szukają psa"], answer: "Słuchają muzyki" },
+          { id: "rq-45-3", question: "Co robi Marek w piątek?",
+            options: ["Gotuje zupę", "Piecze ciasto", "Idzie na koncert"], answer: "Gotuje zupę" },
+          { id: "rq-45-4", question: "Co jest najważniejsze w piątek wieczorem?",
+            options: ["Ludzie, którzy są razem", "Serial, który jest ciekawy", "Ciasto pani Zofii"], answer: "Ludzie, którzy są razem" }
         ]
       }
     ],
@@ -3559,6 +4600,29 @@ export const POLISH_LESSONS = [
         ]
       }
     ],
+    readings: [
+      {
+        id: "r-46-1",
+        title: "Czy kupimy psa?",
+        questionLang: "pl",
+        paragraphs: [
+          "Rodzina Nowaków chce mieć psa, ale każdy ma inne zdanie. Zosia uważa, że pies musi być duży, bo z dużym psem można biegać. Jej brat Kuba nie zgadza się z nią. Myśli, że mały pies jest lepszy, bo ich mieszkanie jest małe.",
+          "Mama sądzi, że to nie jest dobry pomysł. „Moim zdaniem pies to dużo pracy”, mówi. „Kto będzie z nim chodził na spacer o szóstej rano?” Mówi też, że pies kosztuje dużo pieniędzy. Nikt nie odpowiada.",
+          "Tata długo słucha i w końcu mówi: „Myślę, że wszyscy macie trochę racji. Może najpierw weźmiemy psa babci na dwa tygodnie?” Wszyscy się zgadzają.",
+          "Po dwóch tygodniach dzieci są bardzo zmęczone. Uważają, że pies babci jest miły, ale wstaje za wcześnie. A mama? Mama codziennie chodzi z nim do parku i mówi, że to był najlepszy pomysł taty. Teraz to ona chce mieć psa!"
+        ],
+        questions: [
+          { id: "rq-46-1-1", question: "Dlaczego Kuba woli małego psa?",
+            options: ["Bo mieszkanie jest małe", "Bo boi się dużych psów", "Bo mały pies mniej je"], answer: "Bo mieszkanie jest małe" },
+          { id: "rq-46-1-2", question: "Co mama myśli na początku?",
+            options: ["Że pies to dużo pracy", "Że pies musi być duży", "Że dzieci boją się psów"], answer: "Że pies to dużo pracy" },
+          { id: "rq-46-1-3", question: "Jaki pomysł ma tata?",
+            options: ["Wziąć psa babci na dwa tygodnie", "Kupić dwa małe psy", "Dać psa babci"], answer: "Wziąć psa babci na dwa tygodnie" },
+          { id: "rq-46-1-4", question: "Kto na końcu najbardziej chce mieć psa?",
+            options: ["Mama", "Zosia", "Kuba"], answer: "Mama" }
+        ]
+      }
+    ],
     productions: [
       { id: "p-46-1", prompt: "Donne ton avis : à ton avis, le café est délicieux.",
         answers: ["Moim zdaniem kawa jest smaczna.", "Uważam, że kawa jest smaczna.", "Myślę, że kawa jest dobra.", "Moim zdaniem kawa jest pyszna.", "Moim zdaniem ta kawa jest pyszna.", "Moim zdaniem ta kawa jest smaczna.", "Uważam, że kawa jest pyszna.", "Myślę, że kawa jest smaczna.", "Myślę, że kawa jest pyszna.", "Według mnie kawa jest pyszna.", "Według mnie kawa jest smaczna."], grammarFocus: "g-46-2", hint: "moim zdaniem / uważam, że…" },
@@ -3631,6 +4695,41 @@ export const POLISH_LESSONS = [
       { id: "s-47-4", pl: "Mówię głośno, żebyś mnie usłyszał.", fr: "Je parle fort pour que tu m'entendes.", grammarFocus: "g-47-2", clozeWord: "żebyś",
         wordBank: ["Mówię", "głośno", "żebyś", "mnie", "usłyszał", "żebym", "usłyszysz"] }
     ],
+    dialogues: [
+      {
+        id: "d-47-1",
+        title: "Pourquoi le polonais ?",
+        lines: [
+          { who: "A", pl: "Dlaczego uczysz się polskiego?", fr: "Pourquoi apprends-tu le polonais ?" },
+          { who: "B", pl: "Bo moja żona jest z Polski.", fr: "Parce que ma femme vient de Pologne." },
+          { who: "A", pl: "A dlaczego mówisz tak wolno?", fr: "Et pourquoi parles-tu si lentement ?" },
+          { who: "B", pl: "Mówię wolno, żebyś mnie zrozumiał.", fr: "Je parle lentement pour que tu me comprennes. (à un homme)",
+            target: true, wordBank: ["Mówię", "wolno", "żebyś", "mnie", "zrozumiał", "żeby", "zrozumieć"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-47-1",
+        title: "Jeszcze trochę zupy?",
+        questionLang: "pl",
+        paragraphs: [
+          "Od roku uczę się polskiego, ponieważ moja żona jest z Polski i chcę rozmawiać z jej rodziną. Jej rodzice mówią tylko po polsku. Kiedyś jadłem u nich bardzo dużo, bo nie umiałem powiedzieć „nie, dziękuję”.",
+          "Codziennie uczę się piętnaście minut, żeby dobrze pamiętać nowe słowa. W samochodzie słucham radia, żeby lepiej rozumieć. Nie rozumiem wszystkiego, ponieważ ludzie w radiu mówią bardzo szybko. Wieczorem czytam krótkie historie dla dzieci, bo są łatwe i ciekawe. Żona mówi do mnie wolno, żebym ją rozumiał.",
+          "Miesiąc temu byliśmy u jej rodziców na obiedzie. Mama żony mówiła głośno, żebym dobrze ją słyszał. W końcu powiedziałem: „Dziękuję, zupa jest bardzo smaczna, ale nie mogę już jeść, bo boli mnie brzuch.” Mama żony była bardzo szczęśliwa, bo powiedziałem to po polsku. Była tak szczęśliwa, że dała mi jeszcze jeden talerz zupy! Muszę znaleźć lepszy powód."
+        ],
+        questions: [
+          { id: "rq-47-1-1", question: "Dlaczego on uczy się polskiego?",
+            options: ["Żeby rozmawiać z rodziną żony", "Żeby pracować w Polsce", "Żeby czytać polskie gazety"], answer: "Żeby rozmawiać z rodziną żony" },
+          { id: "rq-47-1-2", question: "Dlaczego kiedyś tak dużo jadł?",
+            options: ["Bo nie umiał powiedzieć „nie”", "Bo zupa była za mała", "Bo żona nie lubi gotować"], answer: "Bo nie umiał powiedzieć „nie”" },
+          { id: "rq-47-1-3", question: "Dlaczego słucha radia w samochodzie?",
+            options: ["Żeby lepiej rozumieć", "Żeby nie spać", "Bo żona śpiewa w radiu"], answer: "Żeby lepiej rozumieć" },
+          { id: "rq-47-1-4", question: "Co zrobiła na końcu mama żony?",
+            options: ["Dała mu jeszcze zupy", "Dała mu lek", "Powiedziała, że źle mówi"], answer: "Dała mu jeszcze zupy" }
+        ]
+      }
+    ],
     productions: [
       { id: "p-47-1", prompt: "Explique pourquoi tu restes à la maison (cause : il fait froid, « zimno »).",
         answers: ["Zostaję w domu, bo jest zimno.", "Zostaję w domu, ponieważ jest zimno.", "Zostaję w domu, bo jest dziś zimno.", "Jestem w domu, bo jest zimno.", "Zostaję w domu, dlatego że jest zimno.", "Zostaję w domu, ponieważ na dworze jest zimno.", "Zostaję w domu, bo na dworze jest zimno."], grammarFocus: "g-47-1" },
@@ -3700,6 +4799,42 @@ export const POLISH_LESSONS = [
         wordBank: ["To", "jest", "drogie", "jednak", "warto", "chociaż", "drogi"] },
       { id: "s-48-4", pl: "Chcę iść, ale jestem chory.", fr: "Je veux y aller, mais je suis malade.", grammarFocus: "g-48-2", clozeWord: "ale",
         wordBank: ["Chcę", "iść", "ale", "jestem", "chory", "chociaż", "idę"] }
+    ],
+    dialogues: [
+      {
+        id: "d-48-1",
+        title: "Malgré la pluie",
+        lines: [
+          { who: "A", pl: "Idziesz dzisiaj na siłownię?", fr: "Tu vas à la salle de sport aujourd'hui ?" },
+          { who: "B", pl: "Tak, chociaż jestem zmęczona.", fr: "Oui, bien que je sois fatiguée." },
+          { who: "A", pl: "Ale pada deszcz!", fr: "Mais il pleut !" },
+          { who: "B", pl: "Mimo że pada deszcz, chcę iść.", fr: "Bien qu'il pleuve, je veux y aller.",
+            target: true, wordBank: ["Mimo", "że", "pada", "deszcz", "chcę", "iść", "bo", "chce"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-48-1",
+        title: "Adam i siłownia",
+        questionLang: "pl",
+        paragraphs: [
+          "W styczniu mój brat Adam kupił kartę na siłownię. Była bardzo droga, jednak Adam był zadowolony. „Teraz będę silny!”, mówił. Chociaż nie lubi sportu, w pierwszym tygodniu chodził tam codziennie.",
+          "W drugim tygodniu było gorzej. W poniedziałek poszedł na siłownię, mimo że bolały go nogi. W środę został w domu, bo padał śnieg. W piątek pogoda była ładna, ale Adam był zmęczony.",
+          "W lutym Adam już nie chodził na siłownię, jednak nie chciał tego powiedzieć żonie. Codziennie wychodził z domu, szedł do kawiarni, pił kawę i czytał gazety. Wieczorem żona pytała: „Jak było?”, a on odpowiadał: „Trudno, ale dobrze!”",
+          "Pewnego dnia zobaczył w kawiarni żonę! Jadła duże ciasto, chociaż rano powiedziała, że idzie pływać. Adam nic nie powiedział i też kupił ciasto. Teraz w każdą sobotę chodzą razem na długi spacer. To nic nie kosztuje, a jednak warto!"
+        ],
+        questions: [
+          { id: "rq-48-1-1", question: "Ile razy Adam był na siłowni w pierwszym tygodniu?",
+            options: ["Był tam codziennie", "Był tam tylko raz", "Nie był tam ani razu"], answer: "Był tam codziennie" },
+          { id: "rq-48-1-2", question: "Dlaczego w środę Adam został w domu?",
+            options: ["Bo padał śnieg", "Bo bolały go nogi", "Bo nie miał karty"], answer: "Bo padał śnieg" },
+          { id: "rq-48-1-3", question: "Gdzie Adam chodził w lutym?",
+            options: ["Do kawiarni", "Na siłownię", "Do żony do pracy"], answer: "Do kawiarni" },
+          { id: "rq-48-1-4", question: "Co Adam i jego żona robią teraz w sobotę?",
+            options: ["Chodzą na spacer", "Pływają", "Chodzą na siłownię"], answer: "Chodzą na spacer" }
+        ]
+      }
     ],
     productions: [
       { id: "p-48-1", prompt: "Exprime une concession : « Bien qu'il fasse froid, je sors. »",
@@ -3784,17 +4919,23 @@ export const POLISH_LESSONS = [
     readings: [
       {
         id: "r-49-1",
-        title: "Co powiedziała Ania?",
+        title: "Kilka książek",
+        questionLang: "pl",
         paragraphs: [
-          "Ania zadzwoniła do mnie wczoraj wieczorem.",
-          "Powiedziała, że jest bardzo zmęczona po pracy.",
-          "Zapytała, czy mogę pomóc jej w sobotę.",
-          "Odpowiedziałem, że oczywiście mogę."
+          "Ania zadzwoniła do mnie wczoraj wieczorem. Powiedziała, że ma nowe mieszkanie i że jest bardzo zmęczona. Zapytała, czy mogę jej pomóc w sobotę. Odpowiedziałem, że oczywiście mogę. Zapytałem też, czy ma dużo rzeczy. Powiedziała, że ma tylko kilka książek.",
+          "W sobotę byłem u Ani o dziewiątej. W pokoju było chyba tysiąc książek! „Powiedziałaś, że masz tylko kilka książek”, powiedziałem. Ania zaprzeczyła. Twierdziła, że powiedziała prawdę: kilka książek w kuchni i trochę więcej w pokoju.",
+          "Zapytałem, gdzie są Marek i Tomek. Odpowiedziała, że Marek jest chory, a Tomek nie wie, kiedy przyjdzie. Pracowałem sam do wieczora. Kilka razy chciałem iść do domu, ale nie umiałem tego powiedzieć.",
+          "Potem zadzwoniłem do Marka i zapytałem, jak się czuje. Marek powiedział, że jest w kinie i że film jest świetny! A Ania? Ania zapytała, czy mam czas także w niedzielę."
         ],
         questions: [
-          { id: "rq-49-1", question: "Quand Ania a-t-elle appelé ?", options: ["Hier soir", "Ce matin", "La semaine dernière"], answer: "Hier soir" },
-          { id: "rq-49-2", question: "Qu'a dit Ania sur son état ?", options: ["Qu'elle était très fatiguée", "Qu'elle était malade", "Qu'elle était en vacances"], answer: "Qu'elle était très fatiguée" },
-          { id: "rq-49-3", question: "Qu'a demandé Ania ?", options: ["Si je pouvais l'aider samedi", "Si je voulais dîner", "Si j'avais de l'argent"], answer: "Si je pouvais l'aider samedi" }
+          { id: "rq-49-1", question: "Dlaczego Ania zadzwoniła?",
+            options: ["Bo potrzebowała pomocy", "Bo szukała mieszkania", "Bo Marek był chory"], answer: "Bo potrzebowała pomocy" },
+          { id: "rq-49-2", question: "Co Ania powiedziała o swoich rzeczach?",
+            options: ["Że ma tylko kilka książek", "Że ma tysiąc książek", "Że nie ma nic"], answer: "Że ma tylko kilka książek" },
+          { id: "rq-49-3", question: "Gdzie naprawdę był Marek?",
+            options: ["W kinie", "W łóżku", "U lekarza"], answer: "W kinie" },
+          { id: "rq-49-4", question: "O co Ania zapytała na końcu?",
+            options: ["Czy on ma czas w niedzielę", "Czy on lubi książki", "Czy Tomek jest chory"], answer: "Czy on ma czas w niedzielę" }
         ]
       }
     ],
@@ -3863,22 +5004,39 @@ export const POLISH_LESSONS = [
       { id: "s-50-4", pl: "Byłem przestraszony, jednak szedłem dalej.", fr: "J'étais effrayé, pourtant je continuais à marcher.", grammarFocus: "g-50-2", clozeWord: "jednak",
         wordBank: ["Byłem", "przestraszony", "jednak", "szedłem", "dalej", "przestraszona", "idę"] }
     ],
+    dialogues: [
+      {
+        id: "d-50-1",
+        title: "Retour de la forêt",
+        lines: [
+          { who: "A", pl: "Dlaczego wracasz tak późno?", fr: "Pourquoi rentres-tu si tard ?" },
+          { who: "B", pl: "Zgubiłem się w lesie.", fr: "Je me suis perdu dans la forêt." },
+          { who: "A", pl: "Nie bałeś się?", fr: "Tu n'as pas eu peur ?" },
+          { who: "B", pl: "Nie, bo widziałem księżyc i gwiazdy.", fr: "Non, parce que je voyais la lune et les étoiles.",
+            target: true, wordBank: ["Nie", "bo", "widziałem", "księżyc", "i", "gwiazdy", "gwiazda", "widzę"] }
+        ]
+      }
+    ],
     readings: [
       {
         id: "r-50-1",
         title: "Noc w lesie",
+        questionLang: "pl",
         paragraphs: [
-          "Pewnego wieczoru Żubr postanowił pojechać do lasu, ponieważ szukał spokoju.",
-          "Najpierw szedł wzdłuż rzeki, potem zgubił się między drzewami.",
-          "Mimo że było ciemno, nie bał się, bo widział księżyc i gwiazdy.",
-          "Nagle usłyszał jakiś dźwięk, ale to był tylko wiatr.",
-          "W końcu znalazł drogę i wrócił do domu, szczęśliwy i spokojny."
+          "Pewnego wieczoru Żubr poszedł do lasu, ponieważ szukał spokoju. W mieście było za głośno. Najpierw szedł wzdłuż rzeki, potem skręcił w małą drogę między drzewami. Było tam tak pięknie, że nie patrzył na mapę.",
+          "Po godzinie zobaczył, że się zgubił. Mimo że było już ciemno, nie bał się, bo widział księżyc i gwiazdy. Nagle coś usłyszał. „Kto tam?”, zapytał głośno. Nikt nie odpowiedział. To był tylko wiatr.",
+          "Szedł dalej i w końcu zobaczył mały dom. Mieszkała tam stara sowa, która znała cały las. Zapytała, czego szuka. „Najpierw szukałem spokoju, a teraz szukam drogi do domu”, odpowiedział Żubr. „Spokój już znalazłeś, chociaż o tym nie wiesz”, powiedziała sowa. „A droga jest za moim domem.”",
+          "Żubr wrócił do miasta o północy. Był zmęczony, ale szczęśliwy. W mieście było głośno, jak zawsze, jednak teraz to nie był już dla niego problem."
         ],
         questions: [
-          { id: "rq-50-1", question: "Pourquoi Żubr est-il allé dans la forêt ?", options: ["Il cherchait la tranquillité", "Il cherchait de la nourriture", "Il rendait visite à un ami"], answer: "Il cherchait la tranquillité" },
-          { id: "rq-50-2", question: "Qu'est-ce qui lui est arrivé entre les arbres ?", options: ["Il s'est perdu", "Il s'est endormi", "Il a rencontré un ours"], answer: "Il s'est perdu" },
-          { id: "rq-50-3", question: "Pourquoi n'avait-il pas peur malgré l'obscurité ?", options: ["Il voyait la lune et les étoiles", "Il avait une lampe", "Il connaissait bien la forêt"], answer: "Il voyait la lune et les étoiles" },
-          { id: "rq-50-4", question: "Qu'était le bruit soudain qu'il a entendu ?", options: ["Le vent", "Un animal", "Une voiture"], answer: "Le vent" }
+          { id: "rq-50-1", question: "Dlaczego Żubr poszedł do lasu?",
+            options: ["Bo szukał spokoju", "Bo szukał sowy", "Bo chciał zobaczyć gwiazdy"], answer: "Bo szukał spokoju" },
+          { id: "rq-50-2", question: "Dlaczego Żubr się zgubił?",
+            options: ["Bo nie patrzył na mapę", "Bo padał deszcz", "Bo sowa źle pokazała drogę"], answer: "Bo nie patrzył na mapę" },
+          { id: "rq-50-3", question: "Co usłyszał Żubr?",
+            options: ["Wiatr", "Sowę", "Samochód"], answer: "Wiatr" },
+          { id: "rq-50-4", question: "Jak czuł się Żubr, kiedy wrócił do miasta?",
+            options: ["Był zmęczony, ale szczęśliwy", "Był smutny i zły", "Był chory"], answer: "Był zmęczony, ale szczęśliwy" }
         ]
       }
     ],
@@ -3962,6 +5120,22 @@ export const POLISH_LESSONS = [
         ]
       }
     ],
+    readings: [
+      {
+        id: "r-52-1",
+        title: "Za dużo zwierząt",
+        paragraphs: [
+          "Mam psa i dwa koty. Mój pies jest duży, a koty są małe. Rano karmię psa i koty.",
+          "Moja córka ma chomika, ale chce mieć też królika. Mówię: „Nie, to za dużo!” A mój mąż mówi: „Ja chcę papugę!”"
+        ],
+        questions: [
+          { id: "rq-52-1-1", question: "Quel animal la fille voudrait-elle en plus ?",
+            options: ["Un lapin", "Un hamster", "Un chat"], answer: "Un lapin" },
+          { id: "rq-52-1-2", question: "Qui voudrait un perroquet ?",
+            options: ["Le mari", "La fille", "Le fils"], answer: "Le mari" }
+        ]
+      }
+    ],
     productions: [
       { id: "p-52-1", prompt: "Traduis : « J'ai un chien. »",
         answers: ["Mam psa.", "Ja mam psa."],
@@ -4038,6 +5212,23 @@ export const POLISH_LESSONS = [
           { who: "A", pl: "Czy oni mają zwierzęta?", fr: "Ont-ils des animaux ?" },
           { who: "B", pl: "Tak, mają kury i dwa konie.", fr: "Oui, ils ont des poules et deux chevaux.",
             target: true, wordBank: ["Tak", "mają", "kury", "i", "dwa", "konie", "koń"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-53-1",
+        title: "U dziadków na wsi",
+        paragraphs: [
+          "Moi dziadkowie mieszkają na wsi. Mają cztery krowy, dwa konie i dziesięć kur. Mają też koguta.",
+          "Kogut śpiewa o piątej rano. Dziadek lubi koguta, ale ja nie. W weekend chcę długo spać!",
+          "Rano babcia karmi kury, a dziadek idzie do stodoły, bo tam są krowy. Ja karmię konie. One bardzo lubią jabłka."
+        ],
+        questions: [
+          { id: "rq-53-1-1", question: "Combien de chevaux ont les grands-parents ?",
+            options: ["Deux", "Quatre", "Dix"], answer: "Deux" },
+          { id: "rq-53-1-2", question: "Pourquoi le narrateur n'aime-t-il pas le coq ?",
+            options: ["Il chante trop tôt", "Il mange les pommes", "Il fait peur aux poules"], answer: "Il chante trop tôt" }
         ]
       }
     ],
@@ -4121,6 +5312,26 @@ export const POLISH_LESSONS = [
         ]
       }
     ],
+    readings: [
+      {
+        id: "r-54-1",
+        title: "Niedziela w zoo",
+        questionLang: "pl",
+        paragraphs: [
+          "W niedzielę byliśmy w zoo. Najpierw zobaczyliśmy słonie. „Słoń jest większy niż nasz samochód!”, powiedziała córka. Potem długo patrzyła na żyrafy, bo żyrafa jest wyższa od naszego domu.",
+          "Syn wolał drapieżniki i długo czekał na geparda. Powiedział mi: „Gepard jest najszybszym zwierzęciem na świecie!” Ale gepard spał, lew też spał, a tygrysa nie było. Syn był trochę smutny.",
+          "Najlepsze były małpy. Jedna mała małpa wzięła mój bilet i go zjadła! Dzieci były bardzo zadowolone. Wieczorem wszyscy byliśmy bardzo zmęczeni. W domu zapytałem: „Które zwierzę jest najlepsze na świecie?” Powiedziały razem: „Nasz pies!”"
+        ],
+        questions: [
+          { id: "rq-54-1-1", question: "Co robił gepard?",
+            options: ["Spał", "Biegał", "Jadł mięso"], answer: "Spał" },
+          { id: "rq-54-1-2", question: "Co zrobiła mała małpa?",
+            options: ["Zjadła bilet", "Wzięła telefon", "Spała na drzewie"], answer: "Zjadła bilet" },
+          { id: "rq-54-1-3", question: "Jakie zwierzę dzieci lubią najbardziej?",
+            options: ["Psa", "Małpę", "Żyrafę"], answer: "Psa" }
+        ]
+      }
+    ],
     productions: [
       { id: "p-54-1", prompt: "Traduis : « Le tigre est plus grand que le chat. »",
         answers: ["Tygrys jest większy niż kot.", "Tygrys jest większy od kota."],
@@ -4196,6 +5407,28 @@ export const POLISH_LESSONS = [
           { who: "A", pl: "A czy są tam wilki?", fr: "Et y a-t-il des loups là-bas ?" },
           { who: "B", pl: "Nie, tutaj nie ma wilków.", fr: "Non, il n'y a pas de loups ici.",
             target: true, wordBank: ["Nie", "tutaj", "nie", "ma", "wilków", "wilki"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-55-1",
+        title: "Ślady w lesie",
+        questionLang: "pl",
+        paragraphs: [
+          "Wczoraj byliśmy w lesie z dziadkiem. Dziadek zna tam wszystkie zwierzęta. Powiedział nam: „W tym lesie nie ma już wilków, ale jest dużo saren, kilka jeleni i kilka dzików.” Szliśmy wolno i nie rozmawialiśmy, bo zwierzęta bardzo dobrze słyszą.",
+          "Najpierw zobaczyliśmy wiewiórkę na drzewie. Siedziała bardzo wysoko i jadła. Potem Kuba zobaczył ślady. „To jest wilk!”, powiedział. Dziadek długo patrzył na ślady. „Nie, to jest pies. Pan Nowak codziennie chodzi tu z psem.” Kuba był trochę smutny.",
+          "Pod dużym drzewem spał mały jeż. Zosia chciała wziąć go do domu. „Nie wolno”, powiedział dziadek. „Las to jego dom.” Zosia dała mu jabłko. Wieczorem zapytała: „Dziadku, czy jeże lubią jabłka?” „Nie bardzo”, powiedział dziadek, „ale sarny lubią jabłka. Dzisiaj jakaś sarna będzie bardzo szczęśliwa!”"
+        ],
+        questions: [
+          { id: "rq-55-1-1", question: "Jakich zwierząt nie ma w tym lesie?",
+            options: ["Wilków", "Saren", "Dzików"], answer: "Wilków" },
+          { id: "rq-55-1-2", question: "Dlaczego nikt nie rozmawiał?",
+            options: ["Bo zwierzęta dobrze słyszą", "Bo dziadek spał", "Bo wszyscy byli zmęczeni"], answer: "Bo zwierzęta dobrze słyszą" },
+          { id: "rq-55-1-3", question: "Jakie zwierzę zrobiło te ślady?",
+            options: ["Pies pana Nowaka", "Wilk", "Sarna"], answer: "Pies pana Nowaka" },
+          { id: "rq-55-1-4", question: "Co Zosia dała jeżowi?",
+            options: ["Jabłko", "Mleko", "Nowy dom"], answer: "Jabłko" }
         ]
       }
     ],
@@ -7284,6 +8517,23 @@ export const POLISH_LESSONS = [
         ]
       }
     ],
+    readings: [
+      {
+        id: "r-82-1",
+        title: "Moja rodzina",
+        paragraphs: [
+          "Mam na imię Ewa. Mieszkam w Krakowie. Mam brata i siostrę.",
+          "Mój brat mieszka we Francji i dobrze mówi po francusku. Moja siostra mieszka w Polsce. Często słucha muzyki.",
+          "Moja mama rozumie po francusku, ale tata nic nie rozumie. Zawsze pyta: „Co on mówi?”"
+        ],
+        questions: [
+          { id: "rq-82-1-1", question: "Où habite le frère d'Ewa ?",
+            options: ["En France", "À Cracovie", "En Allemagne"], answer: "En France" },
+          { id: "rq-82-1-2", question: "Qui ne comprend pas le français ?",
+            options: ["Son père", "Sa mère", "Son frère"], answer: "Son père" }
+        ]
+      }
+    ],
     productions: [
       { id: "p-82-1", prompt: "Traduis : « Nous habitons en Pologne. »",
         answers: ["Mieszkamy w Polsce.", "My mieszkamy w Polsce."],
@@ -7366,6 +8616,22 @@ export const POLISH_LESSONS = [
           { who: "A", pl: "Ja pracuję i dużo podróżuję.", fr: "Moi, je travaille et je voyage beaucoup." },
           { who: "B", pl: "Ja też lubię podróżować!", fr: "Moi aussi, j'aime voyager !",
             target: true, wordBank: ["Ja", "też", "lubię", "podróżować", "podróżuję", "lubisz"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-83-1",
+        title: "Adam i Anna",
+        paragraphs: [
+          "Adam mieszka w Warszawie i pracuje w szkole. Anna to jego żona. Ona studiuje i też trochę pracuje.",
+          "Adam i Anna lubią podróżować. Dzisiaj jadą do Francji. Anna bierze książkę, a Adam bierze trzy swetry. On zawsze bierze za dużo!"
+        ],
+        questions: [
+          { id: "rq-83-1-1", question: "Que fait Anna ?",
+            options: ["Elle étudie et travaille un peu", "Elle travaille dans une école", "Elle écrit des livres"], answer: "Elle étudie et travaille un peu" },
+          { id: "rq-83-1-2", question: "Que prend Adam pour le voyage ?",
+            options: ["Trois pulls", "Un livre", "Trois livres"], answer: "Trois pulls" }
         ]
       }
     ],
@@ -7454,6 +8720,23 @@ export const POLISH_LESSONS = [
         ]
       }
     ],
+    readings: [
+      {
+        id: "r-84-1",
+        title: "W hotelu",
+        paragraphs: [
+          "Nazywam się Marek Kowalski i pracuję w hotelu.",
+          "Pani Dubois jest z Francji i bardzo dobrze mówi po polsku. Pan Rossi jest z Włoch. Mówi tylko trochę, ale dobrze rozumie.",
+          "Pani Dubois płaci kartą, a pan Rossi zawsze ma gotówkę. Państwo Kowalscy nie płacą. To moi rodzice!"
+        ],
+        questions: [
+          { id: "rq-84-1-1", question: "Comment paie Mme Dubois ?",
+            options: ["Par carte", "En liquide", "Elle ne paie pas"], answer: "Par carte" },
+          { id: "rq-84-1-2", question: "Pourquoi M. et Mme Kowalski ne paient-ils pas ?",
+            options: ["Ce sont les parents de Marek", "Ils n'ont pas de carte", "Ils travaillent à l'hôtel"], answer: "Ce sont les parents de Marek" }
+        ]
+      }
+    ],
     productions: [
       { id: "p-84-1", prompt: "Demande poliment à une femme : « Parlez-vous français ? »",
         answers: ["Czy pani mówi po francusku?", "Czy mówi pani po francusku?", "Mówi pani po francusku?", "Pani mówi po francusku?"],
@@ -7536,6 +8819,23 @@ export const POLISH_LESSONS = [
           { who: "A", pl: "Dlaczego ona nic nie mówi?", fr: "Pourquoi ne dit-elle rien ?" },
           { who: "B", pl: "Bo nie rozumie po francusku.", fr: "Parce qu'elle ne comprend pas le français.",
             target: true, wordBank: ["Bo", "nie", "rozumie", "po", "francusku", "rozumiem", "ale"] }
+        ]
+      }
+    ],
+    readings: [
+      {
+        id: "r-85-1",
+        title: "Kiedy masz czas?",
+        paragraphs: [
+          "Ola i Tomek mieszkają w Krakowie. Ola pracuje w szkole, a Tomek w hotelu.",
+          "Ola pyta: „Kiedy masz czas?” Tomek mówi: „Dzisiaj nie, bo pracuję.” Ola pyta: „A jutro?”",
+          "Tomek mówi: „Jutro tak! Co robimy?” Ola mówi: „Pijemy kawę i mówimy tylko po francusku!”"
+        ],
+        questions: [
+          { id: "rq-85-1-1", question: "Pourquoi Tomek n'est-il pas libre aujourd'hui ?",
+            options: ["Parce qu'il travaille", "Parce qu'il attend Ola", "Parce qu'il voyage"], answer: "Parce qu'il travaille" },
+          { id: "rq-85-1-2", question: "Que vont-ils faire demain ?",
+            options: ["Boire un café et parler français", "Lire des livres à l'école", "Travailler à l'hôtel"], answer: "Boire un café et parler français" }
         ]
       }
     ],

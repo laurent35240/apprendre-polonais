@@ -73,9 +73,9 @@ function earlierSeenIds(currentOrder) {
   return ids;
 }
 
-// Seuil d'auto-lecture d'un passage de compréhension, en mots. Les 3 premières
-// lectures du corpus font 45 à 55 mots : elles restent auto-lues. Les textes
-// B1/B2 (~220 mots) passent au-dessus et attendent un clic.
+// Seuil d'auto-lecture d'un passage de compréhension, en mots. Les lectures
+// s'allongent avec `order` (30 mots à la leçon 12, 180 et plus dès la 62) : les
+// plus courtes sont auto-lues, les autres attendent un clic.
 var AUTOPLAY_MAX_WORDS = 80;
 
 // Construit une session pour une leçon.

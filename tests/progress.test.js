@@ -422,7 +422,7 @@ describe("exercise-renderers.js n'enregistre pas d'item SRS irrésoluble", () =>
   // Le tri par type ne peut pas vivre dans progress.js (en amont d'exercises.js
   // dans le DAG, donc sans accès à l'index) : il vit dans le renderer. Faute de
   // pouvoir l'exécuter sans piloter tout le DOM d'une session, on verrouille la
-  // forme du code, comme pour app.js ci-dessous. Les ids `rq-*` (questions de
+  // forme du code, comme pour app.js ci-dessous. Les ids `d-*` (dialogues), `rq-*` (questions de
   // compréhension) et `p-*` (productions) n'existent pas dans l'index : un
   // SRS.record ici volerait des places de révision, buildReviewSession
   // tronquant à 15 avant de filtrer les ids irrésolubles.
@@ -431,8 +431,9 @@ describe("exercise-renderers.js n'enregistre pas d'item SRS irrésoluble", () =>
     "utf8"
   );
 
-  it("reading et write sont routés vers l'intention XP-seule", () => {
+  it("dialogue, reading et write sont routés vers l'intention XP-seule", () => {
     const bloc = src.slice(src.indexOf("var horsSrs"), src.indexOf("if (correct)"));
+    expect(bloc).toMatch(/ex\.type === "dialogue"/);
     expect(bloc).toMatch(/ex\.type === "reading"/);
     expect(bloc).toMatch(/ex\.type === "write"/);
     expect(bloc).toMatch(/Progress\.storyAnswerRecorded\(correct\)/);

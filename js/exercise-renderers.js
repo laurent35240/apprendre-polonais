@@ -1152,8 +1152,8 @@ function recordAndFeedback(ex, correct, _score, customMsg) {
   // mémoire, non persisté — le sortir dans progress.js mélangerait les
   // responsabilités.
   // Certaines réponses ne sont PAS des clés SRS et passent par l'intention
-  // XP-seule : les épreuves d'histoire (ids `st-*`), mais aussi les questions
-  // de compréhension (`rq-*`) et les productions libres (`p-*`). Aucun de ces
+  // XP-seule : les épreuves d'histoire (ids `st-*`), mais aussi les dialogues
+  // (`d-*`), les questions de compréhension (`rq-*`) et les productions (`p-*`). Aucun de ces
   // ids n'existe dans l'index d'exercices (`Exercises.buildIndex` ne parcourt
   // que `vocabulary` et `sentences`), donc les enregistrer créerait du poids
   // mort dans localStorage et dans Firestore — et pire : `buildReviewSession`
@@ -1162,7 +1162,10 @@ function recordAndFeedback(ex, correct, _score, customMsg) {
   // Le garde vit ici et pas dans progress.js, qui est en AMONT d'exercises.js
   // dans le DAG et ne peut donc pas interroger l'index.
   var horsSrs =
-    session.meta.kind === "story" || ex.type === "reading" || ex.type === "write";
+    session.meta.kind === "story" ||
+    ex.type === "dialogue" ||
+    ex.type === "reading" ||
+    ex.type === "write";
   var res = horsSrs
     ? Progress.storyAnswerRecorded(correct)
     : Progress.answerRecorded(ex.itemId, correct);

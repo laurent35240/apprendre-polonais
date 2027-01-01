@@ -29,10 +29,10 @@
 
 /** @type {Story[]} */
 export const POLISH_STORIES = [
-  /* ====================== Sentier 2 — le quotidien ==================== */
+  /* ====================== Sentier 3 — le quotidien ==================== */
   {
     id: "story-2-restauracja",
-    trailIndex: 1,
+    trailIndex: 2,
     icon: "🍽️",
     title: "Spotkanie w restauracji",
     titleFr: "Rencontre au restaurant",
@@ -202,10 +202,10 @@ export const POLISH_STORIES = [
       }
     ]
   },
-  /* ======================== Sentier 4 — le foyer ======================= */
+  /* ======================== Sentier 5 — le foyer ======================= */
   {
     id: "story-3-wizyta",
-    trailIndex: 3,
+    trailIndex: 4,
     icon: "🦅",
     title: "Wizyta u Żubra",
     titleFr: "La visite chez Żubr",
@@ -395,15 +395,15 @@ export const POLISH_STORIES = [
   },
 
   /* ==================== Sentier 15 — la culture ======================= */
-  /* Capstone du sentier 15. Elle rejoue volontairement ce que les leçons
-     71-75 viennent d'enseigner : participes adverbiaux (słuchając,
+  /* Capstone du sentier 16. Elle rejoue volontairement ce que les leçons
+     76-80 viennent d'enseigner : participes adverbiaux (słuchając,
      usłyszawszy), numéraux personnels (trzech krytyków), diminutifs (kawka,
      ciastka), corrélation im… tym…, et deux tournures familières (spoko,
      dawać sobie radę). Les répliques sont plus longues que dans les deux
      premières histoires : le niveau visé est B1/B2, pas A2. */
   {
     id: "story-4-filharmonia",
-    trailIndex: 14,
+    trailIndex: 15,
     icon: "🎻",
     title: "Wieczór w filharmonii",
     titleFr: "Une soirée à la philharmonie",
@@ -514,7 +514,7 @@ export const POLISH_STORIES = [
     ]
   },
   /* ================= Sentier 16 — le sentier des voix ================= */
-  /* Révise ce que le sentier 16 vient d'enseigner, dans l'ordre où il l'a
+  /* Révise ce que le sentier 17 vient d'enseigner, dans l'ordre où il l'a
      enseigné : voix impersonnelle en -no/-to (podpisano, odzyskano, pokazywano),
      participe actif en -ący (strajkujący), passif imperfectif (jest pokazywana),
      `się` impersonnel (idzie się, mówi się), irréel du passé (gdyby nie…,
@@ -524,7 +524,7 @@ export const POLISH_STORIES = [
      warunkiem że) et l'opposition déterminé / indéterminé (idzie się / jeżdżę). */
   {
     id: "story-15-gdansk",
-    trailIndex: 15,
+    trailIndex: 16,
     icon: "⚓",
     title: "Brama numer dwa",
     titleFr: "La porte numéro deux",
@@ -635,7 +635,7 @@ export const POLISH_STORIES = [
     ]
   },
   /* ============== Sentier 17 — le sentier de l'installation ============== */
-  /* Révise ce que le sentier 17 vient d'enseigner, dans l'ordre où il l'a
+  /* Révise ce que le sentier 18 vient d'enseigner, dans l'ordre où il l'a
      enseigné : verbes de position (stoi, wisi, postawić, położyć, powiesić),
      swój contre twój, registre formel (Pani, proszę), niech et l'impératif en
      -my (chodźmy), fractions et pourcentages (połowa, półtora, procent),
@@ -644,7 +644,7 @@ export const POLISH_STORIES = [
      przeprowadzić się). */
   {
     id: "story-16-klucze",
-    trailIndex: 16,
+    trailIndex: 17,
     icon: "🔑",
     title: "Nowe klucze",
     titleFr: "Les nouvelles clés",

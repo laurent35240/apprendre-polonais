@@ -24,7 +24,7 @@ démarrage. L'app est en modules ES : ouvrir `index.html` directement dans le
 navigateur ne fonctionne pas, il faut passer par le serveur `npm run dev`.
 
 ```bash
-npm test           # 353 tests (+ 10 it.skip volontaires), ~1,8 s
+npm test           # 383 tests, aucun ignoré, ~1,5 s
 npm run typecheck  # vérification de types (JSDoc + tsc), doit valoir 0
 npm run build      # → dist/
 npm run preview    # sert dist/ sur http://localhost:4173/apprendre-polonais/
@@ -50,7 +50,7 @@ dans ⚙️ Réglages reste alors la seule façon de la transporter.
 
 ## 🎯 Comment ça marche
 
-- **Parcours de 85 leçons** regroupées en **17 sentiers** de 5 leçons
+- **Parcours de 90 leçons** regroupées en **18 sentiers** de 5 leçons
   (chacun avec son nom et son emoji), qui se débloquent l'un après l'autre.
   Chaque leçon commence par une intro type Assimil (dialogue, notes de
   grammaire, vocabulaire avec audio), puis une session d'exercices.

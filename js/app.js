@@ -29,22 +29,23 @@ var clear = UI.clear;
 // Regroupement des leçons en « sentiers » de 5 (purement visuel).
 var TRAILS = [
   { name: "Le sentier des débuts", icon: "🌱" },     // 1–5   salutations, présentation, PRONOMS (nominatif), pays/nationalités, famille
-  { name: "Le sentier du quotidien", icon: "🏡" },   // 6–10  nombres (x3), restaurant, shopping
-  { name: "Le sentier des fondations", icon: "🧱" },  // 11–15 sons et accent, présent -am/-em, présent -ę/-esz et -ować, PAN/PANI, questions et petits mots
-  { name: "Le sentier du foyer", icon: "🐾" },       // 16–20 verbes du quotidien, modaux, loisirs, maison/locatif, ANIMAUX DE COMPAGNIE
-  { name: "Le sentier du calendrier", icon: "⏰" },   // 21–25 temps/routine, heure, calendrier, dates, génitif
-  { name: "Le sentier de la ferme", icon: "🐄" },    // 26–30 cuisine, futur, couleurs/adjectif, pluriel, ANIMAUX DE LA FERME
-  { name: "Le sentier du miroir", icon: "🪞" },      // 31–35 adjectif décliné (x2), sentiments, passé, aspect approfondi
-  { name: "Le sentier de la ville", icon: "🏙️" },    // 36–40 routine/się, santé, apparence, impératif, ville
-  { name: "Le sentier des rencontres", icon: "🌍" }, // 41–45 instrumental, voyage, téléphone/internet, datif, fêtes
-  { name: "Le sentier des grands horizons", icon: "🌄" }, // 46–50 vocatif, pronoms déclinés (x2), comparatif, ANIMAUX DU MONDE
-  { name: "Le sentier de la forêt", icon: "🌲" },    // 51–55 météo, nature, ANIMAUX DE LA FORÊT, conditionnel poli, relatives
-  { name: "Le sentier du récit", icon: "📖" },       // 56–60 opinion, cause/but, concession, discours indirect, récit
-  { name: "Le sentier du monde", icon: "🌐" },       // 61–65 compréhension de texte, voyage avancé, entretien d'embauche, bien-être, critique de film
-  { name: "Le sentier du pays", icon: "🗺️" },        // 66–70 géographie, histoire, politique, institutions religieuses/traditions, écologie
-  { name: "Le sentier de la culture", icon: "🎭" },  // 71–75 cuisine, littérature/Nobel, Chopin, sport, idiomes et humour
-  { name: "Le sentier des voix", icon: "🎙️" },     // 76–80 cinéma, théâtre/arts, Solidarność, régions/minorités, art de la conversation (capstone)
-  { name: "Le sentier de l'installation", icon: "🔑" } // 81–85 logement, administration, banque, médias, voisins et relations
+  { name: "Le sentier du sac à dos", icon: "🎒" },   // 6–10  ce/cette (ten, ta, to), possessifs (twój, nasz, wasz, jego, jej, ich), czyj, tamten, négation simple
+  { name: "Le sentier du quotidien", icon: "🏡" },   // 11–15  nombres (x3), restaurant, shopping
+  { name: "Le sentier des fondations", icon: "🧱" },  // 16–20 sons et accent, présent -am/-em, présent -ę/-esz et -ować, PAN/PANI, questions et petits mots
+  { name: "Le sentier du foyer", icon: "🐾" },       // 21–25 verbes du quotidien, modaux, loisirs, maison/locatif, ANIMAUX DE COMPAGNIE
+  { name: "Le sentier du calendrier", icon: "⏰" },   // 26–30 temps/routine, heure, calendrier, dates, génitif
+  { name: "Le sentier de la ferme", icon: "🐄" },    // 31–35 cuisine, futur, couleurs/adjectif, pluriel, ANIMAUX DE LA FERME
+  { name: "Le sentier du miroir", icon: "🪞" },      // 36–40 adjectif décliné (x2), sentiments, passé, aspect approfondi
+  { name: "Le sentier de la ville", icon: "🏙️" },    // 41–45 routine/się, santé, apparence, impératif, ville
+  { name: "Le sentier des rencontres", icon: "🌍" }, // 46–50 instrumental, voyage, téléphone/internet, datif, fêtes
+  { name: "Le sentier des grands horizons", icon: "🌄" }, // 51–55 vocatif, pronoms déclinés (x2), comparatif, ANIMAUX DU MONDE
+  { name: "Le sentier de la forêt", icon: "🌲" },    // 56–60 météo, nature, ANIMAUX DE LA FORÊT, conditionnel poli, relatives
+  { name: "Le sentier du récit", icon: "📖" },       // 61–65 opinion, cause/but, concession, discours indirect, récit
+  { name: "Le sentier du monde", icon: "🌐" },       // 66–70 compréhension de texte, voyage avancé, entretien d'embauche, bien-être, critique de film
+  { name: "Le sentier du pays", icon: "🗺️" },        // 71–75 géographie, histoire, politique, institutions religieuses/traditions, écologie
+  { name: "Le sentier de la culture", icon: "🎭" },  // 76–80 cuisine, littérature/Nobel, Chopin, sport, idiomes et humour
+  { name: "Le sentier des voix", icon: "🎙️" },     // 81–85 cinéma, théâtre/arts, Solidarność, régions/minorités, art de la conversation (capstone)
+  { name: "Le sentier de l'installation", icon: "🔑" } // 86–90 logement, administration, banque, médias, voisins et relations
 ];
 var TRAIL_SIZE = 5;
 // Ouverture forcée par l'utilisateur (en mémoire, non persistée) : index -> bool

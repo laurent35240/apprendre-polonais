@@ -137,7 +137,9 @@ describe("chargement de la fixture réaliste", () => {
     // lesson-81..85 (« Les fondations », insérées juste après lesson-24) : la
     // première suit une leçon `completed` → +1 `available`, les autres → +4
     // `locked`. Les `order` cités ci-dessus sont ceux d'avant cette insertion.
-    expect(parStatut).toEqual({ completed: 29, available: 9, locked: 47 });
+    // lesson-86..90 (« Le sac à dos », orders 6-10, insérées juste après
+    // lesson-03, `completed`) : même effet, +1 `available` et +4 `locked`.
+    expect(parStatut).toEqual({ completed: 29, available: 10, locked: 51 });
   });
 
   it("rolloverDay est un no-op : todayDate vaut déjà l'ancre", () => {
@@ -176,15 +178,15 @@ describe("premier lancement (localStorage vide)", () => {
 /* ==================== la chaîne de déverrouillage ======================= */
 describe("ensureLessonStatuses", () => {
   // LE cas discriminant, choisi pour que le tri par `order` soit la seule
-  // implémentation qui passe. `lesson-05` a order 9 ; son successeur par ORDER
-  // est `lesson-24` (order 10, position physique 23), alors que son successeur
-  // PHYSIQUE est `lesson-06` (order 16). Un déverrouillage fondé sur la position
+  // implémentation qui passe. `lesson-05` a order 14 ; son successeur par ORDER
+  // est `lesson-24` (order 15, position physique 23), alors que son successeur
+  // PHYSIQUE est `lesson-06` (order 21). Un déverrouillage fondé sur la position
   // ouvrirait donc lesson-06 — vérifié par mutation : retirer le `.sort()` de
   // ensureLessonStatuses fait bien rougir ce test.
   it("déverrouille par ORDER et non par position dans le tableau", () => {
     const parOrder = [...POLISH_LESSONS].sort((a, b) => a.order - b.order);
     const idx = parOrder.findIndex((l) => l.id === "lesson-05");
-    expect(parOrder[idx].order).toBe(9);
+    expect(parOrder[idx].order).toBe(14);
     expect(parOrder[idx + 1].id).toBe("lesson-24"); // successeur par order
     expect(POLISH_LESSONS[POLISH_LESSONS.findIndex((l) => l.id === "lesson-05") + 1].id)
       .toBe("lesson-06"); // successeur physique, à NE PAS ouvrir

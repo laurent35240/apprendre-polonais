@@ -74,7 +74,7 @@ function earlierSeenIds(currentOrder) {
 }
 
 // Seuil d'auto-lecture d'un passage de compréhension, en mots. Les lectures
-// s'allongent avec `order` (30 mots à la leçon 12, 180 et plus dès la 62) : les
+// s'allongent avec `order` (30 mots à la leçon 17, 180 et plus dès la 67) : les
 // plus courtes sont auto-lues, les autres attendent un clic.
 var AUTOPLAY_MAX_WORDS = 80;
 

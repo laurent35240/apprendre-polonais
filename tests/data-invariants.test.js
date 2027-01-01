@@ -1,7 +1,7 @@
 /* =====================================================================
    INVARIANTS DE DONNÉES — data/lessons.js et data/badges.js
    ---------------------------------------------------------------------
-   Ces contraintes ne sont PAS exprimables en TypeScript (unicité sur 1374 ids,
+   Ces contraintes ne sont PAS exprimables en TypeScript (unicité sur 1455 ids,
    « exactement une ligne target », wordBank ⊇ mots(pl), clés étrangères…) :
    ce fichier est donc le seul filet possible.
    ===================================================================== */
@@ -46,22 +46,22 @@ const mots = (s) => Speech.normalize(s).split(/\s+/).filter(Boolean);
 
 /* ------------------------------ structure ---------------------------- */
 describe("structure", () => {
-  it("85 leçons, ids uniques", () => {
-    expect(POLISH_LESSONS).toHaveLength(85);
-    expect(new Set(POLISH_LESSONS.map((l) => l.id)).size).toBe(85);
+  it("90 leçons, ids uniques", () => {
+    expect(POLISH_LESSONS).toHaveLength(90);
+    expect(new Set(POLISH_LESSONS.map((l) => l.id)).size).toBe(90);
   });
 
-  it("1374 item-ids au total, tous uniques", () => {
-    expect(vocab).toHaveLength(949);
-    expect(sentences).toHaveLength(340);
-    expect(dialogues).toHaveLength(85);
-    expect(tousLesIds).toHaveLength(1374);
-    expect(new Set(tousLesIds).size).toBe(1374);
+  it("1455 item-ids au total, tous uniques", () => {
+    expect(vocab).toHaveLength(1005);
+    expect(sentences).toHaveLength(360);
+    expect(dialogues).toHaveLength(90);
+    expect(tousLesIds).toHaveLength(1455);
+    expect(new Set(tousLesIds).size).toBe(1455);
   });
 
-  it("order est exactement [1..85]", () => {
+  it("order est exactement [1..90]", () => {
     const ordres = POLISH_LESSONS.map((l) => l.order).sort((a, b) => a - b);
-    expect(ordres).toEqual(Array.from({ length: 85 }, (_, i) => i + 1));
+    expect(ordres).toEqual(Array.from({ length: 90 }, (_, i) => i + 1));
   });
 
   it("chaque leçon a 4 phrases et 2 notes de grammaire", () => {
@@ -69,8 +69,8 @@ describe("structure", () => {
       expect(l.sentences, l.id).toHaveLength(4);
       expect(l.grammarNotes, l.id).toHaveLength(2);
     }
-    expect(sentences).toHaveLength(340);
-    expect(grammarNotes).toHaveLength(170);
+    expect(sentences).toHaveLength(360);
+    expect(grammarNotes).toHaveLength(180);
   });
 
   it("les champs obligatoires sont présents partout", () => {
@@ -104,7 +104,7 @@ describe("dialogues", () => {
       expect(cibles[0].wordBank, d.id).toBeTruthy();
     }
     // makeDialogue retourne null sans cible, et session.js l'ignore en silence.
-    expect(dialogues).toHaveLength(85);
+    expect(dialogues).toHaveLength(90);
   });
 
   it("la cible est la dernière ligne, et c'est B qui parle", () => {
@@ -126,7 +126,7 @@ describe("dialogues", () => {
 
 /* ------------------------------- wordBank ---------------------------- */
 describe("wordBank", () => {
-  // 425 exercices « build » : 340 phrases + 85 répliques cibles.
+  // 450 exercices « build » : 360 phrases + 90 répliques cibles.
   const casBuild = [
     ...sentences.map((s) => ({ id: s.id, pl: s.pl, bank: s.wordBank })),
     ...dialogues.map((d) => {
@@ -135,8 +135,8 @@ describe("wordBank", () => {
     })
   ];
 
-  it("couvre tous les mots normalisés de pl (425 cas) — sinon l'exercice est insoluble", () => {
-    expect(casBuild).toHaveLength(425);
+  it("couvre tous les mots normalisés de pl (450 cas) — sinon l'exercice est insoluble", () => {
+    expect(casBuild).toHaveLength(450);
     for (const c of casBuild) {
       const banque = c.bank.map((w) => Speech.normalize(w));
       for (const m of mots(c.pl))
@@ -180,7 +180,7 @@ describe("grammaire", () => {
         n++;
       }
     }
-    expect(n).toBe(340);
+    expect(n).toBe(360);
   });
 
   it("toutes les notes de grammaire sont référencées (réciproque)", () => {
@@ -222,10 +222,10 @@ describe("hygiène textuelle", () => {
 });
 
 /* ------------- le standard de difficulté des leçons B1/B2 ------------ */
-/* Invariant borné aux leçons d'order >= 62 : c'est là que commencent les textes
+/* Invariant borné aux leçons d'order >= 67 : c'est là que commencent les textes
    suivis (sentier du monde). Avant, un seul distracteur suffit (cf. describe « wordBank »). */
-describe("difficulté des leçons B1/B2 (order >= 62)", () => {
-  const DEPUIS = 62;
+describe("difficulté des leçons B1/B2 (order >= 67)", () => {
+  const DEPUIS = 67;
   const casRecents = POLISH_LESSONS.filter((l) => l.order >= DEPUIS).flatMap((l) => [
     ...l.sentences.map((sn) => ({ id: sn.id, pl: sn.pl, bank: sn.wordBank })),
     ...(l.dialogues || []).map((d) => {
@@ -258,32 +258,32 @@ describe("difficulté des leçons B1/B2 (order >= 62)", () => {
 });
 
 /* ---------------- la progression des types d'exercices --------------- */
-/* La compréhension monte par paliers jusqu'aux textes longs de la leçon 62 : sans
+/* La compréhension monte par paliers jusqu'aux textes longs de la leçon 67 : sans
    ces bornes, on passait de 51 à 181 mots d'une leçon à la suivante. */
 describe("progression des lectures et des dialogues", () => {
   // [order min, order max, mots min, mots max, questions, langue des questions]
   const PALIERS = [
-    [12, 20, 30, 50, 2, "fr"],
-    [21, 30, 45, 70, 2, "fr"],
-    [31, 40, 65, 95, 3, "fr"],
-    [41, 45, 90, 120, 3, "fr"],
-    [46, 50, 90, 120, 3, "pl"],
-    [51, 55, 115, 140, 4, "pl"],
-    [56, 61, 135, 165, 4, "pl"],
-    [62, Infinity, 180, 260, 5, "pl"]
+    [17, 25, 30, 50, 2, "fr"],
+    [26, 35, 45, 70, 2, "fr"],
+    [36, 45, 65, 95, 3, "fr"],
+    [46, 50, 90, 120, 3, "fr"],
+    [51, 55, 90, 120, 3, "pl"],
+    [56, 60, 115, 140, 4, "pl"],
+    [61, 66, 135, 165, 4, "pl"],
+    [67, Infinity, 180, 260, 5, "pl"]
   ];
 
   it("chaque leçon a exactement un dialogue", () => {
     for (const l of POLISH_LESSONS) expect(l.dialogues, l.id).toHaveLength(1);
   });
 
-  it("pas de lecture avant la leçon 12, où commence la conjugaison du présent", () => {
-    for (const l of POLISH_LESSONS.filter((x) => x.order < 12))
+  it("pas de lecture avant la leçon 17, où commence la conjugaison du présent", () => {
+    for (const l of POLISH_LESSONS.filter((x) => x.order < 17))
       expect(l.readings, l.id).toBeUndefined();
   });
 
   it("chaque lecture respecte la longueur et les questions de son palier", () => {
-    for (const l of POLISH_LESSONS.filter((x) => x.order >= 12)) {
+    for (const l of POLISH_LESSONS.filter((x) => x.order >= 17)) {
       const [, , min, max, nbQuestions, langue] = PALIERS.find(
         ([de, a]) => l.order >= de && l.order <= a
       );

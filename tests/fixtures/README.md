@@ -7,9 +7,9 @@ serait abandonnée par `State.validate()` (qui copie par liste blanche) tout en
 faisant échouer le test d'égalité octet. Ce fichier est donc le seul endroit où
 documenter les fixtures.
 
-## `item-ids.json` — 1374 ids
+## `item-ids.json` — 1455 ids
 
-Instantané des ids de `data/lessons.js` (949 vocabulaire + 340 phrases + 85
+Instantané des ids de `data/lessons.js` (1005 vocabulaire + 360 phrases + 90
 dialogues), dans l'ordre de déclaration et groupés par leçon. **Ce sont les clés
 de progression en localStorage** : renommer un id efface silencieusement
 l'historique SRS de ce mot chez l'utilisateur. Le test
@@ -69,7 +69,7 @@ au chargement. Les tests de rollover avancent l'horloge eux-mêmes.
 | `items[].box` | verbatim | Préserve `{1:32, 2:114, 3:217, 4:93, 5:7}`, d'où découlent les badges |
 | `items[].dueDate`, `lastSeen` | **− 149 j** | Étalement conservé : 285 des 463 items sont dus à l'ancre |
 | `items[].seenCount`, `correctCount` | verbatim | Champs morts, mais la forme persistée ne change pas |
-| `lessons` (85 entrées) | verbatim, complétée à chaque ajout de leçon | 29 `completed`, 9 `available`, 47 `locked`, `bestScore` inclus. `lesson-19` est `locked` (son prédécesseur par `order` courant, `lesson-44`, ne l'est pas) — c'est délibéré : la fixture doit rester cohérente avec `order`, sinon `ensureLessonStatuses()` la corrige au chargement et casse le test d'égalité octet |
+| `lessons` (90 entrées) | verbatim, complétée à chaque ajout de leçon | 29 `completed`, 10 `available`, 51 `locked`, `bestScore` inclus. `lesson-19` est `locked` (son prédécesseur par `order` courant, `lesson-44`, ne l'est pas) — c'est délibéré : la fixture doit rester cohérente avec `order`, sinon `ensureLessonStatuses()` la corrige au chargement et casse le test d'égalité octet |
 | `profile.totalXP`, `level` | verbatim (10750, 22) | |
 | `profile.createdAt` | normalisé | Un horodatage à la milliseconde trahit une habitude |
 | `streak`, `dailyGoal`, `badges`, `flags`, `settings` | verbatim, dates décalées | |
@@ -80,7 +80,7 @@ au chargement. Les tests de rollover avancent l'horloge eux-mêmes.
 - **Les 6 badges sont exactement ceux que les 17 `check()` accordent.** Les
   non accordés le sont pour de bonnes raisons : `master-tier1` exige 50 items
   en boîte 5 et il y en a **7** ; `halfway`/`graduate` exigent respectivement
-  la moitié et la totalité des leçons (85), et il y en a 29 de `completed` ;
+  la moitié et la totalité des leçons (90), et il y en a 29 de `completed` ;
   `streak-7`/`streak-30`/`streak-100` exigent plus que 5 ;
   `first-story`/`all-stories` exigent une histoire bonus terminée, absente de
   la fixture. Ce test prouve la cohérence de la fixture *et* couvre les 17
@@ -90,13 +90,13 @@ au chargement. Les tests de rollover avancent l'horloge eux-mêmes.
 
 ## `state-v1-fresh.json` — état précoce, taillé pour la chaîne de déverrouillage
 
-3 items, 9 entrées `lessons` seulement (les 76 autres doivent être créées au
-chargement), `lesson-01` à `lesson-04` terminées.
+3 items, 9 entrées `lessons` seulement (les 81 autres doivent être créées au
+chargement), `lesson-01` à `lesson-05`, `lesson-22` et `lesson-23` terminées.
 
-**Le cas discriminant** : `lesson-04` a `order` 4. `ensureLessonStatuses()` doit
-donc ouvrir la leçon d'`order` 5, qui est **`lesson-22`** — et *pas* `lesson-05`,
-qui a `order` 7. `POLISH_LESSONS` n'étant pas trié par `order`, une
-implémentation fondée sur la position physique passerait un test naïf par
+**Le cas discriminant** : `lesson-05` a `order` 14. `ensureLessonStatuses()` doit
+donc ouvrir la leçon d'`order` 15, qui est **`lesson-24`** — et *pas* `lesson-06`,
+qui la suit dans le tableau mais a `order` 21. `POLISH_LESSONS` n'étant pas
+trié par `order`, une implémentation fondée sur la position physique passerait un test naïf par
 accident. Cette fixture rend l'erreur détectable.
 
 ## `state-v2-future.json` — sauvegarde d'une version future

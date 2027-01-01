@@ -78,34 +78,34 @@ vert d'anti-aliasing, encore visible sur `zubr-head.png`).
 `State.todayStr()` utilise l'heure locale et la CI tourne en UTC.
 
 `tests/data-invariants.test.js` vérifie ce que TypeScript ne peut pas exprimer
-(unicité des 1374 ids, « exactement une ligne `target` » par dialogue,
+(unicité des 1455 ids, « exactement une ligne `target` » par dialogue,
 `wordBank ⊇ mots(pl)`, clés étrangères `grammarFocus`, `answer ∈ options` des
 lectures…). Il n'y a **aucun `it.skip`** : tout ce qui est écrit doit passer.
 
-Un de ses invariants est **borné à `order >= 62`** : « au moins 3 distracteurs
+Un de ses invariants est **borné à `order >= 67`** : « au moins 3 distracteurs
 par exercice à tuiles » et « dialogue + lecture longue + 3 productions par
 leçon ». C'est le début des leçons B1/B2 (sentier du monde). Avant cette borne,
 le minimum testé est **un** distracteur par phrase, et la convention (non testée)
-est de **2 productions** courtes par leçon à partir de l'`order` 12.
+est de **2 productions** courtes par leçon à partir de l'`order` 17.
 
 **La compréhension monte par paliers** (testé, table `PALIERS`) : chaque leçon a
-**un dialogue**, et chaque leçon **une lecture** à partir de l'`order` 12.
+**un dialogue**, et chaque leçon **une lecture** à partir de l'`order` 17.
 
 | `order` | Mots | Questions |
 |---|---|---|
-| 12–20 | 30–50 | 2, en français |
-| 21–30 | 45–70 | 2, en français |
-| 31–40 | 65–95 | 3, en français |
-| 41–45 | 90–120 | 3, en français |
-| 46–50 | 90–120 | 3, en polonais |
-| 51–55 | 115–140 | 4, en polonais |
-| 56–61 | 135–165 | 4, en polonais |
-| 62 et + | 180–260 | 5, en polonais |
+| 17–25 | 30–50 | 2, en français |
+| 26–35 | 45–70 | 2, en français |
+| 36–45 | 65–95 | 3, en français |
+| 46–50 | 90–120 | 3, en français |
+| 51–55 | 90–120 | 3, en polonais |
+| 56–60 | 115–140 | 4, en polonais |
+| 61–66 | 135–165 | 4, en polonais |
+| 67 et + | 180–260 | 5, en polonais |
 
 Un texte n'emploie que la grammaire **déjà enseignée** à son `order` (pas de passé
-avant 34, pas de `który` avant 55) et presque aucun mot nouveau : aucun test ne le voit.
+avant 39, pas de `który` avant 60) et presque aucun mot nouveau : aucun test ne le voit.
 
-`tests/fixtures/item-ids.json` fige les 1374 ids. Ce sont les **clés SRS en
+`tests/fixtures/item-ids.json` fige les 1455 ids. Ce sont les **clés SRS en
 localStorage** : renommer un id efface la progression de l'utilisateur sur ce
 mot, et ce fichier rend l'accident visible en revue.
 
@@ -367,8 +367,8 @@ existantes l'imposent — ne pas essayer de les contourner :
 1. `js/app.js` découpe les leçons triées en paquets **rigides de 5**
    (`TRAIL_SIZE`) : une leçon insérée décale tous les sentiers suivants et
    désynchronise les libellés du tableau `TRAILS`.
-2. `tests/data-invariants.test.js` verrouille « 85 leçons », « `order` est
-   exactement [1..85] » et « 1374 item-ids, aucun renommé ».
+2. `tests/data-invariants.test.js` verrouille « 90 leçons », « `order` est
+   exactement [1..90] » et « 1455 item-ids, aucun renommé ».
 3. `State.ensureLessonStatuses()` est une chaîne de déverrouillage **linéaire** :
    une histoire dedans bloquerait le sentier suivant.
 
@@ -441,7 +441,7 @@ d'écran annonce ainsi « qui parle » avant « ce qu'il dit ».
 
 Invariants de contenu dans `tests/stories.test.js` : `answers ⊆ options`,
 `wordBank ⊇ mots(pl)`, `answer ∈ options` + marqueur `_____`, ids **disjoints**
-des 1374 item-ids (ils cohabitent dans la même map `localStorage`), et un test de
+des 1455 item-ids (ils cohabitent dans la même map `localStorage`), et un test de
 bout en bout qui vérifie que la bonne réponse de chaque épreuve est bien acceptée
 par `Exercises.check`.
 
@@ -453,7 +453,7 @@ All lesson content lives in `data/lessons.js` (bonus stories live in `data/stori
 présentation de la leçon (`js/app.js`) **et** dans le retour après chaque réponse
 (`showFeedback`). Pour un verbe, `fr` précise entre parenthèses le cas demandé, le
 partenaire d'aspect ou les deux premières personnes. Obligatoire à partir de
-l'`order` 62 ; avant, il manque encore surtout sur les noms concrets.
+l'`order` 67 ; avant, il manque encore surtout sur les noms concrets.
 
 **`wordBank` field on sentences:** used by the `build` exercise (reconstruct the sentence from tiles). It should contain the real sentence words **plus distractors** (wrong but plausible alternatives). The `cloze` exercise (fill-in-the-blank) always derives its words from `sentence.pl` directly — distractors in `wordBank` are ignored there.
 
@@ -467,7 +467,7 @@ synonyme entre dans le même trou (*bo* / *ponieważ*), le lister dans
 français ne trahit pas, préciser « (un homme parle) » dans `fr` (testé).
 
 Les distracteurs sont le seul levier de difficulté de cet exercice : sans eux, le
-`build` n'est qu'une remise en ordre. Depuis l'`order` 62 le standard est de **3
+`build` n'est qu'une remise en ordre. Depuis l'`order` 67 le standard est de **3
 à 4 pièges grammaticaux** par phrase (mauvais cas, mauvais aspect, accord de
 genre ou de nombre, forme verbale concurrente, préposition concurrente), et un
 test le vérifie. Quatre contraintes à respecter, toutes verrouillées :
@@ -492,7 +492,7 @@ met dans la banque. Mesuré à 15 tuiles, le repli sur 3 lignes reste propre.
 
 **`dialogues` field on a lesson:** powers the `dialogue` exercise (reconstruct one reply of a mini-dialogue in context). Shape: `{ id, title, lines: [{ who: "A"|"B", pl, fr, target?, wordBank? }] }`. Exactly **one** line must have `target: true` — that's the reply the learner rebuilds from a tile bank (`wordBank` follows the same real-words-plus-distractors rule as `build`; the correct tiles in order must equal the target `pl` after `normalize`). The other lines are shown as context bubbles with audio. Reuses the `build` answer-checking path (`js/exercises.js` `check`). Rendered by `renderDialogue` (`js/exercise-renderers.js`), styled `.dialogue*` (`css/styles.css`).
 
-**`readings` field on a lesson (dès l'`order` 12):** powers the `reading` exercise
+**`readings` field on a lesson (dès l'`order` 17):** powers the `reading` exercise
 (compréhension écrite). Shape: `{ id, title, paragraphs: string[], questionLang?:
 "pl"|"fr", questions: [{ id, question, options, answer }] }`. `js/session.js`
 génère **un exercice par question**, si bien que le passage reste affiché d'une
@@ -500,8 +500,8 @@ question à l'autre — c'est voulu, on doit pouvoir y revenir. `answer` doit ê
 strictement l'une des `options` (verrouillé par `data-invariants`).
 
 - `questionLang` gouverne la langue de la **question et des options** (le passage
-  est toujours en polonais). Absent = `"fr"`, le régime des orders 12
-  à 45 ; `"pl"` prend le relais à partir de 46, où la question fait
+  est toujours en polonais). Absent = `"fr"`, le régime des orders 17
+  à 50 ; `"pl"` prend le relais à partir de 51, où la question fait
   elle aussi partie de l'épreuve. Il alimente `promptLang`/`answerLang` dans
   `makeReading`, donc les classes CSS `.prompt-text.pl` / `.option.pl`.
 - ⚠️ L'**auto-lecture** est réservée aux passages courts
@@ -535,7 +535,7 @@ générique, chaque badge a un sticker dédié (`public/assets/img/badge-<id>.pn
 même pipeline de génération que les personnages, cf. § plus haut) et sa propre
 condition. Les seuils `words-tier*`/`master-tier*` (mots rencontrés / mots en
 boîte 5) sont des **nombres choisis à la main**, pas un pourcentage dynamique
-du total réel d'items (1289 aujourd'hui) : le calculer exigerait d'importer
+du total réel d'items (1365 aujourd'hui) : le calculer exigerait d'importer
 `js/exercises.js` (`buildIndex`) dans `data/badges.js`, ce qui casserait le DAG
 (`badges` est en amont d'`exercises`). À l'inverse, `halfway`/`graduate`
 (moitié / totalité des leçons) et `all-stories` (toutes les histoires bonus)
@@ -559,18 +559,19 @@ fin de tableau).
 **Le cas facile, à préférer quand la pédagogie le permet** : ajouter **5 leçons
 en fin de parcours** avec des `order` neufs. Rien à renuméroter, aucune leçon
 reverrouillée, et le total reste un multiple de 5 — c'est ainsi que les
-trois derniers sentiers (orders 71-85) ont été ajoutés. Les étapes 2 et 4
+trois derniers sentiers (orders 76-90) ont été ajoutés. Les étapes 2 et 4
 ci-dessous tombent alors, et l'étape 5 se limite à ajouter les nouvelles clés.
 
 **L'autre option propre** : insérer un **sentier entier** (5 leçons). C'est ainsi
-que « Les fondations » occupe les orders 11-15 : +5 sur les `order` suivants, une
-entrée dans `TRAILS`, +1 sur le `trailIndex` des histoires situées après.
+que « Le sac à dos » (orders 6-10) et « Les fondations » (orders 16-20) ont été
+ajoutés : +5 sur les `order` suivants, une entrée dans `TRAILS`, +1 sur le
+`trailIndex` des histoires situées après.
 
 1. **Écrire le bloc** : `order` cible, **exactement 4** `sentences` et **2**
    `grammarNotes` (les deux référencées par un `grammarFocus`), vocabulaire avec
    `category` non vide. Vérifier que le point de grammaire employé est **déjà
    enseigné** à cet `order` — c'est la seule chose qu'aucun test ne détecte.
-   À partir de l'`order` 62, la leçon doit en plus porter `example` sur chaque
+   À partir de l'`order` 67, la leçon doit en plus porter `example` sur chaque
    entrée de vocabulaire, **1 `dialogues`**, **1 `readings`** (texte long,
    ≥ 180 mots, 5 questions, `questionLang: "pl"`), **3 `productions`** et
    **3 à 4 distracteurs** par `wordBank` : c'est le standard testé des leçons B1/B2,

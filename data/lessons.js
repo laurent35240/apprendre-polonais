@@ -377,7 +377,7 @@ export const POLISH_LESSONS = [
   /* ================================ 4 ================================ */
   {
     id: "lesson-04",
-    order: 6,
+    order: 11,
     title: "Les nombres et l'âge — liczby",
     theme: "nombres",
     mascotIntro:
@@ -446,7 +446,7 @@ export const POLISH_LESSONS = [
   /* ================================ 5 ================================ */
   {
     id: "lesson-22",
-    order: 7,
+    order: 12,
     title: "Les nombres de 11 à 20 — jedenaście do dwadzieścia",
     theme: "nombres",
     mascotIntro:
@@ -517,7 +517,7 @@ export const POLISH_LESSONS = [
   /* ================================ 6 ================================ */
   {
     id: "lesson-23",
-    order: 8,
+    order: 13,
     title: "Les dizaines et grands nombres — od dwudziestu do stu",
     theme: "nombres",
     mascotIntro:
@@ -589,7 +589,7 @@ export const POLISH_LESSONS = [
   /* ================================ 7 ================================ */
   {
     id: "lesson-05",
-    order: 9,
+    order: 14,
     title: "Au restaurant — l'accusatif",
     theme: "nourriture",
     mascotIntro:
@@ -599,7 +599,7 @@ export const POLISH_LESSONS = [
         id: "g-05-1",
         title: "L'accusatif : le cas du complément d'objet",
         explanationFr:
-          "Quand un nom est l'objet direct (ce qu'on veut / mange / voit), il change de forme. Pour les noms féminins en -a → -ę. Ex : kawa → poproszę kawę.",
+          "Quand un nom est l'objet direct (ce qu'on veut / mange / voit), il change de forme. Pour les noms féminins en -a → -ę. Ex : kawa → poproszę kawę. Les petits mots qui accompagnent ce nom changent aussi : ta → tę, moja → moją, twoja → twoją (Poproszę tę zupę).",
         examples: [
           { pl: "Poproszę kawę.", fr: "Un café, s'il vous plaît.", note: "kawa → kawę" },
           { pl: "Poproszę herbatę.", fr: "Un thé, s'il vous plaît.", note: "herbata → herbatę" }
@@ -657,7 +657,7 @@ export const POLISH_LESSONS = [
   /* ================================ 8 ================================ */
   {
     id: "lesson-06",
-    order: 16,
+    order: 21,
     title: "Les verbes du quotidien",
     theme: "verbes",
     mascotIntro:
@@ -764,7 +764,7 @@ export const POLISH_LESSONS = [
   /* ================================ 9 ================================ */
   {
     id: "lesson-07",
-    order: 19,
+    order: 24,
     title: "La maison et le lieu — le locatif",
     theme: "maison",
     mascotIntro:
@@ -859,7 +859,7 @@ export const POLISH_LESSONS = [
   /* ================================ 10 =============================== */
   {
     id: "lesson-08",
-    order: 21,
+    order: 26,
     title: "Le temps et la routine",
     theme: "temps",
     mascotIntro:
@@ -960,7 +960,7 @@ export const POLISH_LESSONS = [
   /* ================================ 11 =============================== */
   {
     id: "lesson-11",
-    order: 23,
+    order: 28,
     title: "Le calendrier — jours et mois",
     theme: "calendrier",
     mascotIntro:
@@ -1063,7 +1063,7 @@ export const POLISH_LESSONS = [
   /* ================================ 12 =============================== */
   {
     id: "lesson-09",
-    order: 25,
+    order: 30,
     title: "Les courses et les quantités — le génitif",
     theme: "courses",
     mascotIntro:
@@ -1158,7 +1158,7 @@ export const POLISH_LESSONS = [
   /* ================================ 13 =============================== */
   {
     id: "lesson-10",
-    order: 27,
+    order: 32,
     title: "Projets et futur — l'aspect verbal",
     theme: "futur",
     mascotIntro:
@@ -1260,7 +1260,7 @@ export const POLISH_LESSONS = [
   /* ================================ 14 =============================== */
   {
     id: "lesson-12",
-    order: 28,
+    order: 33,
     title: "Les couleurs et les descriptions — l'adjectif",
     theme: "adjectifs",
     mascotIntro:
@@ -1367,7 +1367,7 @@ export const POLISH_LESSONS = [
   /* ================================ 15 =============================== */
   {
     id: "lesson-13",
-    order: 34,
+    order: 39,
     title: "Parler d'hier — le passé",
     theme: "passé",
     mascotIntro:
@@ -1472,7 +1472,7 @@ export const POLISH_LESSONS = [
   /* ================================ 16 =============================== */
   {
     id: "lesson-14",
-    order: 36,
+    order: 41,
     title: "La routine du matin — les verbes réfléchis (się)",
     theme: "routine",
     mascotIntro:
@@ -1578,7 +1578,7 @@ export const POLISH_LESSONS = [
   /* ================================ 17 =============================== */
   {
     id: "lesson-15",
-    order: 37,
+    order: 42,
     title: "Le corps et la santé — chez le médecin",
     theme: "santé",
     mascotIntro:
@@ -1676,7 +1676,7 @@ export const POLISH_LESSONS = [
   /* ================================ 18 =============================== */
   {
     id: "lesson-16",
-    order: 40,
+    order: 45,
     title: "En ville — trouver son chemin",
     theme: "ville",
     mascotIntro:
@@ -1782,7 +1782,7 @@ export const POLISH_LESSONS = [
   /* ================================ 19 =============================== */
   {
     id: "lesson-17",
-    order: 41,
+    order: 46,
     title: "Les transports — l'instrumental",
     theme: "instrumental",
     mascotIntro:
@@ -1878,7 +1878,7 @@ export const POLISH_LESSONS = [
   /* ================================ 20 =============================== */
   {
     id: "lesson-18",
-    order: 44,
+    order: 49,
     title: "Au marché et à table — le datif",
     theme: "datif",
     mascotIntro:
@@ -1980,7 +1980,7 @@ export const POLISH_LESSONS = [
   /* ================================ 21 =============================== */
   {
     id: "lesson-19",
-    order: 49,
+    order: 54,
     title: "Comparer — le comparatif et le superlatif",
     theme: "comparaisons",
     mascotIntro:
@@ -2085,7 +2085,7 @@ export const POLISH_LESSONS = [
   /* ================================ 22 =============================== */
   {
     id: "lesson-20",
-    order: 51,
+    order: 56,
     title: "La météo et les saisons",
     theme: "météo",
     mascotIntro:
@@ -2187,7 +2187,7 @@ export const POLISH_LESSONS = [
   /* ================================ 23 =============================== */
   {
     id: "lesson-21",
-    order: 54,
+    order: 59,
     title: "Au bureau et projets polis — le conditionnel",
     theme: "conditionnel",
     mascotIntro:
@@ -2296,7 +2296,7 @@ export const POLISH_LESSONS = [
   /* ======================= Vêtements ====================== */
   {
     id: "lesson-24",
-    order: 10,
+    order: 15,
     title: "Vêtements et shopping — ubrania",
     theme: "vêtements",
     mascotIntro:
@@ -2368,7 +2368,7 @@ export const POLISH_LESSONS = [
   /* ======================= Modaux ======================== */
   {
     id: "lesson-25",
-    order: 17,
+    order: 22,
     title: "Devoir, pouvoir, falloir — les modaux",
     theme: "modaux",
     mascotIntro:
@@ -2474,7 +2474,7 @@ export const POLISH_LESSONS = [
   /* ======================= Loisirs ======================= */
   {
     id: "lesson-26",
-    order: 18,
+    order: 23,
     title: "Le temps libre et les loisirs — czas wolny",
     theme: "loisirs",
     mascotIntro:
@@ -2573,7 +2573,7 @@ export const POLISH_LESSONS = [
   /* ======================= Heure ========================= */
   {
     id: "lesson-27",
-    order: 22,
+    order: 27,
     title: "L'heure précise — która godzina",
     theme: "heure",
     mascotIntro:
@@ -2673,7 +2673,7 @@ export const POLISH_LESSONS = [
   /* ======================= Dates ========================= */
   {
     id: "lesson-28",
-    order: 24,
+    order: 29,
     title: "Nombres ordinaux et dates — daty",
     theme: "dates",
     mascotIntro:
@@ -2767,7 +2767,7 @@ export const POLISH_LESSONS = [
   /* ======================= Cuisine ======================= */
   {
     id: "lesson-29",
-    order: 26,
+    order: 31,
     title: "Cuisiner et manger — w kuchni",
     theme: "cuisine",
     mascotIntro:
@@ -2869,7 +2869,7 @@ export const POLISH_LESSONS = [
   /* ======================= Pluriel ======================= */
   {
     id: "lesson-30",
-    order: 29,
+    order: 34,
     title: "Le pluriel des noms — liczba mnoga",
     theme: "pluriel",
     mascotIntro:
@@ -2963,7 +2963,7 @@ export const POLISH_LESSONS = [
   /* ================== Adjectif décliné =================== */
   {
     id: "lesson-31",
-    order: 31,
+    order: 36,
     title: "L'adjectif décliné et au pluriel",
     theme: "adjectifs",
     mascotIntro:
@@ -3067,7 +3067,7 @@ export const POLISH_LESSONS = [
   /* ======================= Sentiments ==================== */
   {
     id: "lesson-32",
-    order: 33,
+    order: 38,
     title: "Les sentiments et le caractère — uczucia",
     theme: "sentiments",
     mascotIntro:
@@ -3175,7 +3175,7 @@ export const POLISH_LESSONS = [
   /* ======================= Apparence ===================== */
   {
     id: "lesson-33",
-    order: 38,
+    order: 43,
     title: "Décrire les gens — l'apparence",
     theme: "apparence",
     mascotIntro:
@@ -3272,7 +3272,7 @@ export const POLISH_LESSONS = [
   /* ======================= Impératif ===================== */
   {
     id: "lesson-34",
-    order: 39,
+    order: 44,
     title: "Ordres et conseils — l'impératif",
     theme: "impératif",
     mascotIntro:
@@ -3379,7 +3379,7 @@ export const POLISH_LESSONS = [
   /* ======================= Voyage ======================== */
   {
     id: "lesson-35",
-    order: 42,
+    order: 47,
     title: "Voyage et hébergement — podróże",
     theme: "voyage",
     mascotIntro:
@@ -3476,7 +3476,7 @@ export const POLISH_LESSONS = [
   /* ======================= Téléphone ===================== */
   {
     id: "lesson-36",
-    order: 43,
+    order: 48,
     title: "Au téléphone et en ligne — telefon i internet",
     theme: "communication",
     mascotIntro:
@@ -3578,7 +3578,7 @@ export const POLISH_LESSONS = [
   /* ======================= Fêtes ========================= */
   {
     id: "lesson-37",
-    order: 45,
+    order: 50,
     title: "Fêtes et traditions — święta",
     theme: "fêtes",
     mascotIntro:
@@ -3676,7 +3676,7 @@ export const POLISH_LESSONS = [
   /* ======================= Pronoms ======================= */
   {
     id: "lesson-38",
-    order: 47,
+    order: 52,
     title: "Les pronoms déclinés — mnie, cię, go, ją",
     theme: "pronoms",
     mascotIntro:
@@ -3785,7 +3785,7 @@ export const POLISH_LESSONS = [
   /* ======================= Nature ======================== */
   {
     id: "lesson-39",
-    order: 52,
+    order: 57,
     title: "La nature et les animaux — przyroda",
     theme: "nature",
     mascotIntro:
@@ -3884,7 +3884,7 @@ export const POLISH_LESSONS = [
   /* ======================= Récit ========================= */
   {
     id: "lesson-40",
-    order: 60,
+    order: 65,
     title: "Raconter une histoire — récit au passé",
     theme: "récit",
     mascotIntro:
@@ -4005,7 +4005,7 @@ export const POLISH_LESSONS = [
   /* ======================= Adjectif (cas) ================= */
   {
     id: "lesson-43",
-    order: 32,
+    order: 37,
     title: "L'adjectif décliné à tous les cas",
     theme: "adjectifs",
     mascotIntro:
@@ -4015,7 +4015,7 @@ export const POLISH_LESSONS = [
         id: "g-43-1",
         title: "L'adjectif au génitif",
         explanationFr:
-          "Après « nie ma » et les verbes qui demandent le génitif (szukać, potrzebować) : féminin -a → -ej (miła → miłej), masculin/neutre -y/-i/-e → -ego (miły → miłego, gotowe → gotowego).",
+          "Après « nie ma » et les verbes qui demandent le génitif (szukać, potrzebować) : féminin -a → -ej (miła → miłej), masculin/neutre -y/-i/-e → -ego (miły → miłego, gotowe → gotowego). Ten et mój suivent le même modèle : ten / to → tego, ta → tej (Szukam tego adresu) ; mój / moje → mojego, moja → mojej (Szukam mojej książki). Jego, jej et ich restent invariables.",
         examples: [
           { pl: "Szukam miłego sąsiada.", fr: "Je cherche un voisin sympathique.", note: "génitif masc." },
           { pl: "Nie mam gotowego rozwiązania.", fr: "Je n'ai pas de solution toute prête." }
@@ -4109,7 +4109,7 @@ export const POLISH_LESSONS = [
   /* ==================== Aspect approfondi ================== */
   {
     id: "lesson-41",
-    order: 35,
+    order: 40,
     title: "Aspect approfondi : perfectif et imperfectif à l'usage",
     theme: "aspect",
     mascotIntro:
@@ -4215,7 +4215,7 @@ export const POLISH_LESSONS = [
   /* ========================= Vocatif ======================= */
   {
     id: "lesson-42",
-    order: 46,
+    order: 51,
     title: "Le vocatif : s'adresser à quelqu'un",
     theme: "vocatif",
     mascotIntro:
@@ -4311,7 +4311,7 @@ export const POLISH_LESSONS = [
   /* ================== Pronoms déclinés (cas) ================ */
   {
     id: "lesson-44",
-    order: 48,
+    order: 53,
     title: "Les pronoms déclinés à tous les cas",
     theme: "pronoms",
     mascotIntro:
@@ -4420,7 +4420,7 @@ export const POLISH_LESSONS = [
   /* ================== Subordonnées relatives ================ */
   {
     id: "lesson-45",
-    order: 55,
+    order: 60,
     title: "Subordonnées relatives : który / która / które",
     theme: "relatives",
     mascotIntro:
@@ -4528,7 +4528,7 @@ export const POLISH_LESSONS = [
   /* ==================== Complétives et opinion ============== */
   {
     id: "lesson-46",
-    order: 56,
+    order: 61,
     title: "Donner son avis : complétives en « że »",
     theme: "opinion",
     mascotIntro:
@@ -4636,7 +4636,7 @@ export const POLISH_LESSONS = [
   /* ======================= Cause et but ===================== */
   {
     id: "lesson-47",
-    order: 57,
+    order: 62,
     title: "Cause et but : ponieważ, bo, żeby",
     theme: "cause",
     mascotIntro:
@@ -4743,7 +4743,7 @@ export const POLISH_LESSONS = [
   /* =================== Concession et opposition ============= */
   {
     id: "lesson-48",
-    order: 58,
+    order: 63,
     title: "Concession et opposition : mimo że, chociaż, jednak",
     theme: "concession",
     mascotIntro:
@@ -4847,7 +4847,7 @@ export const POLISH_LESSONS = [
   /* ===================== Discours indirect =================== */
   {
     id: "lesson-49",
-    order: 59,
+    order: 64,
     title: "Discours indirect : rapporter les paroles de quelqu'un",
     theme: "discours indirect",
     mascotIntro:
@@ -4950,7 +4950,7 @@ export const POLISH_LESSONS = [
   /* ================ Compréhension de texte ================= */
   {
     id: "lesson-50",
-    order: 61,
+    order: 66,
     title: "Compréhension d'un texte suivi",
     theme: "récit suivi",
     mascotIntro:
@@ -5053,7 +5053,7 @@ export const POLISH_LESSONS = [
   /* ================= Animaux de compagnie ================== */
   {
     id: "lesson-52",
-    order: 20,
+    order: 25,
     title: "Zwierzęta domowe — les animaux de compagnie",
     theme: "animaux domestiques",
     mascotIntro:
@@ -5149,7 +5149,7 @@ export const POLISH_LESSONS = [
   /* ==================== Animaux de la ferme ================= */
   {
     id: "lesson-53",
-    order: 30,
+    order: 35,
     title: "Na wsi — les animaux de la ferme",
     theme: "ferme",
     mascotIntro:
@@ -5245,7 +5245,7 @@ export const POLISH_LESSONS = [
   /* ==================== Animaux du monde =================== */
   {
     id: "lesson-54",
-    order: 50,
+    order: 55,
     title: "Zwierzęta świata — les animaux du monde",
     theme: "monde animal",
     mascotIntro:
@@ -5345,7 +5345,7 @@ export const POLISH_LESSONS = [
   /* =================== Animaux de la forêt ================= */
   {
     id: "lesson-55",
-    order: 53,
+    order: 58,
     title: "W lesie — les animaux de la forêt",
     theme: "forêt",
     mascotIntro:
@@ -5445,7 +5445,7 @@ export const POLISH_LESSONS = [
   /* ============= Voyages et imprévus (nouveau sentier) ====== */
   {
     id: "lesson-56",
-    order: 62,
+    order: 67,
     title: "Podróże i awarie — Les transports et les imprévus de voyage",
     theme: "voyage avancé",
     mascotIntro:
@@ -5559,7 +5559,7 @@ export const POLISH_LESSONS = [
   /* ============================ L'entretien d'embauche ====== */
   {
     id: "lesson-57",
-    order: 63,
+    order: 68,
     title: "Rozmowa o pracę — L'entretien d'embauche et le projet professionnel",
     theme: "entretien d'embauche",
     mascotIntro:
@@ -5669,7 +5669,7 @@ export const POLISH_LESSONS = [
   /* =================== Mode de vie sain et objectifs ======== */
   {
     id: "lesson-58",
-    order: 64,
+    order: 69,
     title: "Zdrowy styl życia i cele — Mode de vie sain et formulation de buts",
     theme: "bien-être",
     mascotIntro:
@@ -5779,7 +5779,7 @@ export const POLISH_LESSONS = [
   /* ==================== Culture et critique de film ========= */
   {
     id: "lesson-59",
-    order: 65,
+    order: 70,
     title: "Kultura i recenzja filmu — Critique de film et argumentation",
     theme: "critique de film",
     mascotIntro:
@@ -5889,7 +5889,7 @@ export const POLISH_LESSONS = [
   /* ========== Géographie de la Pologne ======= */
   {
     id: "lesson-62",
-    order: 66,
+    order: 71,
     title: "Geografia Polski — Géographie de la Pologne",
     theme: "géographie",
     mascotIntro:
@@ -6001,7 +6001,7 @@ export const POLISH_LESSONS = [
   /* ========== Histoire de la Pologne ======= */
   {
     id: "lesson-63",
-    order: 67,
+    order: 72,
     title: "Krótka historia Polski — Petite histoire de la Pologne",
     theme: "histoire",
     mascotIntro:
@@ -6113,7 +6113,7 @@ export const POLISH_LESSONS = [
   /* ========== Politique et institutions ======= */
   {
     id: "lesson-64",
-    order: 68,
+    order: 73,
     title: "Polityka i instytucje — Politique et institutions",
     theme: "politique",
     mascotIntro:
@@ -6225,7 +6225,7 @@ export const POLISH_LESSONS = [
   /* ========== Fêtes et traditions religieuses ======= */
   {
     id: "lesson-65",
-    order: 69,
+    order: 74,
     title: "Święta i tradycje religijne — Fêtes et traditions religieuses",
     theme: "religion",
     mascotIntro:
@@ -6335,7 +6335,7 @@ export const POLISH_LESSONS = [
   /* ========== Écologie (capstone du sentier du pays) ======= */
   {
     id: "lesson-60",
-    order: 70,
+    order: 75,
     title: "Ekologia i wyzwania — L'écologie et les enjeux de société",
     theme: "écologie",
     mascotIntro:
@@ -6452,7 +6452,7 @@ export const POLISH_LESSONS = [
      grammaticaux (mauvais cas, mauvais aspect, mauvais accord). */
   {
     id: "lesson-66",
-    order: 71,
+    order: 76,
     title: "Kuchnia polska — la cuisine et les recettes",
     theme: "cuisine polonaise",
     mascotIntro:
@@ -6569,7 +6569,7 @@ export const POLISH_LESSONS = [
   /* ================ Littérature et Nobel =================== */
   {
     id: "lesson-67",
-    order: 72,
+    order: 77,
     title: "Literatura i Nobel — la littérature polonaise",
     theme: "littérature",
     mascotIntro:
@@ -6686,7 +6686,7 @@ export const POLISH_LESSONS = [
   /* ================ Chopin et la musique =================== */
   {
     id: "lesson-68",
-    order: 73,
+    order: 78,
     title: "Chopin i muzyka — dates, siècles et participes",
     theme: "musique",
     mascotIntro:
@@ -6803,7 +6803,7 @@ export const POLISH_LESSONS = [
   /* ================ Le sport polonais ====================== */
   {
     id: "lesson-69",
-    order: 74,
+    order: 79,
     title: "Sport po polsku — compter les gens et comparer",
     theme: "sport",
     mascotIntro:
@@ -6920,7 +6920,7 @@ export const POLISH_LESSONS = [
   /* ================ Idiomes et humour (capstone) ============ */
   {
     id: "lesson-70",
-    order: 75,
+    order: 80,
     title: "Powiedzenia i humor — diminutifs, idiomes et langue parlée",
     theme: "idiomes",
     mascotIntro:
@@ -7046,7 +7046,7 @@ export const POLISH_LESSONS = [
   /* =============================== 71 ================================ */
   {
     id: "lesson-71",
-    order: 76,
+    order: 81,
     title: "Kino polskie — le cinéma polonais",
     theme: "cinéma",
     mascotIntro:
@@ -7178,7 +7178,7 @@ export const POLISH_LESSONS = [
   /* =============================== 72 ================================ */
   {
     id: "lesson-72",
-    order: 77,
+    order: 82,
     title: "Teatr i sztuka — théâtre et arts",
     theme: "théâtre et arts",
     mascotIntro:
@@ -7310,7 +7310,7 @@ export const POLISH_LESSONS = [
   /* =============================== 73 ================================ */
   {
     id: "lesson-73",
-    order: 78,
+    order: 83,
     title: "Solidarność i rok 1989 — la Pologne récente",
     theme: "histoire récente",
     mascotIntro:
@@ -7442,7 +7442,7 @@ export const POLISH_LESSONS = [
   /* =============================== 74 ================================ */
   {
     id: "lesson-74",
-    order: 79,
+    order: 84,
     title: "Regiony i mniejszości — régions et minorités",
     theme: "régions",
     mascotIntro:
@@ -7574,7 +7574,7 @@ export const POLISH_LESSONS = [
   /* =============================== 75 ================================ */
   {
     id: "lesson-75",
-    order: 80,
+    order: 85,
     title: "Sztuka rozmowy — l'art de la conversation",
     theme: "conversation avancée",
     mascotIntro:
@@ -7706,7 +7706,7 @@ export const POLISH_LESSONS = [
   /* =============================== 76 ================================ */
   {
     id: "lesson-76",
-    order: 81,
+    order: 86,
     title: "Wynajem mieszkania — louer un appartement",
     theme: "logement",
     mascotIntro:
@@ -7837,7 +7837,7 @@ export const POLISH_LESSONS = [
   /* =============================== 77 ================================ */
   {
     id: "lesson-77",
-    order: 82,
+    order: 87,
     title: "W urzędzie — l'administration et le registre formel",
     theme: "administration",
     mascotIntro:
@@ -7969,7 +7969,7 @@ export const POLISH_LESSONS = [
   /* =============================== 78 ================================ */
   {
     id: "lesson-78",
-    order: 83,
+    order: 88,
     title: "Bank i budżet — la banque, l'argent et les pourcentages",
     theme: "argent",
     mascotIntro:
@@ -8100,7 +8100,7 @@ export const POLISH_LESSONS = [
   /* =============================== 79 ================================ */
   {
     id: "lesson-79",
-    order: 84,
+    order: 89,
     title: "Media i wiadomości — la presse et l'actualité",
     theme: "médias",
     mascotIntro:
@@ -8232,7 +8232,7 @@ export const POLISH_LESSONS = [
   /* =============================== 80 ================================ */
   {
     id: "lesson-80",
-    order: 85,
+    order: 90,
     title: "Sąsiedzi i relacje — voisins, couple et réconciliation",
     theme: "relations",
     mascotIntro:
@@ -8364,7 +8364,7 @@ export const POLISH_LESSONS = [
   /* ============= Sentier « Les fondations » — Les sons et l'accent ===== */
   {
     id: "lesson-81",
-    order: 11,
+    order: 16,
     title: "Les sons et l'accent — wymowa",
     theme: "prononciation",
     mascotIntro:
@@ -8443,7 +8443,7 @@ export const POLISH_LESSONS = [
   /* ============= Sentier « Les fondations » — Présent -am / -em ======== */
   {
     id: "lesson-82",
-    order: 12,
+    order: 17,
     title: "Conjuguer (1) : mieszkam, rozumiem",
     theme: "verbes",
     mascotIntro:
@@ -8547,7 +8547,7 @@ export const POLISH_LESSONS = [
   /* ============= Sentier « Les fondations » — Présent -ę / -esz ======== */
   {
     id: "lesson-83",
-    order: 13,
+    order: 18,
     title: "Conjuguer (2) : piszę, pracuję",
     theme: "verbes",
     mascotIntro:
@@ -8648,7 +8648,7 @@ export const POLISH_LESSONS = [
   /* ============= Sentier « Les fondations » — Pan, Pani ================ */
   {
     id: "lesson-84",
-    order: 14,
+    order: 19,
     title: "Dire « vous » : pan, pani, państwo",
     theme: "politesse",
     mascotIntro:
@@ -8750,7 +8750,7 @@ export const POLISH_LESSONS = [
   /* ============= Sentier « Les fondations » — Questions, petits mots === */
   {
     id: "lesson-85",
-    order: 15,
+    order: 20,
     title: "Les questions et les petits mots",
     theme: "questions",
     mascotIntro:
@@ -8846,6 +8846,404 @@ export const POLISH_LESSONS = [
       { id: "p-85-2", prompt: "Traduis (à un ami) : « Pourquoi attends-tu ? »",
         answers: ["Dlaczego czekasz?", "Czemu czekasz?", "Dlaczego ty czekasz?"],
         grammarFocus: "g-85-1", hint: "dlaczego + czekać, « tu » : -asz" }
+    ]
+  },
+
+  /* ======= Sentier « Le sac à dos » — Ce, cette : ten, ta, to ========= */
+  {
+    id: "lesson-86",
+    order: 6,
+    title: "Ce, cette, c'est : ten, ta, to",
+    theme: "démonstratifs",
+    mascotIntro:
+      "Żubr vide son sac à dos et montre tout du sabot : cette tasse, cette montre, ce miroir… Trois petits mots suffisent pour tout désigner ! 🎒",
+    grammarNotes: [
+      {
+        id: "g-86-1",
+        title: "Ce, cette : ten, ta, to",
+        explanationFr:
+          "Pour montrer quelque chose, on choisit le mot selon le genre du nom, comme pour mój / moja / moje : ten (masculin), ta (féminin), to (neutre). C'est le genre du nom POLONAIS qui compte, pas celui du français : kubek est masculin, donc ten kubek, même si on dit « cette tasse ». Pour une personne, le sens l'emporte sur la terminaison : ten tata, malgré le -a.",
+        examples: [
+          { pl: "Ten kubek jest mój.", fr: "Cette tasse est à moi.", note: "masculin → ten" },
+          { pl: "Ta lampa jest moja.", fr: "Cette lampe est à moi.", note: "féminin → ta" },
+          { pl: "To biurko jest moje.", fr: "Ce bureau est à moi.", note: "neutre → to" }
+        ]
+      },
+      {
+        id: "g-86-2",
+        title: "« To jest… » ne change jamais",
+        explanationFr:
+          "« To jest » veut dire « c'est » ou « voici ». Ce to-là est invariable : to jest kubek, to jest lampa, to jest biurko. Ne le confonds pas avec le to qui accompagne un nom neutre : to jest moje biurko = c'est mon bureau, mais to biurko jest moje = ce bureau est à moi. À l'oral, jest disparaît souvent : To mój kubek.",
+        examples: [
+          { pl: "To jest moja lampa.", fr: "C'est ma lampe.", note: "to jest, même devant un féminin" },
+          { pl: "To mój brat.", fr: "C'est mon frère.", note: "jest est sous-entendu" }
+        ]
+      }
+    ],
+    vocabulary: [
+      { id: "v-86-ten", pl: "ten", fr: "ce / cette (masculin)", category: "démonstratif",
+        example: { pl: "Ten dom jest mój.", fr: "Cette maison est à moi." } },
+      { id: "v-86-ta", pl: "ta", fr: "ce / cette (féminin)", category: "démonstratif",
+        example: { pl: "Ta kawa jest z Włoch.", fr: "Ce café vient d'Italie." } },
+      { id: "v-86-to", pl: "to", fr: "ce / cette (neutre)", category: "démonstratif",
+        example: { pl: "To biurko jest moje.", fr: "Ce bureau est à moi." } },
+      { id: "v-86-to-jest", pl: "to jest", fr: "c'est / voici", category: "présentation",
+        example: { pl: "To jest mój brat.", fr: "C'est mon frère." } },
+      { id: "v-86-kubek", pl: "kubek", fr: "la tasse / le mug", category: "objet",
+        example: { pl: "To jest mój kubek.", fr: "C'est ma tasse." } },
+      { id: "v-86-zegarek", pl: "zegarek", fr: "la montre", category: "objet",
+        example: { pl: "Mam zegarek z Francji.", fr: "J'ai une montre qui vient de France." } },
+      { id: "v-86-lampa", pl: "lampa", fr: "la lampe", category: "objet",
+        example: { pl: "To jest moja lampa.", fr: "C'est ma lampe." } },
+      { id: "v-86-kanapa", pl: "kanapa", fr: "le canapé", category: "maison",
+        example: { pl: "Ta kanapa jest moja.", fr: "Ce canapé est à moi." } },
+      { id: "v-86-biurko", pl: "biurko", fr: "le bureau (meuble)", category: "maison",
+        example: { pl: "Mam biurko w domu.", fr: "J'ai un bureau à la maison." } },
+      { id: "v-86-radio", pl: "radio", fr: "la radio", category: "objet",
+        example: { pl: "To jest moje radio.", fr: "C'est ma radio." } },
+      { id: "v-86-lustro", pl: "lustro", fr: "le miroir", category: "maison",
+        example: { pl: "To lustro jest z Polski.", fr: "Ce miroir vient de Pologne." } }
+    ],
+    sentences: [
+      { id: "s-86-1", pl: "Ten kubek jest mój.", fr: "Cette tasse est à moi.", grammarFocus: "g-86-1", clozeWord: "Ten",
+        wordBank: ["Ten", "kubek", "jest", "mój", "ta", "moja"] },
+      { id: "s-86-2", pl: "Ta lampa jest z Włoch.", fr: "Cette lampe vient d'Italie.", grammarFocus: "g-86-1", clozeWord: "Ta",
+        wordBank: ["Ta", "lampa", "jest", "z", "Włoch", "ten", "Włochy"] },
+      { id: "s-86-3", pl: "To radio jest z Niemiec.", fr: "Cette radio vient d'Allemagne.", grammarFocus: "g-86-1", clozeWord: "To",
+        wordBank: ["To", "radio", "jest", "z", "Niemiec", "ta", "ten", "Niemcy"] },
+      { id: "s-86-4", pl: "To jest moje biurko.", fr: "C'est mon bureau. (le meuble)", grammarFocus: "g-86-2", clozeWord: "To",
+        wordBank: ["To", "jest", "moje", "biurko", "moja", "mój"] }
+    ],
+    dialogues: [
+      {
+        id: "d-86-1",
+        title: "Des objets venus de loin",
+        lines: [
+          { who: "A", pl: "Co to jest?", fr: "Qu'est-ce que c'est ?" },
+          { who: "B", pl: "To jest lampa z Włoch.", fr: "C'est une lampe d'Italie." },
+          { who: "A", pl: "Czy ten kubek jest z Polski?", fr: "Est-ce que cette tasse vient de Pologne ?" },
+          { who: "B", pl: "Tak, a ten zegarek jest z Francji.", fr: "Oui, et cette montre vient de France.",
+            target: true, wordBank: ["Tak", "a", "ten", "zegarek", "jest", "z", "Francji", "ta", "Francja"] }
+        ]
+      }
+    ]
+  },
+
+  /* ======= Sentier « Le sac à dos » — À moi, à toi : twój, czyj ======= */
+  {
+    id: "lesson-87",
+    order: 7,
+    title: "À moi, à toi : twój, czyj",
+    theme: "possessifs",
+    mascotIntro:
+      "Un sac à dos oublié au pied d'un arbre ! « Czyj to plecak? » demande Żubr. Apprends à dire ce qui est à toi… et à retrouver le propriétaire. 🔍",
+    grammarNotes: [
+      {
+        id: "g-87-1",
+        title: "Ton, ta : twój, twoja, twoje",
+        explanationFr:
+          "« Ton / ta » suit exactement le modèle de mój / moja / moje : twój (masculin), twoja (féminin), twoje (neutre). Là encore, c'est le genre du nom polonais qui décide : torba est féminin, donc twoja torba (ton sac). Placé après jest, le même mot veut dire « à toi » : ta torba jest twoja. On l'emploie avec une personne qu'on tutoie.",
+        examples: [
+          { pl: "To jest twoja torba.", fr: "C'est ton sac.", note: "torba : féminin" },
+          { pl: "Ten plecak jest twój.", fr: "Ce sac à dos est à toi.", note: "plecak : masculin" }
+        ]
+      },
+      {
+        id: "g-87-2",
+        title: "À qui est-ce ? czyj, czyja, czyje",
+        explanationFr:
+          "Pour demander à qui est une chose, on commence par czyj (masculin), czyja (féminin) ou czyje (neutre), selon le genre de cette chose : Czyj to kubek? Czyja to lampa? Czyje to radio? Le verbe jest est sous-entendu, mais on peut le dire : Czyj to jest kubek? On répond avec mój, twój… au même genre.",
+        examples: [
+          { pl: "Czyj to kubek? Mój.", fr: "À qui est cette tasse ? À moi.", note: "czyj → mój" },
+          { pl: "Czyja to lampa? Twoja.", fr: "À qui est cette lampe ? À toi.", note: "czyja → twoja" }
+        ]
+      }
+    ],
+    vocabulary: [
+      { id: "v-87-moj", pl: "mój", fr: "mon / ma (masculin)", category: "possessif",
+        example: { pl: "To jest mój tata.", fr: "C'est mon papa." } },
+      { id: "v-87-moja", pl: "moja", fr: "mon / ma (féminin)", category: "possessif",
+        example: { pl: "To jest moja torba.", fr: "C'est mon sac." } },
+      { id: "v-87-moje", pl: "moje", fr: "mon / ma (neutre)", category: "possessif",
+        example: { pl: "To jest moje dziecko.", fr: "C'est mon enfant." } },
+      { id: "v-87-twoj", pl: "twój", fr: "ton / ta (masculin)", category: "possessif",
+        example: { pl: "Czy to jest twój zegarek?", fr: "Est-ce que c'est ta montre ?" } },
+      { id: "v-87-twoja", pl: "twoja", fr: "ton / ta (féminin)", category: "possessif",
+        example: { pl: "Czy to jest twoja córka?", fr: "Est-ce que c'est ta fille ?" } },
+      { id: "v-87-twoje", pl: "twoje", fr: "ton / ta (neutre)", category: "possessif",
+        example: { pl: "To biurko jest twoje.", fr: "Ce bureau est à toi." } },
+      { id: "v-87-czyj", pl: "czyj", fr: "à qui ? (masculin)", category: "question",
+        example: { pl: "Czyj to kubek?", fr: "À qui est cette tasse ?" } },
+      { id: "v-87-czyja", pl: "czyja", fr: "à qui ? (féminin)", category: "question",
+        example: { pl: "Czyja to lampa?", fr: "À qui est cette lampe ?" } },
+      { id: "v-87-czyje", pl: "czyje", fr: "à qui ? (neutre)", category: "question",
+        example: { pl: "Czyje to radio?", fr: "À qui est cette radio ?" } },
+      { id: "v-87-plecak", pl: "plecak", fr: "le sac à dos", category: "objet",
+        example: { pl: "Mam plecak.", fr: "J'ai un sac à dos." } },
+      { id: "v-87-torba", pl: "torba", fr: "le sac", category: "objet",
+        example: { pl: "Ta torba jest z Polski.", fr: "Ce sac vient de Pologne." } },
+      { id: "v-87-zdjecie", pl: "zdjęcie", fr: "la photo", category: "objet",
+        example: { pl: "Mam zdjęcie z Polski.", fr: "J'ai une photo de Pologne." } }
+    ],
+    sentences: [
+      { id: "s-87-1", pl: "Czy to jest twój plecak?", fr: "Est-ce que c'est ton sac à dos ?", grammarFocus: "g-87-1", clozeWord: "twój",
+        wordBank: ["Czy", "to", "jest", "twój", "plecak", "twoja", "twoje"] },
+      { id: "s-87-2", pl: "Ta torba jest twoja.", fr: "Ce sac est à toi.", grammarFocus: "g-87-1", clozeWord: "twoja",
+        wordBank: ["Ta", "torba", "jest", "twoja", "twój", "ten"] },
+      { id: "s-87-3", pl: "Czyj to plecak?", fr: "À qui est ce sac à dos ?", grammarFocus: "g-87-2", clozeWord: "Czyj",
+        wordBank: ["Czyj", "to", "plecak", "czyja", "czyje"] },
+      { id: "s-87-4", pl: "Czyje to zdjęcie?", fr: "À qui est cette photo ?", grammarFocus: "g-87-2", clozeWord: "Czyje",
+        wordBank: ["Czyje", "to", "zdjęcie", "czyj", "czyja"] }
+    ],
+    dialogues: [
+      {
+        id: "d-87-1",
+        title: "Le sac oublié",
+        lines: [
+          { who: "A", pl: "Czyja to torba?", fr: "À qui est ce sac ?" },
+          { who: "B", pl: "To moja torba.", fr: "C'est mon sac." },
+          { who: "A", pl: "A czyj to plecak?", fr: "Et à qui est ce sac à dos ?" },
+          { who: "B", pl: "To jest twój plecak!", fr: "C'est ton sac à dos !",
+            target: true, wordBank: ["To", "jest", "twój", "plecak", "twoja", "twoje"] }
+        ]
+      }
+    ]
+  },
+
+  /* ======= Sentier « Le sac à dos » — Notre, votre : nasz, wasz ======= */
+  {
+    id: "lesson-88",
+    order: 8,
+    title: "Notre, votre : nasz, wasz",
+    theme: "possessifs",
+    mascotIntro:
+      "Żubr a de nouveaux voisins, et tout l'immeuble se présente : notre jardin, votre balcon… Apprends à partager ! 🏘️",
+    grammarNotes: [
+      {
+        id: "g-88-1",
+        title: "Notre : nasz, nasza, nasze",
+        explanationFr:
+          "« Notre » s'accorde lui aussi avec le genre du nom : nasz (masculin), nasza (féminin), nasze (neutre). On retrouve les mêmes terminaisons que pour mój et twój : rien au masculin, -a au féminin, -e au neutre. Après jest, il veut dire « à nous » : ten dom jest nasz.",
+        examples: [
+          { pl: "To jest nasz dom.", fr: "C'est notre maison.", note: "dom : masculin" },
+          { pl: "Nasza rodzina jest z Polski.", fr: "Notre famille vient de Pologne.", note: "rodzina : féminin" }
+        ]
+      },
+      {
+        id: "g-88-2",
+        title: "Votre (à plusieurs) : wasz, wasza, wasze",
+        explanationFr:
+          "Wasz (masculin), wasza (féminin) et wasze (neutre) vont avec wy : on parle à PLUSIEURS personnes qu'on tutoie, par exemple des amis. Ce n'est pas le « votre » de politesse qu'on dit à un inconnu : le polonais a pour cela d'autres mots, que tu verras dans la leçon sur pan et pani.",
+        examples: [
+          { pl: "Czy to jest wasz balkon?", fr: "Est-ce que c'est votre balcon ? (à plusieurs amis)", note: "balkon : masculin" },
+          { pl: "To dziecko jest wasze.", fr: "Cet enfant est à vous. (à plusieurs amis)", note: "dziecko : neutre" }
+        ]
+      }
+    ],
+    vocabulary: [
+      { id: "v-88-nasz", pl: "nasz", fr: "notre (masculin)", category: "possessif",
+        example: { pl: "To jest nasz syn.", fr: "C'est notre fils." } },
+      { id: "v-88-nasza", pl: "nasza", fr: "notre (féminin)", category: "possessif",
+        example: { pl: "Nasza córka ma na imię Ewa.", fr: "Notre fille s'appelle Ewa." } },
+      { id: "v-88-nasze", pl: "nasze", fr: "notre (neutre)", category: "possessif",
+        example: { pl: "To radio jest nasze.", fr: "Cette radio est à nous." } },
+      { id: "v-88-wasz", pl: "wasz", fr: "votre (à plusieurs amis, masculin)", category: "possessif",
+        example: { pl: "Czy wasz tata jest w domu?", fr: "Est-ce que votre père est à la maison ? (à plusieurs amis)" } },
+      { id: "v-88-wasza", pl: "wasza", fr: "votre (à plusieurs amis, féminin)", category: "possessif",
+        example: { pl: "Czy to jest wasza babcia?", fr: "Est-ce que c'est votre grand-mère ? (à plusieurs amis)" } },
+      { id: "v-88-wasze", pl: "wasze", fr: "votre (à plusieurs amis, neutre)", category: "possessif",
+        example: { pl: "Czy to jest wasze dziecko?", fr: "Est-ce que c'est votre enfant ? (à plusieurs amis)" } },
+      { id: "v-88-ogrod", pl: "ogród", fr: "le jardin", category: "maison",
+        example: { pl: "Mam ogród.", fr: "J'ai un jardin." } },
+      { id: "v-88-balkon", pl: "balkon", fr: "le balcon", category: "maison",
+        example: { pl: "Ten balkon jest nasz.", fr: "Ce balcon est à nous." } },
+      { id: "v-88-sasiadka", pl: "sąsiadka", fr: "la voisine", category: "personne",
+        example: { pl: "To jest moja sąsiadka.", fr: "C'est ma voisine." } },
+      { id: "v-88-winda", pl: "winda", fr: "l'ascenseur", category: "maison",
+        example: { pl: "Czy to jest winda?", fr: "Est-ce que c'est l'ascenseur ?" } },
+      { id: "v-88-wejscie", pl: "wejście", fr: "l'entrée (d'un bâtiment)", category: "maison",
+        example: { pl: "To jest nasze wejście.", fr: "C'est notre entrée." } }
+    ],
+    sentences: [
+      { id: "s-88-1", pl: "Nasza sąsiadka jest z Włoch.", fr: "Notre voisine vient d'Italie.", grammarFocus: "g-88-1", clozeWord: "Nasza",
+        wordBank: ["Nasza", "sąsiadka", "jest", "z", "Włoch", "nasz", "nasze", "Włochy"] },
+      { id: "s-88-2", pl: "To jest nasze dziecko.", fr: "C'est notre enfant.", grammarFocus: "g-88-1", clozeWord: "nasze",
+        wordBank: ["To", "jest", "nasze", "dziecko", "nasz", "nasza"] },
+      { id: "s-88-3", pl: "Czy to jest wasz ogród?", fr: "Est-ce que c'est votre jardin ? (à plusieurs amis)", grammarFocus: "g-88-2", clozeWord: "wasz",
+        wordBank: ["Czy", "to", "jest", "wasz", "ogród", "wasza", "wasze"] },
+      { id: "s-88-4", pl: "Czy wasza mama jest w domu?", fr: "Est-ce que votre mère est à la maison ? (à plusieurs amis)", grammarFocus: "g-88-2", clozeWord: "wasza",
+        wordBank: ["Czy", "wasza", "mama", "jest", "w", "domu", "wasz", "dom"] }
+    ],
+    dialogues: [
+      {
+        id: "d-88-1",
+        title: "Les nouveaux voisins",
+        lines: [
+          { who: "A", pl: "Cześć! Czy to jest wasz dom?", fr: "Salut ! Est-ce que c'est votre maison ? (à plusieurs amis)" },
+          { who: "B", pl: "Tak, to jest nasz dom.", fr: "Oui, c'est notre maison." },
+          { who: "A", pl: "A czyj to ogród?", fr: "Et à qui est ce jardin ?" },
+          { who: "B", pl: "Ten ogród jest nasz.", fr: "Ce jardin est à nous.",
+            target: true, wordBank: ["Ten", "ogród", "jest", "nasz", "ta", "nasza"] }
+        ]
+      }
+    ]
+  },
+
+  /* ======= Sentier « Le sac à dos » — Son, leur : jego, jej, ich ====== */
+  {
+    id: "lesson-89",
+    order: 9,
+    title: "Son, sa, leur : jego, jej, ich",
+    theme: "possessifs",
+    mascotIntro:
+      "Żubr ouvre l'album de famille : sa sœur à lui, son cousin à elle, leur enfant… Ici, bonne nouvelle : trois mots, et aucun accord ! 📸",
+    grammarNotes: [
+      {
+        id: "g-89-1",
+        title: "Son, sa : jego (à lui) ou jej (à elle)",
+        explanationFr:
+          "Le français accorde « son / sa » avec la chose possédée. Le polonais, lui, regarde QUI possède : jego si c'est à lui, jej si c'est à elle. « Sa sœur » se dit donc jego siostra (la sœur de Piotr) ou jej siostra (la sœur d'Ewa). Jego se prononce « yégo », et jej « yèy ».",
+        examples: [
+          { pl: "To jest Piotr, a to jest jego żona.", fr: "C'est Piotr, et voici sa femme.", note: "à lui → jego" },
+          { pl: "To jest Ewa, a to jest jej mąż.", fr: "C'est Ewa, et voici son mari.", note: "à elle → jej" }
+        ]
+      },
+      {
+        id: "g-89-2",
+        title: "Leur : ich, et aucun accord",
+        explanationFr:
+          "Quand il y a plusieurs possesseurs, hommes ou femmes, on dit ich (leur). Contrairement à mój, twój, nasz et wasz, les trois mots jego, jej et ich ne changent JAMAIS, quel que soit le genre du nom : ich syn, ich córka, ich dziecko.",
+        examples: [
+          { pl: "Ich syn ma na imię Adam.", fr: "Leur fils s'appelle Adam.", note: "masculin : ich" },
+          { pl: "Ich córka ma na imię Anna.", fr: "Leur fille s'appelle Anna.", note: "féminin : toujours ich" }
+        ]
+      }
+    ],
+    vocabulary: [
+      { id: "v-89-jego", pl: "jego", fr: "son / sa (à lui)", category: "possessif",
+        example: { pl: "Jego mama jest z Polski.", fr: "Sa mère vient de Pologne. (à lui)" } },
+      { id: "v-89-jej", pl: "jej", fr: "son / sa (à elle)", category: "possessif",
+        example: { pl: "To jest jej torba.", fr: "C'est son sac. (à elle)" } },
+      { id: "v-89-ich", pl: "ich", fr: "leur (à eux / à elles)", category: "possessif",
+        example: { pl: "To jest ich dom.", fr: "C'est leur maison." } },
+      { id: "v-89-wujek", pl: "wujek", fr: "l'oncle", category: "famille",
+        example: { pl: "Mój wujek jest z Polski.", fr: "Mon oncle vient de Pologne." } },
+      { id: "v-89-ciocia", pl: "ciocia", fr: "la tante", category: "famille",
+        example: { pl: "Moja ciocia ma na imię Ewa.", fr: "Ma tante s'appelle Ewa." } },
+      { id: "v-89-kuzyn", pl: "kuzyn", fr: "le cousin", category: "famille",
+        example: { pl: "To jest nasz kuzyn.", fr: "C'est notre cousin." } },
+      { id: "v-89-kuzynka", pl: "kuzynka", fr: "la cousine", category: "famille",
+        example: { pl: "Czy to jest twoja kuzynka?", fr: "Est-ce que c'est ta cousine ?" } },
+      { id: "v-89-kolezanka", pl: "koleżanka", fr: "la copine / la collègue", category: "personne",
+        example: { pl: "Moja koleżanka jest z Niemiec.", fr: "Ma copine vient d'Allemagne." } },
+      { id: "v-89-chlopak", pl: "chłopak", fr: "le garçon / le petit ami", category: "personne",
+        example: { pl: "Ten chłopak jest z Francji.", fr: "Ce garçon vient de France." } },
+      { id: "v-89-dziewczyna", pl: "dziewczyna", fr: "la jeune fille / la petite amie", category: "personne",
+        example: { pl: "Jego dziewczyna jest z Włoch.", fr: "Sa petite amie vient d'Italie. (à lui)" } },
+      { id: "v-89-wnuk", pl: "wnuk", fr: "le petit-fils", category: "famille",
+        example: { pl: "To jest ich wnuk.", fr: "C'est leur petit-fils." } }
+    ],
+    sentences: [
+      { id: "s-89-1", pl: "To jest jego siostra.", fr: "C'est sa sœur. (à lui)", grammarFocus: "g-89-1", clozeWord: "jego",
+        wordBank: ["To", "jest", "jego", "siostra", "mój", "twój"] },
+      { id: "s-89-2", pl: "Jej chłopak ma na imię Adam.", fr: "Son petit ami s'appelle Adam. (à elle)", grammarFocus: "g-89-1", clozeWord: "Jej",
+        wordBank: ["Jej", "chłopak", "ma", "na", "imię", "Adam", "moja", "nasza"] },
+      { id: "s-89-3", pl: "To jest ich dziecko.", fr: "C'est leur enfant.", grammarFocus: "g-89-2", clozeWord: "ich",
+        wordBank: ["To", "jest", "ich", "dziecko", "mój", "nasza"] },
+      { id: "s-89-4", pl: "Ich kuzynka jest z Niemiec.", fr: "Leur cousine vient d'Allemagne.", grammarFocus: "g-89-2", clozeWord: "Ich",
+        wordBank: ["Ich", "kuzynka", "jest", "z", "Niemiec", "mój", "Niemcy"] }
+    ],
+    dialogues: [
+      {
+        id: "d-89-1",
+        title: "La photo de famille",
+        lines: [
+          { who: "A", pl: "Kto to jest?", fr: "Qui est-ce ?" },
+          { who: "B", pl: "To jest Ewa, a to jest jej brat.", fr: "C'est Ewa, et ça, c'est son frère." },
+          { who: "A", pl: "A ten chłopak?", fr: "Et ce garçon ?" },
+          { who: "B", pl: "To jest jej kuzyn.", fr: "C'est son cousin. (à elle)",
+            target: true, wordBank: ["To", "jest", "jej", "kuzyn", "moja", "nasza"] }
+        ]
+      }
+    ]
+  },
+
+  /* ======= Sentier « Le sac à dos » — tamten, et « to nie jest » ====== */
+  {
+    id: "lesson-90",
+    order: 10,
+    title: "Celui-là, et dire non : tamten, to nie jest",
+    theme: "démonstratifs",
+    mascotIntro:
+      "Au bureau des objets trouvés, Żubr fait le tri : pas celui-ci, celui-là ! Dernière étape du sentier : montrer au loin et dire non. 🙅",
+    grammarNotes: [
+      {
+        id: "g-90-1",
+        title: "Ici ou là-bas : ten et tamten",
+        explanationFr:
+          "Pour ce qui est plus loin, on ajoute tam- (comme tam, « là-bas ») devant ten, ta, to : tamten (masculin), tamta (féminin), tamto (neutre). On s'en sert surtout pour opposer deux choses : ten (celui-ci), tamten (celui-là). Le nom peut être sous-entendu quand on l'a déjà dit.",
+        examples: [
+          { pl: "Ta torba jest moja, a tamta twoja.", fr: "Ce sac-ci est à moi, et celui-là est à toi.", note: "torba : féminin → ta, tamta" },
+          { pl: "Tamto biurko jest nasze.", fr: "Ce bureau-là est à nous.", note: "biurko : neutre → tamto" }
+        ]
+      },
+      {
+        id: "g-90-2",
+        title: "Dire non : nie devant le verbe",
+        explanationFr:
+          "Là où le français encadre le verbe (ne… pas), le polonais met un seul mot, nie, juste AVANT le verbe : to jest mój kubek → to nie jest mój kubek. Après « to nie jest », le nom et le possessif ne changent pas. Nie veut aussi dire « non », d'où les phrases avec deux nie : Nie, to nie jest mój kubek. À l'oral, jest disparaît souvent : To nie mój kubek.",
+        examples: [
+          { pl: "To nie jest moja torba.", fr: "Ce n'est pas mon sac." },
+          { pl: "Nie, ta lampa nie jest z Polski.", fr: "Non, cette lampe ne vient pas de Pologne.", note: "« non », puis « ne… pas »" }
+        ]
+      }
+    ],
+    vocabulary: [
+      { id: "v-90-tamten", pl: "tamten", fr: "ce / cette …-là (masculin)", category: "démonstratif",
+        example: { pl: "Tamten dom jest nasz.", fr: "Cette maison-là est à nous." } },
+      { id: "v-90-tamta", pl: "tamta", fr: "ce / cette …-là (féminin)", category: "démonstratif",
+        example: { pl: "Tamta lampa jest z Włoch.", fr: "Cette lampe-là vient d'Italie." } },
+      { id: "v-90-tamto", pl: "tamto", fr: "ce / cette …-là (neutre)", category: "démonstratif",
+        example: { pl: "Tamto radio jest twoje.", fr: "Cette radio-là est à toi." } },
+      { id: "v-90-tam", pl: "tam", fr: "là-bas", category: "adverbe",
+        example: { pl: "Twój plecak jest tam.", fr: "Ton sac à dos est là-bas." } },
+      { id: "v-90-naprawde", pl: "naprawdę", fr: "vraiment", category: "adverbe",
+        example: { pl: "Czy to naprawdę twój dom?", fr: "Est-ce que c'est vraiment ta maison ?" } },
+      { id: "v-90-oczywiscie", pl: "oczywiście", fr: "bien sûr", category: "adverbe",
+        example: { pl: "Tak, oczywiście!", fr: "Oui, bien sûr !" } },
+      { id: "v-90-dlugopis", pl: "długopis", fr: "le stylo", category: "objet",
+        example: { pl: "Czyj to długopis?", fr: "À qui est ce stylo ?" } },
+      { id: "v-90-olowek", pl: "ołówek", fr: "le crayon", category: "objet",
+        example: { pl: "Ten ołówek jest twój.", fr: "Ce crayon est à toi." } },
+      { id: "v-90-zeszyt", pl: "zeszyt", fr: "le cahier", category: "objet",
+        example: { pl: "To nie jest jej zeszyt.", fr: "Ce n'est pas son cahier. (à elle)" } },
+      { id: "v-90-szklanka", pl: "szklanka", fr: "le verre (pour boire)", category: "objet",
+        example: { pl: "Ta szklanka nie jest moja.", fr: "Ce verre n'est pas à moi." } },
+      { id: "v-90-pudelko", pl: "pudełko", fr: "la boîte", category: "objet",
+        example: { pl: "To pudełko jest z Polski.", fr: "Cette boîte vient de Pologne." } }
+    ],
+    sentences: [
+      { id: "s-90-1", pl: "Ten kubek jest mój, a tamten twój.", fr: "Cette tasse-ci est à moi, et celle-là est à toi.", grammarFocus: "g-90-1", clozeWord: "tamten",
+        wordBank: ["Ten", "kubek", "jest", "mój", "a", "tamten", "twój", "tamta", "moja", "twoja"] },
+      { id: "s-90-2", pl: "Tamta szklanka jest moja.", fr: "Ce verre-là est à moi.", grammarFocus: "g-90-1", clozeWord: "Tamta",
+        wordBank: ["Tamta", "szklanka", "jest", "moja", "tamten", "mój"] },
+      { id: "s-90-3", pl: "To nie jest mój długopis.", fr: "Ce n'est pas mon stylo.", grammarFocus: "g-90-2", clozeWord: "nie",
+        wordBank: ["To", "nie", "jest", "mój", "długopis", "moja", "moje"] },
+      { id: "s-90-4", pl: "Ten zeszyt nie jest twój.", fr: "Ce cahier n'est pas à toi.", grammarFocus: "g-90-2", clozeWord: "nie",
+        wordBank: ["Ten", "zeszyt", "nie", "jest", "twój", "ta", "twoja"] }
+    ],
+    dialogues: [
+      {
+        id: "d-90-1",
+        title: "Aux objets trouvés",
+        lines: [
+          { who: "A", pl: "Czy to jest twój zeszyt?", fr: "Est-ce que c'est ton cahier ?" },
+          { who: "B", pl: "Nie, to nie jest mój zeszyt.", fr: "Non, ce n'est pas mon cahier." },
+          { who: "A", pl: "A tamten długopis?", fr: "Et ce stylo-là ?" },
+          { who: "B", pl: "Tamten długopis jest mój!", fr: "Ce stylo-là est à moi !",
+            target: true, wordBank: ["Tamten", "długopis", "jest", "mój", "tamta", "moja"] }
+        ]
+      }
     ]
   }
 ];
